@@ -1,0 +1,2279 @@
+[
+  {
+    "id": "tw-financial-crime",
+    "name": "台灣經濟刑法",
+    "desc": "白領／經濟犯罪：內線交易・背信・掏空・洗錢・銀行法・組織犯罪…（重金庭領域）",
+    "area": "台灣",
+    "group": null,
+    "columns": [
+      {
+        "label": "⚖️ 判決・起訴",
+        "items": []
+      },
+      {
+        "label": "📋 法規・修法",
+        "items": [
+          {
+            "title": "防「權利車」亂象 政院通過道交條例修正草案 - 公視新聞",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iVXJYVGNlaXVNRUx1VkpzWTBsVHZhRnYzZ1pfT2szc2tJdmRKS1JvYUZJbDRHRVUwLXQ3eG5jQWgtQ0Uxbi1RZHR4VTJFVEE?oc=5",
+            "date": "2026-12-03",
+            "meta": "公視新聞",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-12-03",
+            "tags": []
+          },
+          {
+            "title": "討論牆 | 政院通過《洗錢防制法》部分條文修正草案 增虛擬資產、第三方支付規範 - LINE TODAY",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kWW04RHdyZGdydk9XUWpYNF9DWXpMQU1Oc1E3MjEtc2pfRFFJdFprMEJXbHlkbS1ZZGNQSHZiSm12UUhCZnVMNVh2VFBwT3NJY2sxUmxOcW9mNnpKZEQ2anVfeWU?oc=5",
+            "date": "2026-12-01",
+            "meta": "LINE TODAY",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-12-01",
+            "tags": [
+              {
+                "cat": "金融秩序犯罪",
+                "sub": "洗錢",
+                "label": "金融秩序·洗錢",
+                "ci": 0
+              },
+              {
+                "cat": "虛擬資產犯罪",
+                "sub": "虛擬貨幣洗錢",
+                "label": "虛擬資產·虛擬貨幣洗錢",
+                "ci": 4
+              }
+            ]
+          },
+          {
+            "title": "政院通過《洗錢防制法》部分條文修正草案強化犯罪打擊及金融秩序維護| 政治 - Newtalk新聞",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iRTJPQXNkTTRxbUZYSlBJQ1NGYXNZVGtkMmZsRWpNYm91c1pndGJyZnpESUJ2Z3ppRTJjU2hXMGxNUHg0U3F1S0l0ZkdFeEpNeEU3Y1ZROVR3NWs?oc=5",
+            "date": "2026-08-13",
+            "meta": "Newtalk新聞",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-08-13",
+            "tags": [
+              {
+                "cat": "金融秩序犯罪",
+                "sub": "洗錢",
+                "label": "金融秩序·洗錢",
+                "ci": 0
+              }
+            ]
+          },
+          {
+            "title": "政院通過《洗錢防制法》部分條文修正草案 增虛擬資產、第三方支付規範 - 台灣好新聞",
+            "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOWjVhT2txX1RvODVhTDB0WXVDSzhWT0FiMnN3aGZGNDViMkVoMktiUXVPSWFDbXAyYTlVVm5GanRRU3ptZ2xuVS14N2hwdkpDVldVSG5XTDdDWnREaGlRSktpN2VwSDJud3JXVkM4QWMyU1pVUEpNdlVnWEJuNnpWQklnTmFNNU5odkYtN1p4LUZVeUlPdDBWWThBX1kzcE9FVjZIVXpUQUFJU1ZvMUg4THltaE9ySEZ3cnh0R1lDS05MTjZ4ZkRkdTdkM3ppQ3pLVElHNVpLaFllM2F6Ymo5Y3U5WlZ4VHJNOGpsWm42THk2RXFaaFczY25pMUc1cEhubHNOTlUyYk9tVERjdWFrMTdBOEZQRzdvWlVhb3dkRmpuYVlKR1VMSXlNZ2dvREh5TFVlUlh3aGtQdUxKX1hSYW1iaFoyTHBiZ3IzY0czT2hZbWRhdV9QaXZlV0tSS0lLNG03LTBYY2ktSmxsQzYxM1BvNEtCR0VTU1BPSjBaRTJOM0VZcnExVlZiV2xlcERFQ2N1eWE5dzB3YlV2R1JpNWVkb1BlQVV4UkZKRm1MaTJHNS1oOEVsSUp4WmNZSXJoaG1henU1VFF1Sk9yM1BjYW5R?oc=5",
+            "date": "2026-08-13",
+            "meta": "台灣好新聞",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-08-13",
+            "tags": [
+              {
+                "cat": "金融秩序犯罪",
+                "sub": "洗錢",
+                "label": "金融秩序·洗錢",
+                "ci": 0
+              },
+              {
+                "cat": "虛擬資產犯罪",
+                "sub": "虛擬貨幣洗錢",
+                "label": "虛擬資產·虛擬貨幣洗錢",
+                "ci": 4
+              }
+            ]
+          },
+          {
+            "title": "最重判10年！打擊虛幣與第三方支付黑數 政院拍板修正「洗錢防制法」 - 自由時報",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJMDd5RmswVFFpT0FkQ2RBOU5RdVZEc3JXOXh3WUJxOTRMbFRrNEZzNS16RGl2Z2ROX1ZnYzdRRjk1ME9ReEI2NXVOZ29SdllhUm9QUjVIa3F0R2xuMjNHVGQ3NnF3X1dKOHfSAW9BVV95cUxOOVNIdWRUcmhFZ1pONDJUZ2F5YUtWWHVOcXNtSEV0QXVXejh2Z1hUUC1keTBQZkZFc2tyRGdhWGFaQTh6dml2ZlNGSk5KdWd5LUFFVXI0VkNQVDJlbzh0VFNaTWtLalFUZmVvZ1pVMGc?oc=5",
+            "date": "2026-08-13",
+            "meta": "自由時報",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-08-13",
+            "tags": [
+              {
+                "cat": "金融秩序犯罪",
+                "sub": "洗錢",
+                "label": "金融秩序·洗錢",
+                "ci": 0
+              }
+            ]
+          },
+          {
+            "title": "行政院出手！通過《洗錢防制法》修正草案 祭重拳全面堵漏洞 - Yahoo新聞",
+            "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQeDk2Skk5Wl9GckhSRVhqMkh5YWJQSUg4S3F4RHlyLUItX3FUdWJ1Rjh0THZPeEVwTFBDekJyMjNqMDlBQ2d3SUFhd19Pek42RXF5X3pGS3JuQXpUcmk4MHR2ek1sVG5sTHo3dG9PQ1V2WU0zeG5FczJqRkFEMi1LdEhYbWJxVTVuX0NlX2tZSGtZZnBPQzByRFRrNVpqdHVDdUNIZE1ueHdaek4tdk84OHU0ZDU3SmlpcUhKSnA2U0xFaUY3MnpzRWFEMXRBWVhiQThYTm5WejVmUUdNaGx1LUMxNnEyN0w4Sl8tTGJpbFBnX3hxVDd0S1RqNloxUk05c0dJOGZqRzZWdFZJVGhqX0g2enJKVm5ZZkkwQ2lySXN6ZlFzNWlWek4xTUVULUt4RU1DQ1FhWXk4U3ZXYnUwMm9hdHdwdlNndTlONF9sUU5Bei1Hb3gxeHExb2NEd3pKVDBIbzJQUHVaUE56QVdzSnU5NUlJT3Jy?oc=5",
+            "date": "2026-08-13",
+            "meta": "Yahoo新聞",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-08-13",
+            "tags": [
+              {
+                "cat": "金融秩序犯罪",
+                "sub": "洗錢",
+                "label": "金融秩序·洗錢",
+                "ci": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "🇺🇸 美國執法 DOJ／SEC／CFTC",
+        "items": [
+          {
+            "title": "Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme",
+            "url": "https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
+            "date": "2026-12-14",
+            "meta": "DOJ 司法部",
+            "summary": "Lilit Gagikovna Baltaian, 61, a California physician who spent two years as a fugitive in Spain after pleading guilty to a health care fraud scheme, was extradited to the United States, made her initial appearance in Los",
+            "is_new": true,
+            "_sort": "2026-12-14",
+            "tags": []
+          },
+          {
+            "title": "Former Head of ADU Company Charged with Fraud",
+            "url": "https://www.justice.gov/usao-sdca/pr/former-head-adu-company-charged-fraud",
+            "date": "2026-12-11",
+            "meta": "DOJ 司法部",
+            "summary": "SAN DIEGO – Jose Frausto, the founder and chief executive of Multitaskr, an accessory dwelling unit (ADU) design and build firm, was indicted by a federal grand jury in connection with a multi-million-dollar yearslong fr",
+            "is_new": true,
+            "_sort": "2026-12-11",
+            "tags": []
+          },
+          {
+            "title": "Atlantic City Director of Constituent Services Charged for Accepting Bribes Related to a Cannabis Business",
+            "url": "https://www.justice.gov/usao-nj/pr/atlantic-city-director-constituent-services-charged-accepting-bribes-related-cannabis-0",
+            "date": "2026-12-11",
+            "meta": "DOJ 司法部",
+            "summary": "A federal grand jury returned an Indictment on December 9, 2026 charging Kashawn McKinley, 42, who serves as Director of Constituent Services in Atlantic City and a member of the Atlantic City School Board, with honest s",
+            "is_new": true,
+            "_sort": "2026-12-11",
+            "tags": []
+          },
+          {
+            "title": "New York Man Pleads Guilty to Multiple Fraud Offenses",
+            "url": "https://www.justice.gov/usao-me/pr/new-york-man-pleads-guilty-multiple-fraud-offenses",
+            "date": "2026-12-11",
+            "meta": "DOJ 司法部",
+            "summary": "For the bank fraud charges, Guardino faces up to 30 years in prison, a fine of one million dollars, and up to five years of supervised release.",
+            "is_new": true,
+            "_sort": "2026-12-11",
+            "tags": []
+          },
+          {
+            "title": "Three New York City Diamond District Jewelers Charged in Large-Scale Trade Fraud, Smuggling, and Money Laundering Schemes",
+            "url": "https://www.justice.gov/usao-nj/pr/three-new-york-city-diamond-district-jewelers-charged-large-scale-trade-fraud-smuggling",
+            "date": "2026-12-11",
+            "meta": "DOJ 司法部",
+            "summary": "Three individuals who controlled a New York City Diamond District jewelry company were charged yesterday with engaging in various schemes to illegally evade more than $6,580,383.76 in customs duties on more than $119,643",
+            "is_new": true,
+            "_sort": "2026-12-11",
+            "tags": []
+          },
+          {
+            "title": "Former Division I Athlete Sentenced to a Year and a Day in Prison for His Role in Bribery and Point-Shaving Scheme to Fix NCAA Men’s Basketball Games",
+            "url": "https://www.justice.gov/usao-edpa/pr/former-division-i-athlete-sentenced-year-and-day-prison-his-role-bribery-and-point",
+            "date": "2026-12-11",
+            "meta": "DOJ 司法部",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-11",
+            "tags": []
+          },
+          {
+            "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+            "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+            "date": "2026-12-11",
+            "meta": "SEC 證管會",
+            "summary": "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered nationa",
+            "is_new": true,
+            "_sort": "2026-12-11",
+            "tags": []
+          },
+          {
+            "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+            "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+            "date": "2026-12-11",
+            "meta": "SEC 證管會",
+            "summary": "The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect",
+            "is_new": true,
+            "_sort": "2026-12-11",
+            "tags": []
+          }
+        ]
+      }
+    ],
+    "judgments": [],
+    "judgments_updated": "2026-12-14 06:55",
+    "judgments_note": "執行失敗：驗證失敗：{'error': '驗證失敗'}",
+    "graph": {
+      "nodes": [
+        {
+          "id": "i1",
+          "label": "討論牆 | 政院通過《洗錢防制法",
+          "title": "討論牆 | 政院通過《洗錢防制法》部分條文修正草案 增虛擬資產、第三方支付規範 - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kWW04RHdyZGdydk9XUWpYNF9DWXpMQU1Oc1E3MjEtc2pfRFFJdFprMEJXbHlkbS1ZZGNQSHZiSm12UUhCZnVMNVh2VFBwT3NJY2sxUmxOcW9mNnpKZEQ2anVfeWU?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "c_洗錢",
+          "label": "洗錢",
+          "group": "concept"
+        },
+        {
+          "id": "c_虛擬貨幣洗錢",
+          "label": "虛擬貨幣洗錢",
+          "group": "concept"
+        },
+        {
+          "id": "i2",
+          "label": "政院通過《洗錢防制法》部分條文修",
+          "title": "政院通過《洗錢防制法》部分條文修正草案強化犯罪打擊及金融秩序維護| 政治 - Newtalk新聞",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iRTJPQXNkTTRxbUZYSlBJQ1NGYXNZVGtkMmZsRWpNYm91c1pndGJyZnpESUJ2Z3ppRTJjU2hXMGxNUHg0U3F1S0l0ZkdFeEpNeEU3Y1ZROVR3NWs?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i3",
+          "label": "政院通過《洗錢防制法》部分條文修",
+          "title": "政院通過《洗錢防制法》部分條文修正草案 增虛擬資產、第三方支付規範 - 台灣好新聞",
+          "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOWjVhT2txX1RvODVhTDB0WXVDSzhWT0FiMnN3aGZGNDViMkVoMktiUXVPSWFDbXAyYTlVVm5GanRRU3ptZ2xuVS14N2hwdkpDVldVSG5XTDdDWnREaGlRSktpN2VwSDJud3JXVkM4QWMyU1pVUEpNdlVnWEJuNnpWQklnTmFNNU5odkYtN1p4LUZVeUlPdDBWWThBX1kzcE9FVjZIVXpUQUFJU1ZvMUg4THltaE9ySEZ3cnh0R1lDS05MTjZ4ZkRkdTdkM3ppQ3pLVElHNVpLaFllM2F6Ymo5Y3U5WlZ4VHJNOGpsWm42THk2RXFaaFczY25pMUc1cEhubHNOTlUyYk9tVERjdWFrMTdBOEZQRzdvWlVhb3dkRmpuYVlKR1VMSXlNZ2dvREh5TFVlUlh3aGtQdUxKX1hSYW1iaFoyTHBiZ3IzY0czT2hZbWRhdV9QaXZlV0tSS0lLNG03LTBYY2ktSmxsQzYxM1BvNEtCR0VTU1BPSjBaRTJOM0VZcnExVlZiV2xlcERFQ2N1eWE5dzB3YlV2R1JpNWVkb1BlQVV4UkZKRm1MaTJHNS1oOEVsSUp4WmNZSXJoaG1henU1VFF1Sk9yM1BjYW5R?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i4",
+          "label": "最重判10年！打擊虛幣與第三方支",
+          "title": "最重判10年！打擊虛幣與第三方支付黑數 政院拍板修正「洗錢防制法」 - 自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJMDd5RmswVFFpT0FkQ2RBOU5RdVZEc3JXOXh3WUJxOTRMbFRrNEZzNS16RGl2Z2ROX1ZnYzdRRjk1ME9ReEI2NXVOZ29SdllhUm9QUjVIa3F0R2xuMjNHVGQ3NnF3X1dKOHfSAW9BVV95cUxOOVNIdWRUcmhFZ1pONDJUZ2F5YUtWWHVOcXNtSEV0QXVXejh2Z1hUUC1keTBQZkZFc2tyRGdhWGFaQTh6dml2ZlNGSk5KdWd5LUFFVXI0VkNQVDJlbzh0VFNaTWtLalFUZmVvZ1pVMGc?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i5",
+          "label": "行政院出手！通過《洗錢防制法》修",
+          "title": "行政院出手！通過《洗錢防制法》修正草案 祭重拳全面堵漏洞 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQeDk2Skk5Wl9GckhSRVhqMkh5YWJQSUg4S3F4RHlyLUItX3FUdWJ1Rjh0THZPeEVwTFBDekJyMjNqMDlBQ2d3SUFhd19Pek42RXF5X3pGS3JuQXpUcmk4MHR2ek1sVG5sTHo3dG9PQ1V2WU0zeG5FczJqRkFEMi1LdEhYbWJxVTVuX0NlX2tZSGtZZnBPQzByRFRrNVpqdHVDdUNIZE1ueHdaek4tdk84OHU0ZDU3SmlpcUhKSnA2U0xFaUY3MnpzRWFEMXRBWVhiQThYTm5WejVmUUdNaGx1LUMxNnEyN0w4Sl8tTGJpbFBnX3hxVDd0S1RqNloxUk05c0dJOGZqRzZWdFZJVGhqX0g2enJKVm5ZZkkwQ2lySXN6ZlFzNWlWek4xTUVULUt4RU1DQ1FhWXk4U3ZXYnUwMm9hdHdwdlNndTlONF9sUU5Bei1Hb3gxeHExb2NEd3pKVDBIbzJQUHVaUE56QVdzSnU5NUlJT3Jy?oc=5",
+          "group": "item"
+        }
+      ],
+      "edges": [
+        {
+          "from": "i1",
+          "to": "c_洗錢"
+        },
+        {
+          "from": "i1",
+          "to": "c_虛擬貨幣洗錢"
+        },
+        {
+          "from": "i2",
+          "to": "c_洗錢"
+        },
+        {
+          "from": "i3",
+          "to": "c_洗錢"
+        },
+        {
+          "from": "i3",
+          "to": "c_虛擬貨幣洗錢"
+        },
+        {
+          "from": "i4",
+          "to": "c_洗錢"
+        },
+        {
+          "from": "i5",
+          "to": "c_洗錢"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tw-ip",
+    "name": "台灣智財（著作權／商標／專利）",
+    "desc": "三大領域各自蒐集（判決・侵權・修法）",
+    "area": "台灣",
+    "group": "ip",
+    "columns": [
+      {
+        "label": "© 著作權",
+        "items": [
+          {
+            "title": "Stability AI獲判免責 英法院認定海外訓練模型未侵權 - 商傳媒",
+            "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOOHJja2JEQjYtdWxNM2xfaDZoWUJDX3JkRHM5cXdJOFkzYlpjS1Q0cVNLVTJ0X0JkWTZBU0pOal9HR2lOOEFRREVfSXVLbi1nV1pGa2otM3REdEZkelR4ajdHN2hQMlhBSjU5dUZ0bUFqQ3lLajhERE9WR2JhQWZUYThoNkhkbGRvZVFPUnJKMWF2T3lRNlJjNkgwOFJpdjFqNTJ3T0pKaEwzQjZBRWVhNGVNd2hFSF9MZzNJdDZvR0NjQ3BGUno1WEIxRkpFbW9semFsWXo0ODVteG5xRFBldktXZmZRbUdXRWoyUHQ5RDRBc3hILTltUnVzVmdXVWFSS1RxaUJZRVNYcEhkU0p2d09fSGVGQ3RzWXFZWkhEUjNzNmxBbXlHSzBUeHNad0VjUGN3UTN5aTIwNVFaODZSUU5Rd1V1MVVENWpWVUtxcmRUZw?oc=5",
+            "date": "2026-12-12",
+            "meta": "商傳媒",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-12"
+          },
+          {
+            "title": "紐約時報的AI著作權訴訟,繼OpenAI、Perplexity之後瞄準Grok - K-EnterTech Hub",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IVnVzUEJnRDBSQW5CcVZ1Ri1hRU9wVTl1QWhvOVVsVzZlNUYybVNNdmZxbmpyZmVrbWE2UUZpVE95bU13N1c3WTlEcHN4T2IxYXQtVHY1R1liUjF3OXdZ?oc=5",
+            "date": "2026-12-09",
+            "meta": "K-EnterTech Hub",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-09"
+          },
+          {
+            "title": "《紐約時報》就人工智能訓練事宜以版權侵權為由起訴馬斯克旗下的SpaceXSI公司 - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43WlFhWlFxMmZKZ0FidW02ZU1OWVk4YjFRZHhMNUhJT2dpS2htcjZxdnRmaGlYTHk5NElqWnpadnAwbVB4cGZmMG9meWxaTE1zc0txREFYUlNxT2dCdlVRbDRkTEJDTENNQUV0UDBMazc1Qmk2UEFV?oc=5",
+            "date": "2026-12-08",
+            "meta": "TradingView",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-08"
+          },
+          {
+            "title": "科技產業資訊室(iKnow) - 陳家駿、許正乾 - 科技產業資訊室",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDd3ZtTWdDV0xqMVRsUEVZMjlMSG1EV2J0aE10a29QLUd6WjV3WFhzSDJRRXRoYURlUWMySHJ4d3VLb0NNVkFISkN3YzJYYnBOd1RBNWxtOHBzdw?oc=5",
+            "date": "2026-08-18",
+            "meta": "科技產業資訊室",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-08-18"
+          },
+          {
+            "title": "很像，就是抄襲嗎？著作權法認定侵權2關鍵 - 經理人",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlU2ZZdVFMTV9IUWxjQmdlZEtxQ1labnpGVDhRRk5teU1oWXUyekIyMHdXbkd2emZSRnI0b0ZONEo3Y19kcnJIcV9YVThHdXh2ZjE1QVZMcUcwRVhGa1RJ?oc=5",
+            "date": "2026-08-11",
+            "meta": "經理人",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-08-11"
+          },
+          {
+            "title": "【北美智權報408期】以多案例介紹原住民文創著作權侵權事件 | 2026 年 7 月 16 日 - 北美智權",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1UZVJ3a3o0SEpZcW8zVEpvSWNrOUg2YlFaXy13R3pkay1VdXdaWnFscHpKTHhMQ2pWeWc0LXJTWE9naVcxd2FlZg?oc=5",
+            "date": "2026-07-16",
+            "meta": "北美智權",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-07-16"
+          }
+        ]
+      },
+      {
+        "label": "™ 商標",
+        "items": [
+          {
+            "title": "《勝利女神：妮姬》美國商標遭 NIKE 提出異議 爭點是拼法與發音近似 - Ludens Media",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVbzJGZ2RnUE1FVjVWYWdLTlFGaUxTeVdhNi1FWHNBcnRZQjlBOVBCM203RmdSZUk0ZG9JcThWVjloSzNDVHFxVlB2Ui1qUHRzY0ZUZ0xlQ3BoRGNxRks4eVFIU19rMHAzWWdvYkx3?oc=5",
+            "date": "2026-12-10",
+            "meta": "Ludens Media",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-10"
+          },
+          {
+            "title": "NIKE阻擋《勝利女神：妮姬》註冊美國商標長達2年 Shift Up：對遊戲影響有限 - 4Gamers",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdDc4NzJScXp5eWlfQlV5WkloYk5IX1liV2xYdkpVME1CUS1La1BVNDNlYU1fUDZYMmJPa25Oa2lpYjViSEVTVGdjTDBvbnVfcDVtR0t1TW1WYW92MEE1ek5RTDZDa09oVG53VS1yWnl5VHEzTTB0S2NEaVVQbERTcHhlWkQybWFIVmJvLUF6OWJUVXdUTGNGSHRmeWJNU2tkT2lodFZiaFN5dWtFYXRIMlNmc015YXQ0SlhDaFRMLWIzR2cwbGljRDlfaGR4UQ?oc=5",
+            "date": "2026-12-10",
+            "meta": "4Gamers",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-10"
+          },
+          {
+            "title": "塔斯汀訴塔詩汀商標侵權案二審維持原判 判賠500萬元 - 觀點網",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pQ1M4a0duQjFVV1c0U01BbmlsY0xWMGFuSk9hdmtPNkNSX29pUkFaRGNzYVUzWFUwWDhKVTQ0QlRNc3RBZTJNUzJ2bTVVZG5wdWdyUjd6ZUJfZ1VYQVIwMHZCTDU?oc=5",
+            "date": "2026-12-10",
+            "meta": "觀點網",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-10"
+          },
+          {
+            "title": "NIKE嫌《勝利女神：妮姬》英文名太像！美國商標爭議進入第三年 - udn遊戲角落",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6ZkQ4SUEzZ2xDUU1RRWh2WTBFcmx6alVHQ3c5dVJHaUhMaEZGWW1tSVRlYzRpYUVmZl9EMVcxQlBCaWVFVkJDX2dyVDVlbnR1eVlRSHYtdkZWd9IBX0FVX3lxTE1XS0VPei1ya3pLNFdiUlpKb2VUVEl2OGRrc3dmMm5jQ1IzcEpFY19fTlJiV0pIM0tQc3hZTjQxd2lpU2t1MmZjTGxiRVBvVkJidHk2aDVJa2N2VjdaZVp3?oc=5",
+            "date": "2026-12-09",
+            "meta": "udn遊戲角落",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-09"
+          },
+          {
+            "title": "LeBron James 控告 AI 運動博彩分析應用程式涉嫌冒用代言人身分 - Business Insider Taiwan",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WbmJLS2JfSnNKbUxDU0FJMk4wb0t2bzBPUGRDNzIycG90MGhBaDd0UXdRdWdTRzNyMWZXa29Kc2dYLW5Yal9lelh4MEhzS3BUNXhLY0JR?oc=5",
+            "date": "2026-11-18",
+            "meta": "Business Insider Taiwan",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-11-18"
+          },
+          {
+            "title": "【北美智權報】破解數位時代商標侵權陷阱，台灣商標協會大師講堂11/20解析平台法律責任| 2026 年 11 月 10 日 - 北美智權",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIMHd0c3dFYTF6T2syX2cwOFZmckFnUmlvM0c0dlJFTHNOckJDY3lhVHJUZkVGZUlodmVISE10b094QlBFcHZlcw?oc=5",
+            "date": "2026-11-10",
+            "meta": "北美智權",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-11-10"
+          }
+        ]
+      },
+      {
+        "label": "⚙ 專利",
+        "items": []
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "i0",
+          "label": "Stability AI獲判免責",
+          "title": "Stability AI獲判免責 英法院認定海外訓練模型未侵權 - 商傳媒",
+          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOOHJja2JEQjYtdWxNM2xfaDZoWUJDX3JkRHM5cXdJOFkzYlpjS1Q0cVNLVTJ0X0JkWTZBU0pOal9HR2lOOEFRREVfSXVLbi1nV1pGa2otM3REdEZkelR4ajdHN2hQMlhBSjU5dUZ0bUFqQ3lLajhERE9WR2JhQWZUYThoNkhkbGRvZVFPUnJKMWF2T3lRNlJjNkgwOFJpdjFqNTJ3T0pKaEwzQjZBRWVhNGVNd2hFSF9MZzNJdDZvR0NjQ3BGUno1WEIxRkpFbW9semFsWXo0ODVteG5xRFBldktXZmZRbUdXRWoyUHQ5RDRBc3hILTltUnVzVmdXVWFSS1RxaUJZRVNYcEhkU0p2d09fSGVGQ3RzWXFZWkhEUjNzNmxBbXlHSzBUeHNad0VjUGN3UTN5aTIwNVFaODZSUU5Rd1V1MVVENWpWVUtxcmRUZw?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "c_侵權",
+          "label": "侵權",
+          "group": "concept"
+        },
+        {
+          "id": "c_訴訟",
+          "label": "訴訟",
+          "group": "concept"
+        },
+        {
+          "id": "i1",
+          "label": "紐約時報的AI著作權訴訟,繼Op",
+          "title": "紐約時報的AI著作權訴訟,繼OpenAI、Perplexity之後瞄準Grok - K-EnterTech Hub",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IVnVzUEJnRDBSQW5CcVZ1Ri1hRU9wVTl1QWhvOVVsVzZlNUYybVNNdmZxbmpyZmVrbWE2UUZpVE95bU13N1c3WTlEcHN4T2IxYXQtVHY1R1liUjF3OXdZ?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "c_著作權",
+          "label": "著作權",
+          "group": "concept"
+        },
+        {
+          "id": "i2",
+          "label": "《紐約時報》就人工智能訓練事宜以",
+          "title": "《紐約時報》就人工智能訓練事宜以版權侵權為由起訴馬斯克旗下的SpaceXSI公司 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43WlFhWlFxMmZKZ0FidW02ZU1OWVk4YjFRZHhMNUhJT2dpS2htcjZxdnRmaGlYTHk5NElqWnpadnAwbVB4cGZmMG9meWxaTE1zc0txREFYUlNxT2dCdlVRbDRkTEJDTENNQUV0UDBMazc1Qmk2UEFV?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i4",
+          "label": "很像，就是抄襲嗎？著作權法認定侵",
+          "title": "很像，就是抄襲嗎？著作權法認定侵權2關鍵 - 經理人",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlU2ZZdVFMTV9IUWxjQmdlZEtxQ1labnpGVDhRRk5teU1oWXUyekIyMHdXbkd2emZSRnI0b0ZONEo3Y19kcnJIcV9YVThHdXh2ZjE1QVZMcUcwRVhGa1RJ?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i5",
+          "label": "【北美智權報408期】以多案例介",
+          "title": "【北美智權報408期】以多案例介紹原住民文創著作權侵權事件 | 2026 年 7 月 16 日 - 北美智權",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1UZVJ3a3o0SEpZcW8zVEpvSWNrOUg2YlFaXy13R3pkay1VdXdaWnFscHpKTHhMQ2pWeWc0LXJTWE9naVcxd2FlZg?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i6",
+          "label": "《勝利女神：妮姬》美國商標遭 N",
+          "title": "《勝利女神：妮姬》美國商標遭 NIKE 提出異議 爭點是拼法與發音近似 - Ludens Media",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVbzJGZ2RnUE1FVjVWYWdLTlFGaUxTeVdhNi1FWHNBcnRZQjlBOVBCM203RmdSZUk0ZG9JcThWVjloSzNDVHFxVlB2Ui1qUHRzY0ZUZ0xlQ3BoRGNxRks4eVFIU19rMHAzWWdvYkx3?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "c_商標",
+          "label": "商標",
+          "group": "concept"
+        },
+        {
+          "id": "i7",
+          "label": "NIKE阻擋《勝利女神：妮姬》註",
+          "title": "NIKE阻擋《勝利女神：妮姬》註冊美國商標長達2年 Shift Up：對遊戲影響有限 - 4Gamers",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdDc4NzJScXp5eWlfQlV5WkloYk5IX1liV2xYdkpVME1CUS1La1BVNDNlYU1fUDZYMmJPa25Oa2lpYjViSEVTVGdjTDBvbnVfcDVtR0t1TW1WYW92MEE1ek5RTDZDa09oVG53VS1yWnl5VHEzTTB0S2NEaVVQbERTcHhlWkQybWFIVmJvLUF6OWJUVXdUTGNGSHRmeWJNU2tkT2lodFZiaFN5dWtFYXRIMlNmc015YXQ0SlhDaFRMLWIzR2cwbGljRDlfaGR4UQ?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i8",
+          "label": "塔斯汀訴塔詩汀商標侵權案二審維持",
+          "title": "塔斯汀訴塔詩汀商標侵權案二審維持原判 判賠500萬元 - 觀點網",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pQ1M4a0duQjFVV1c0U01BbmlsY0xWMGFuSk9hdmtPNkNSX29pUkFaRGNzYVUzWFUwWDhKVTQ0QlRNc3RBZTJNUzJ2bTVVZG5wdWdyUjd6ZUJfZ1VYQVIwMHZCTDU?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i9",
+          "label": "NIKE嫌《勝利女神：妮姬》英文",
+          "title": "NIKE嫌《勝利女神：妮姬》英文名太像！美國商標爭議進入第三年 - udn遊戲角落",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6ZkQ4SUEzZ2xDUU1RRWh2WTBFcmx6alVHQ3c5dVJHaUhMaEZGWW1tSVRlYzRpYUVmZl9EMVcxQlBCaWVFVkJDX2dyVDVlbnR1eVlRSHYtdkZWd9IBX0FVX3lxTE1XS0VPei1ya3pLNFdiUlpKb2VUVEl2OGRrc3dmMm5jQ1IzcEpFY19fTlJiV0pIM0tQc3hZTjQxd2lpU2t1MmZjTGxiRVBvVkJidHk2aDVJa2N2VjdaZVp3?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i11",
+          "label": "【北美智權報】破解數位時代商標侵",
+          "title": "【北美智權報】破解數位時代商標侵權陷阱，台灣商標協會大師講堂11/20解析平台法律責任| 2026 年 11 月 10 日 - 北美智權",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIMHd0c3dFYTF6T2syX2cwOFZmckFnUmlvM0c0dlJFTHNOckJDY3lhVHJUZkVGZUlodmVISE10b094QlBFcHZlcw?oc=5",
+          "group": "item"
+        }
+      ],
+      "edges": [
+        {
+          "from": "i0",
+          "to": "c_侵權"
+        },
+        {
+          "from": "i0",
+          "to": "c_訴訟"
+        },
+        {
+          "from": "i1",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i1",
+          "to": "c_訴訟"
+        },
+        {
+          "from": "i2",
+          "to": "c_侵權"
+        },
+        {
+          "from": "i4",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i4",
+          "to": "c_侵權"
+        },
+        {
+          "from": "i5",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i5",
+          "to": "c_侵權"
+        },
+        {
+          "from": "i6",
+          "to": "c_商標"
+        },
+        {
+          "from": "i7",
+          "to": "c_商標"
+        },
+        {
+          "from": "i8",
+          "to": "c_商標"
+        },
+        {
+          "from": "i8",
+          "to": "c_侵權"
+        },
+        {
+          "from": "i9",
+          "to": "c_商標"
+        },
+        {
+          "from": "i11",
+          "to": "c_商標"
+        },
+        {
+          "from": "i11",
+          "to": "c_侵權"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ai-ip",
+    "name": "AI 智財（著作權／商標／專利）",
+    "desc": "生成式 AI 對三大智財領域的衝擊（國際＋台灣）",
+    "area": "國際",
+    "group": "ip",
+    "columns": [
+      {
+        "label": "© AI 著作權",
+        "items": [
+          {
+            "title": "Getty Images loses AI copyright appeal in ‘disappointing result for the creative industries’ - Arts Professional",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1J2dnBZNTlOZjYxSHFnY296eGRRb01pQXNaTHV6dGlPSWdoQzFjbXp2YzBoVFliaVRhQjlLenNkZWtlcGs3R1hZc2NZUVJmeEEyS3A2T0ZqUFVkVVJMR1FtRUxRVjNOU085QzZRVWpzcTV5QXZDU2hveUN6eDYyU1RRV0l0NWlUS0FFNlFxM2VlMkV2Um90b0M2Q2NkMzNmcWxhYm81UHdYLVBueUZvbFZQYzZUdlM2WEVXQkhwcjE1Qng2Q3RsdnB3?oc=5",
+            "date": "2026-12-14",
+            "meta": "Arts Professional",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-14"
+          },
+          {
+            "title": "Congress Hands Control of AI Copyright Office to Trump - The Daily Cartoonist",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSnhNRUZfeHRENW1XRl8wdVJCdmU2YUJBXy1EN2hGV1Zja1RwU0R4T2swV2tROFFaUGdsb1JaRUh2bmxBcUdYOU9BR2Q3X2djSGtGVFVpcDB2V25Xb21wWGRPSWtnMldaRHQ1bXo1ejZPakg0VlRjQjVJQ2FMRExIU19iOHNQYklmUm1lMEZhQy1hUlNKbzdHNkNfc2V0d08zTDJ3SFowSDM1TWts?oc=5",
+            "date": "2026-12-13",
+            "meta": "The Daily Cartoonist",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-13"
+          },
+          {
+            "title": "Stability’s UK appeal victory leaves AI-copyright risks unresolved - World Trademark Review (WTR)",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb2s0VFRlQWZpR2tNWVJBZmtaaHlGdWtYUVBMTGY4SEhFMXZ4UmFYaldWcmwtT3kwS1RRQXNaeHJuNktXczRGM19EVUlyd2IwX29NUVMtM1BOYmExYWxOTkhRNWtvWnNmMUViVW5uT2Z6QVNoQmRwRmpmd05SbXlxSFFFdEhWb1hndGE1T0VhM3lWMFF1cG1sUUVUc19LbjZhQUxhaHRfUnJiakRheUp3?oc=5",
+            "date": "2026-12-11",
+            "meta": "World Trademark Review (WTR)",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-11"
+          },
+          {
+            "title": "Generative AI Copyright: Law & Litigation - AIMultiple",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SSlVlX1pRaUZRTWVGV19nd2NwMVUyMkZTcjVxdEhKMi1PNWRxX1YtSWdXeHBVMEJ3emtWTzBCS0tFZU9vcHp2c0Vwa0dvdDg0YmNOZ2NGZmdRUQ?oc=5",
+            "date": "2026-12-08",
+            "meta": "AIMultiple",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-08"
+          },
+          {
+            "title": "Third Circuit skips redo of landmark AI copyright case - Courthouse News Service",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2s0SDVQUWNqcEVIdjd3RlNEQ0JYSjFLVUZqMzdYeXJRc3lPamlrNTUtUllGdFdxRDUyRVdGZnpZOHRQUGFPR1hvamJockhTMHNQYmN3LUFqTm1lWFpIN2JHSW0xbDN6MTFLWkNQdHE0aUtKX1ZmVjhlT2lfaFJZbEd4Q3V1clRQYi15UjFB?oc=5",
+            "date": "2026-12-02",
+            "meta": "Courthouse News Service",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-12-02"
+          },
+          {
+            "title": "From Judicial Adaptation to Statutory Frameworks: AI Copyright Regulation in Russia and Kazakhstan - Wolters Kluwer",
+            "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPXzFpTnFDdmFFeUt2SG80SzhtdjNiVTFKWmhEdkdPVnRIRmwwTlZrSEltcng1NGdyOWtndFBmSFg1T0k0ZndHeTQza0xkbkhBWHNSUmpHYmE5NVBMU3hJTnF2ZFd6YXRUSkVyb2NyemNmRnAwM1pRUklYOE8yeDhzdW41bWxUV2ptcE1LMlRBOGNiRUZHMXU0NHU1c3ZtbTYxYndXQUhsRDIwaDBHV0tjbDRnZmxOcXFDSlZuN01nZ1VhMDJTSEtBTFVHb3Y4VjBqOHdVVVFhcWlmX0RydHdKMFFwaTI?oc=5",
+            "date": "2026-11-30",
+            "meta": "Wolters Kluwer",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "label": "™ AI 商標",
+        "items": [
+          {
+            "title": "'Tung Tung Tung Sahur' Is Free: U.S. Federal Court Dismisses Copyright Claims Over AI-Generated Meme Character - Yahoo",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONUpTUFFoZWw4X2dBNG5sZWV4em8yX01qWDRFX25pVmlza0JsUEkybzFoLThGY1oyRWQzTF9ZTlBGWHRmSmt1bTV3RWc0VDI0QTRndUtVN2Zvb3JnaVA2N3NJMGVvVUhocEJCY0FtZjI1b2k2WWVIWlY2NGFRc1ExRnJwR2swUQ?oc=5",
+            "date": "2026-12-10",
+            "meta": "Yahoo",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-10"
+          },
+          {
+            "title": "【北美智權報】數發部、智慧局與鴻海台達電齊聚！德勤攜手台灣商標協會12/15剖析AI智財管理新局| 2026 年 11 月 30 日 - 北美智權",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PZjk0LWZYTnRCbGRkN3M0YUsxY0V2S2JZMGQ5cHRQdGlDQTBKRlJDN3JyeHh0Uk5FTUJZX0c5WkxTTm85dUdibg?oc=5",
+            "date": "2026-11-30",
+            "meta": "北美智權",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-11-30"
+          },
+          {
+            "title": "Julia Louis-Dreyfus Files 4 Trademarks to Fight AI Infringement - Gerben IP",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcElRNHQ1QkFOYXVLeWRFWFhLMHNNdW9jdlJJNWE5aHpCS1BLMVp3RnRNMF9qbWl3X251cHA2U0hHMnNpcm5XR3RmM1FQUnIwaXhnMkFDVGIwdXNwQ2REbm5nNUMyekZHUjlCNFFhMVpmLS00cTQ0YXl2OV92YUtjeW5vOERmeWRiVEpuU2drNVZyMzZpTm14ZzhzYw?oc=5",
+            "date": "2026-11-23",
+            "meta": "Gerben IP",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-11-23"
+          },
+          {
+            "title": "NBA／詹皇告運動博彩App盜用綽號和AI分身控侵害商標權| NBA | 運動 - UDN",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mOThveF9WVEJoUHRMc2FPRjUzRjMzWEdEd0l2dGFhQkVrZjRJb0FxY3F4QlBXbjhJQU9pdklnSWZJWXZfNEF3TlNuU0czV2tJ?oc=5",
+            "date": "2026-11-18",
+            "meta": "UDN",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-11-18"
+          },
+          {
+            "title": "詹姆斯告博彩分析App開發商，控AI假代言、侵害「Bron」商標權 - maygoddejia.com.tw",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XTXVHQ0NjeHlzSFNXUGdscnZTUURmWUEtdEl2MUI0ZzBxWm9zM1QwSnNyVmhTcFJOcVJLcXU2VHRwT2JhdDBGNHExSFBFLWJYa09HLVFPbEN4cjB4YjRuMjJrSHhhSWJNZVpV?oc=5",
+            "date": "2026-11-18",
+            "meta": "maygoddejia.com.tw",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-11-18"
+          },
+          {
+            "title": "詹姆斯告博彩分析App開發商，控AI假代言、侵害「Bron」商標權 - 蕃新聞",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWc2J5c0tianBpdjNGTU5YY0RSZXotUG12UktYWUtiU0VSNHBXRkdNeTJnWWJETWhJRFRLNWcwS2ZlR3M3dXJwN25FQWNLaWZoUUE?oc=5",
+            "date": "2026-11-18",
+            "meta": "蕃新聞",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-11-18"
+          },
+          {
+            "title": "LeBron James sues sports betting app over AI likeness, trademark infringement - Courthouse News Service",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVmlFT2JRS2pwTGJ1bmV6Mnh6aDNaa3ZvY2Z6ZzZ5Y2VDU3FSRm5WTmJZdUFJNFlpZE5IaTNpNEZkbnhMRFdFUFBkT3U1eU9ncWU3dWlOWUpjVWhCamF1cmFmQW95SnkweE85YnR0eXZ2RzFXcWpWZS1pVG0yYlk0MUxlcUdicUdZSXh1NVZCdlFMSm05WWFVNm9zRFBJYUtDLUM4b1JZTm9yZEk?oc=5",
+            "date": "2026-11-17",
+            "meta": "Courthouse News Service",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-11-17"
+          },
+          {
+            "title": "Elice Group完成模組化AI資料中心「PMDC」商標註冊 - BigGo 財經",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OZnpMRkF3Q2thV3BqTDY4UWo4R1VYVW5TRXVPRlJ6am9iU0l0bDZoU3JiNXQ3a3hmMVhPVnpMbWJiNVU0V3diX1IwWkFMRFVFTE5QNWlsWEFWUW5sYUpMeTV6QXJnaFMxZFFTdlUxeF9uMGtCaEJvYUdn?oc=5",
+            "date": "2026-10-07",
+            "meta": "BigGo 財經",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-10-07"
+          }
+        ]
+      },
+      {
+        "label": "⚙ AI 專利",
+        "items": [
+          {
+            "title": "Examiner-Applicant Interviews Go Back to Being Permitted Under New Policy",
+            "url": "https://patentdocs.org/2026/12/03/examiner-applicant-interviews-go-back-to-being-permitted-under-new-policy/",
+            "date": "2026-12-04",
+            "meta": "Patent Docs",
+            "summary": "“Everything that is old is new again.” Jonathan Swift (1700s)* By Kevin E. Noonan – It is almost never surprising when a new administration makes changes, large and small, in administrative agencies of the executive bran",
+            "is_new": false,
+            "_sort": "2026-12-04"
+          },
+          {
+            "title": "USPTO researching AI-driven patent publication modernization - FedScoop",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOGd4WFlkQTZwS0IzWjVOdWE4OHF5UGkyc3VqNTFHbm5icWoyMUY2NHkycGZVSWZNMUNGemJPdk5aRkx6dDhVSC1UN3pFU1pvcU94M21mT211Z1RRRjNlRlhiNGFNOXVEWEc1dVR1d1Y1Y1JJenJWaFVlWWlobVMtak1RWGIwT0J6VXc?oc=5",
+            "date": "2026-12-02",
+            "meta": "FedScoop",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-12-02"
+          },
+          {
+            "title": "USPTO Seeks AI Solutions for Patent Modernization - ExecutiveGov",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQldiekp6TkxkNHBqbGxjQUl0UC12bG15RWJwSHIwTUJuMzhESktHckxqeXZ3Yk9LcmNjYmY4ODlOT0dQU1d3bURtbk9VRERkamtueHI3R0hhQkFHMVFtb3d2VVhNMFZVTWRLNkRGQXV5Z29IVmJXQm9XNm9YbW84UjRHaVh5c1gzeWZHc1h4YnlCNzQzVFE?oc=5",
+            "date": "2026-12-02",
+            "meta": "ExecutiveGov",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-12-02"
+          },
+          {
+            "title": "Peer-reviewed study finds US patent office’s AI patent dataset inflated by false positives - R&D World",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRU1UYXl6X2Y5LWVHeFJ2UzBRSkVoSnVTRnZGTWU5a0s0aFZiRGJoTVhoQmNSN3c3cy1SdlRwWkZCQ3BZdm9ELWh6aHM0X0Z0a0FqaDViNThqNE1ZdjRXZ2tHbWtma2laN3ZHc1RqR1FRNUlHRVZlUy1fYnVCVE81TXNB?oc=5",
+            "date": "2026-11-30",
+            "meta": "R&D World",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-11-30"
+          },
+          {
+            "title": "There and Back Again: Patent Office Reverts to PTAB Control over IPR Petitions",
+            "url": "https://patentdocs.org/2026/11/16/there-and-back-again-patent-office-reverts-to-ptab-control-over-ipr-petitions/",
+            "date": "2026-11-17",
+            "meta": "Patent Docs",
+            "summary": "By Kevin E. Noonan – A little more than a year after dramatically changing the infrastructure of how petitions to the Patent Trial and Appeal Board were assessed and approved (see “Revision to Rules of Practice Before th",
+            "is_new": false,
+            "_sort": "2026-11-17"
+          },
+          {
+            "title": "Syngenta Crop Protection AG v. UPL Ltd. (Fed. Cir. 2026)",
+            "url": "https://patentdocs.org/2026/11/10/syngenta-crop-protection-ag-v-upl-ltd-fed-cir-2026/",
+            "date": "2026-11-11",
+            "meta": "Patent Docs",
+            "summary": "By Kevin E. Noonan – The province of the post-grant review (PGR) provisions of the Leahy-Smith America Invents Act under 35 U.S.C. §§ 321–329 permits a challenger to assert invalidity for anticipation under 35 U.S.C. § 1",
+            "is_new": false,
+            "_sort": "2026-11-11"
+          },
+          {
+            "title": "The Mental Process Exception to Patentability is Absurd, but Here’s a Quick Fix",
+            "url": "https://patentdocs.org/2026/10/28/the-mental-process-exception-to-patentability-is-absurd-but-heres-a-quick-fix/",
+            "date": "2026-10-29",
+            "meta": "Patent Docs",
+            "summary": "By Michael Borella – Grab a pencil. Now train a large language model. Not a big one, mind you. Let’s go small, something in the range of a few billion parameters, trained on a modest corpus of a trillion or so tokens. Co",
+            "is_new": false,
+            "_sort": "2026-10-29"
+          },
+          {
+            "title": "Judge Newman Suspension Matter Transferred to 11th Circuit",
+            "url": "https://patentdocs.org/2026/10/15/judge-newman-suspension-matter-transferred-to-11th-circuit/",
+            "date": "2026-10-16",
+            "meta": "Patent Docs",
+            "summary": "By Kevin E. Noonan – In many corners, Supreme Court Chief Justice John Roberts has come under criticism, justified or not, over the performance of the Court in the second Trump Administration. Last week, the Chief took s",
+            "is_new": false,
+            "_sort": "2026-10-16"
+          }
+        ]
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "i0",
+          "label": "Getty Images los",
+          "title": "Getty Images loses AI copyright appeal in ‘disappointing result for the creative industries’ - Arts Professional",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1J2dnBZNTlOZjYxSHFnY296eGRRb01pQXNaTHV6dGlPSWdoQzFjbXp2YzBoVFliaVRhQjlLenNkZWtlcGs3R1hZc2NZUVJmeEEyS3A2T0ZqUFVkVVJMR1FtRUxRVjNOU085QzZRVWpzcTV5QXZDU2hveUN6eDYyU1RRV0l0NWlUS0FFNlFxM2VlMkV2Um90b0M2Q2NkMzNmcWxhYm81UHdYLVBueUZvbFZQYzZUdlM2WEVXQkhwcjE1Qng2Q3RsdnB3?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "c_著作權",
+          "label": "著作權",
+          "group": "concept"
+        },
+        {
+          "id": "i1",
+          "label": "Congress Hands C",
+          "title": "Congress Hands Control of AI Copyright Office to Trump - The Daily Cartoonist",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSnhNRUZfeHRENW1XRl8wdVJCdmU2YUJBXy1EN2hGV1Zja1RwU0R4T2swV2tROFFaUGdsb1JaRUh2bmxBcUdYOU9BR2Q3X2djSGtGVFVpcDB2V25Xb21wWGRPSWtnMldaRHQ1bXo1ejZPakg0VlRjQjVJQ2FMRExIU19iOHNQYklmUm1lMEZhQy1hUlNKbzdHNkNfc2V0d08zTDJ3SFowSDM1TWts?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i2",
+          "label": "Stability’s UK a",
+          "title": "Stability’s UK appeal victory leaves AI-copyright risks unresolved - World Trademark Review (WTR)",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb2s0VFRlQWZpR2tNWVJBZmtaaHlGdWtYUVBMTGY4SEhFMXZ4UmFYaldWcmwtT3kwS1RRQXNaeHJuNktXczRGM19EVUlyd2IwX29NUVMtM1BOYmExYWxOTkhRNWtvWnNmMUViVW5uT2Z6QVNoQmRwRmpmd05SbXlxSFFFdEhWb1hndGE1T0VhM3lWMFF1cG1sUUVUc19LbjZhQUxhaHRfUnJiakRheUp3?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "c_商標",
+          "label": "商標",
+          "group": "concept"
+        },
+        {
+          "id": "i3",
+          "label": "Generative AI Co",
+          "title": "Generative AI Copyright: Law & Litigation - AIMultiple",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SSlVlX1pRaUZRTWVGV19nd2NwMVUyMkZTcjVxdEhKMi1PNWRxX1YtSWdXeHBVMEJ3emtWTzBCS0tFZU9vcHp2c0Vwa0dvdDg0YmNOZ2NGZmdRUQ?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "c_生成式AI",
+          "label": "生成式AI",
+          "group": "concept"
+        },
+        {
+          "id": "i4",
+          "label": "Third Circuit sk",
+          "title": "Third Circuit skips redo of landmark AI copyright case - Courthouse News Service",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2s0SDVQUWNqcEVIdjd3RlNEQ0JYSjFLVUZqMzdYeXJRc3lPamlrNTUtUllGdFdxRDUyRVdGZnpZOHRQUGFPR1hvamJockhTMHNQYmN3LUFqTm1lWFpIN2JHSW0xbDN6MTFLWkNQdHE0aUtKX1ZmVjhlT2lfaFJZbEd4Q3V1clRQYi15UjFB?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "c_訴訟",
+          "label": "訴訟",
+          "group": "concept"
+        },
+        {
+          "id": "i5",
+          "label": "From Judicial Ad",
+          "title": "From Judicial Adaptation to Statutory Frameworks: AI Copyright Regulation in Russia and Kazakhstan - Wolters Kluwer",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPXzFpTnFDdmFFeUt2SG80SzhtdjNiVTFKWmhEdkdPVnRIRmwwTlZrSEltcng1NGdyOWtndFBmSFg1T0k0ZndHeTQza0xkbkhBWHNSUmpHYmE5NVBMU3hJTnF2ZFd6YXRUSkVyb2NyemNmRnAwM1pRUklYOE8yeDhzdW41bWxUV2ptcE1LMlRBOGNiRUZHMXU0NHU1c3ZtbTYxYndXQUhsRDIwaDBHV0tjbDRnZmxOcXFDSlZuN01nZ1VhMDJTSEtBTFVHb3Y4VjBqOHdVVVFhcWlmX0RydHdKMFFwaTI?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i6",
+          "label": "'Tung Tung Tung ",
+          "title": "'Tung Tung Tung Sahur' Is Free: U.S. Federal Court Dismisses Copyright Claims Over AI-Generated Meme Character - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONUpTUFFoZWw4X2dBNG5sZWV4em8yX01qWDRFX25pVmlza0JsUEkybzFoLThGY1oyRWQzTF9ZTlBGWHRmSmt1bTV3RWc0VDI0QTRndUtVN2Zvb3JnaVA2N3NJMGVvVUhocEJCY0FtZjI1b2k2WWVIWlY2NGFRc1ExRnJwR2swUQ?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i7",
+          "label": "【北美智權報】數發部、智慧局與鴻",
+          "title": "【北美智權報】數發部、智慧局與鴻海台達電齊聚！德勤攜手台灣商標協會12/15剖析AI智財管理新局| 2026 年 11 月 30 日 - 北美智權",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PZjk0LWZYTnRCbGRkN3M0YUsxY0V2S2JZMGQ5cHRQdGlDQTBKRlJDN3JyeHh0Uk5FTUJZX0c5WkxTTm85dUdibg?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i8",
+          "label": "Julia Louis-Drey",
+          "title": "Julia Louis-Dreyfus Files 4 Trademarks to Fight AI Infringement - Gerben IP",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcElRNHQ1QkFOYXVLeWRFWFhLMHNNdW9jdlJJNWE5aHpCS1BLMVp3RnRNMF9qbWl3X251cHA2U0hHMnNpcm5XR3RmM1FQUnIwaXhnMkFDVGIwdXNwQ2REbm5nNUMyekZHUjlCNFFhMVpmLS00cTQ0YXl2OV92YUtjeW5vOERmeWRiVEpuU2drNVZyMzZpTm14ZzhzYw?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i9",
+          "label": "NBA／詹皇告運動博彩App盜用",
+          "title": "NBA／詹皇告運動博彩App盜用綽號和AI分身控侵害商標權| NBA | 運動 - UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mOThveF9WVEJoUHRMc2FPRjUzRjMzWEdEd0l2dGFhQkVrZjRJb0FxY3F4QlBXbjhJQU9pdklnSWZJWXZfNEF3TlNuU0czV2tJ?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i10",
+          "label": "詹姆斯告博彩分析App開發商，控",
+          "title": "詹姆斯告博彩分析App開發商，控AI假代言、侵害「Bron」商標權 - maygoddejia.com.tw",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XTXVHQ0NjeHlzSFNXUGdscnZTUURmWUEtdEl2MUI0ZzBxWm9zM1QwSnNyVmhTcFJOcVJLcXU2VHRwT2JhdDBGNHExSFBFLWJYa09HLVFPbEN4cjB4YjRuMjJrSHhhSWJNZVpV?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i11",
+          "label": "詹姆斯告博彩分析App開發商，控",
+          "title": "詹姆斯告博彩分析App開發商，控AI假代言、侵害「Bron」商標權 - 蕃新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWc2J5c0tianBpdjNGTU5YY0RSZXotUG12UktYWUtiU0VSNHBXRkdNeTJnWWJETWhJRFRLNWcwS2ZlR3M3dXJwN25FQWNLaWZoUUE?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i12",
+          "label": "LeBron James sue",
+          "title": "LeBron James sues sports betting app over AI likeness, trademark infringement - Courthouse News Service",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVmlFT2JRS2pwTGJ1bmV6Mnh6aDNaa3ZvY2Z6ZzZ5Y2VDU3FSRm5WTmJZdUFJNFlpZE5IaTNpNEZkbnhMRFdFUFBkT3U1eU9ncWU3dWlOWUpjVWhCamF1cmFmQW95SnkweE85YnR0eXZ2RzFXcWpWZS1pVG0yYlk0MUxlcUdicUdZSXh1NVZCdlFMSm05WWFVNm9zRFBJYUtDLUM4b1JZTm9yZEk?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i13",
+          "label": "Elice Group完成模組化",
+          "title": "Elice Group完成模組化AI資料中心「PMDC」商標註冊 - BigGo 財經",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OZnpMRkF3Q2thV3BqTDY4UWo4R1VYVW5TRXVPRlJ6am9iU0l0bDZoU3JiNXQ3a3hmMVhPVnpMbWJiNVU0V3diX1IwWkFMRFVFTE5QNWlsWEFWUW5sYUpMeTV6QXJnaFMxZFFTdlUxeF9uMGtCaEJvYUdn?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i15",
+          "label": "USPTO researchin",
+          "title": "USPTO researching AI-driven patent publication modernization - FedScoop",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOGd4WFlkQTZwS0IzWjVOdWE4OHF5UGkyc3VqNTFHbm5icWoyMUY2NHkycGZVSWZNMUNGemJPdk5aRkx6dDhVSC1UN3pFU1pvcU94M21mT211Z1RRRjNlRlhiNGFNOXVEWEc1dVR1d1Y1Y1JJenJWaFVlWWlobVMtak1RWGIwT0J6VXc?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "c_專利",
+          "label": "專利",
+          "group": "concept"
+        },
+        {
+          "id": "i16",
+          "label": "USPTO Seeks AI S",
+          "title": "USPTO Seeks AI Solutions for Patent Modernization - ExecutiveGov",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQldiekp6TkxkNHBqbGxjQUl0UC12bG15RWJwSHIwTUJuMzhESktHckxqeXZ3Yk9LcmNjYmY4ODlOT0dQU1d3bURtbk9VRERkamtueHI3R0hhQkFHMVFtb3d2VVhNMFZVTWRLNkRGQXV5Z29IVmJXQm9XNm9YbW84UjRHaVh5c1gzeWZHc1h4YnlCNzQzVFE?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i17",
+          "label": "Peer-reviewed st",
+          "title": "Peer-reviewed study finds US patent office’s AI patent dataset inflated by false positives - R&D World",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRU1UYXl6X2Y5LWVHeFJ2UzBRSkVoSnVTRnZGTWU5a0s0aFZiRGJoTVhoQmNSN3c3cy1SdlRwWkZCQ3BZdm9ELWh6aHM0X0Z0a0FqaDViNThqNE1ZdjRXZ2tHbWtma2laN3ZHc1RqR1FRNUlHRVZlUy1fYnVCVE81TXNB?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "c_訓練資料",
+          "label": "訓練資料",
+          "group": "concept"
+        },
+        {
+          "id": "i18",
+          "label": "There and Back A",
+          "title": "There and Back Again: Patent Office Reverts to PTAB Control over IPR Petitions",
+          "url": "https://patentdocs.org/2026/11/16/there-and-back-again-patent-office-reverts-to-ptab-control-over-ipr-petitions/",
+          "group": "item"
+        },
+        {
+          "id": "i20",
+          "label": "The Mental Proce",
+          "title": "The Mental Process Exception to Patentability is Absurd, but Here’s a Quick Fix",
+          "url": "https://patentdocs.org/2026/10/28/the-mental-process-exception-to-patentability-is-absurd-but-heres-a-quick-fix/",
+          "group": "item"
+        },
+        {
+          "id": "i21",
+          "label": "Judge Newman Sus",
+          "title": "Judge Newman Suspension Matter Transferred to 11th Circuit",
+          "url": "https://patentdocs.org/2026/10/15/judge-newman-suspension-matter-transferred-to-11th-circuit/",
+          "group": "item"
+        }
+      ],
+      "edges": [
+        {
+          "from": "i0",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i1",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i2",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i2",
+          "to": "c_商標"
+        },
+        {
+          "from": "i3",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i3",
+          "to": "c_生成式AI"
+        },
+        {
+          "from": "i4",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i4",
+          "to": "c_訴訟"
+        },
+        {
+          "from": "i5",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i6",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i6",
+          "to": "c_訴訟"
+        },
+        {
+          "from": "i7",
+          "to": "c_商標"
+        },
+        {
+          "from": "i8",
+          "to": "c_商標"
+        },
+        {
+          "from": "i8",
+          "to": "c_訴訟"
+        },
+        {
+          "from": "i9",
+          "to": "c_商標"
+        },
+        {
+          "from": "i10",
+          "to": "c_商標"
+        },
+        {
+          "from": "i11",
+          "to": "c_商標"
+        },
+        {
+          "from": "i12",
+          "to": "c_商標"
+        },
+        {
+          "from": "i12",
+          "to": "c_訴訟"
+        },
+        {
+          "from": "i13",
+          "to": "c_商標"
+        },
+        {
+          "from": "i15",
+          "to": "c_專利"
+        },
+        {
+          "from": "i16",
+          "to": "c_專利"
+        },
+        {
+          "from": "i17",
+          "to": "c_專利"
+        },
+        {
+          "from": "i17",
+          "to": "c_訓練資料"
+        },
+        {
+          "from": "i18",
+          "to": "c_專利"
+        },
+        {
+          "from": "i20",
+          "to": "c_專利"
+        },
+        {
+          "from": "i21",
+          "to": "c_訴訟"
+        }
+      ]
+    }
+  },
+  {
+    "id": "music-ip",
+    "name": "音樂智財與投資",
+    "desc": "音樂 NFT・版稅・數位音樂授權・IP 金融（論文核心）",
+    "area": "國際",
+    "group": null,
+    "columns": [
+      {
+        "label": "📰 新聞（中・英）",
+        "items": [
+          {
+            "title": "David Bowie raised $55 million by turning future music royalties into bonds in 1997; how the rock star ma - The Times of India",
+            "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPVHA2ZER0cnhUYTFZLVpUNFVCU0hTaEVOTE52VHBHQkZXN2E2aXBkRW02WFZQeWRIWWRJb3o3Ukl3NHNnRmxkUDBhMUZQU1JOLVlJVVpWRTRPS3ViY0RrdUpwVGtWalBxYjhrTXhocEp5WkJlZTFSbDZVR2JHVjh4Yk1uOWNUci1pQTV2NXZnZjR6cGpxZFNQVXdKTElTdWp4ZjZpcFNmWjNXNzNPY0lRcVNRWmNxdnd0TXpzeWhiT0ZzZ1FvRzdiak5iTHBvQWl3azNVb3dQdnBxUTBpQkR3bmhBVmlNZ2FQRGNsbEl1WnpESjNrd2NmRmw0MzByXzFnLTl4bzV4QTZERG10S1hEY0NTa3JhRWtkeWpfcXdUOEoxYnJaMzNLbGRCeTdiT2pfVXBGanNCVjBpV2VXbkVYX1M1TEp5QdIBywJBVV95cUxQZkU3RldERmVlMUVEaTd0MW92ZWpUNnB3bWI1N0xpVmdweEdwcnljZG40ZTgzVWx5X1MxLTJ3c1Rwa1ZxNnBTNWswb2hJOEZHNGg1Q3NoVlhSYi1GVnI1OFVuVnNiajUzc2k5b3JLUWJmNVMyUHo5ajBRQTFRb3ZpMW9ZemZqU2RoUGNMbEpsQTlrZGVBeTM0OURqczA4cWJfRHg0bWhQVFhsZXliaUVQZ0NrNlRNdk9Qekp4Ml9sNmlrYlkyaUJrSDQwTzRKRlppLXRUOTRGU1hzYWJxRFkzNEpvYmlKa2pINDhsOVdCYWtrZ0NWQW9fa3hxTmlVeF9GWmNzMnlWalQ1RUNxU2Zxcnp1UnNjcHRFLW5SVTY3N19ycjluS05Tc0hqZzAyWjQxSnNmNUF1M3ZFelV2UUl6NlJ4QmxzWHBWalBz?oc=5",
+            "date": "2026-12-14",
+            "meta": "The Times of India",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-14"
+          },
+          {
+            "title": "環球音樂聯手淡馬錫投資大中華區及海外華人版權庫豪擲8億美元拓華語音樂版圖- 東張+ - myTV SUPER",
+            "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPNi02R3dDOTZPeF90a2M2bEIxZ1RGeFRsRjFCR1ozRFl3OVdGajhrWl9ZRlVkVG14WTRmRGw5ZEVzN0tySVIzTG9EdzNHbGo2WGNVT1E0SWp2Mktld1lkbFhwWGE2Z3NQc3lTZlhoWmFYTUZvWUhjQmtyTFFMckE0bkRpUjRwN3Z2Y2t0VEI5UUEyYU1PWkNLUGVXQlRSa2xXM3FxVmkyc19RQk9kTUtEb1l6eDZ6Yktlc3JuTzJINDlwVVFyOHREb3BKMDd0N0p3TlFWMTdScktJNG5zNnRHN1M3UUJFQUdJeDgzNkwzTV9KU0lTVGJLM1pvcVR1YWNLYTIzZXpJNHNNVUQ4U1NaV2ItREdHSG1WZWNLT01kdkFDSGR3cEVUUnFmbTNFSVN2R1hfVWVqYnpnOUxNeU8teHROYXVra1lwMGVxeDNWeDJ6c0RXZDVsQk5aaWV2MTJoaTNNZWIyN1Vpc2djbHNBMmV2anBUNWVRZzlIMVhkOTZlb29YU0RhaHpxNjJER05BVy1iR1VHUjJ0a0FjSWxPQkgzaEIwVy1KQ0tBXzI5TmRtaXhNVXB0V0lRTkdtcjA2aU00ZE95TDNVTkMyM2l4M25PMjZqc3A2eUowNWstVGhVbHhrZWRqVC12bEROWnRTNmdraVdBYkdYeF9uXy00a2dUTXFrWTFkS01rMkFDTTlkNGtyTDl1NFI4MTZDLWpZcURnYmlldy1JX0xjUkFZT1pqdmJrUGlzbVljWUtMWGw2Zw?oc=5",
+            "date": "2026-12-12",
+            "meta": "myTV SUPER",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-12"
+          },
+          {
+            "title": "【即時新聞】環球音樂集團(UMGNF)攜手淡馬錫斥資8億美元，鎖定大中華音樂版權 - CMoney投資網誌",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOGp2N2pMNm1mS0U1d09YWEZPM2UzY2E3dkliVXc1TXFjUkFzTnFQRUV1UnczX3hVcGhQRUFrTld2Y1NEZ1FRX1VZWXZObmZ3MXFSb0U2YkhhQWpoazJuSnBhSlNCc3JFekMzZ3prR28wUUV3NXNTQzVxTHh2RXpadHNndEM1c3FKeG9HS0xhLWk?oc=5",
+            "date": "2026-12-11",
+            "meta": "CMoney投資網誌",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-11"
+          },
+          {
+            "title": "淡馬錫攜手環球音樂，透過海峽音樂投入8億美元布局華語音樂版權 - BigGo 財經",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FR202SElvT3NKRFo3cTVWa0czUjdXdjNEVzNmajd1MWFaazd3RDJKWUppU1BSMlJMNDk5TnoyU1FxX0NYcWxqOTdsRm5VaXdzd1JqMFFSWTFSRmdtZ04zd3NnbkFiNlp3Tl80RW9KOWZFUmhXb25MSmhB?oc=5",
+            "date": "2026-12-11",
+            "meta": "BigGo 財經",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-11"
+          },
+          {
+            "title": "蘇永康回歸台灣歌壇！3首神曲版稅＋簽約金夠買房 - 東森電視",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52VUs3WTNTbEw5OWNTNFhXa2p2cXhZZllwTUtFTXFRNjhPR2dnc0N2ZWpFdndJZ0xnNzZNSXRlOFFZLUlJSTBXclpiQQ?oc=5",
+            "date": "2026-12-11",
+            "meta": "東森電視",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-11"
+          },
+          {
+            "title": "Global value of music copyright reaches $51.1 billion in 2025 - RouteNote",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4Q1JUaWF6R3k0enF6bFJWWUxmUGVscDhOdUhhNmRHeWU1bkk2b3NMcmxjZ0R5S2ptcnZ1UENfRzNyNzBmazFVV20yN3MwaDZWdndKRXJ3Vk5fQkJ0SUNud05tUGo2dExMTkhha2t6V3NYenhkME4zTTZhTUU?oc=5",
+            "date": "2026-12-10",
+            "meta": "RouteNote",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-10"
+          },
+          {
+            "title": "Global value of music copyright grew 7.6% to $51.1bn in 2025 - Music Ally",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZEJzMGRxYlRGUEJ4eVVPdTI0d185V2xOTmdRVFI1R3Jrb1BqT1NNYWQydl9fQ1pfNjlNNU1tZ18yNVRTTUtuWGp5RHZncUVfQWZpWGZtcDF2RlZZUmt4ZmFPYURoVVBtVGU0VklvQlJnVHhOWnpJS2xOZV9TSmZZS3R4SQ?oc=5",
+            "date": "2026-12-08",
+            "meta": "Music Ally",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-08"
+          },
+          {
+            "title": "Lil Durk Wants to Put His Music Royalties Up for a Bail Bond. How Would That Work? - Billboard",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVU1xLXFSaGVsUGFNU19mYmM4azhNNjV0ZkNCSTJvTWk3VUFId2NlSy0ybThfSVNPcVZRUFJTVnp2OTl0UlBZZmRreHl2MU9IMDUyYXpWbnFIN1VtUlN6VUE5cUd0Vk9FME1VZ21ZTElnRzYwNzY3clVDYURoVkEtUg?oc=5",
+            "date": "2026-12-08",
+            "meta": "Billboard",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "label": "📚 學術論文（NFT・版權・智能合約）",
+        "items": [
+          {
+            "title": "Application of Smart Contract in Transaction of NonFungible Token: Legality, Risk and Critical Evaluation Against Existing Legal Framework in Indonesia",
+            "url": "https://doi.org/10.5281/zenodo.25088897",
+            "date": "2026-12-11",
+            "meta": "OpenAlex · Prananda Rahandy Rizki, Umaira Hayuning Anggayasti, Syukur Muhammad Febrian · Zenodo (CERN European Organization for Nuclear Research)",
+            "summary": "The emergence of Non-Fungible Tokens (NFTs) has transformed the digital economy by facilitatingthe ownership and transfer of distinct digital assets through blockchain technology. Smart contracts are integral toNFT trans",
+            "is_new": true,
+            "_sort": "2026-12-11"
+          },
+          {
+            "title": "Governance models for blockchain in creative industries: state of the art and future directions",
+            "url": "https://doi.org/10.3389/ejcmp.2026.17368",
+            "date": "2026-11-23",
+            "meta": "OpenAlex · Liney Manjarrés-Henríquez, Danilo Torres-Pimiento · European Journal of Cultural Management and Policy",
+            "summary": "Blockchain is often framed as a governance mechanism for creative industries, offering new ways to record provenance, manage rights and distribute value. Yet its governance implications extend beyond technical functional",
+            "is_new": false,
+            "_sort": "2026-11-23"
+          },
+          {
+            "title": "INTELLECTUAL PROPERTY RIGHTS IN ART AND ARCHITECTURE",
+            "url": "https://doi.org/10.5281/zenodo.24158027",
+            "date": "2026-11-12",
+            "meta": "OpenAlex · CHAKRABORTY Sudhangshu, MAJUMDER Mun · Zenodo (CERN European Organization for Nuclear Research)",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-11-12"
+          },
+          {
+            "title": "Blockchain-Based Ecosystems for Digital Art: A Survey of NFT Technologies, Adoption Barriers, and Implementation Challenges",
+            "url": "https://doi.org/10.1145/3861038",
+            "date": "2026-11-04",
+            "meta": "OpenAlex · Ruiqiang Li, Brian Yecies, Qin Wang · ACM Computing Surveys",
+            "summary": "This paper examines the transformative impact of blockchain technology and non-fungible tokens on the visual arts sector. We explore how NFT innovations are reshaping digital art creation, distribution, and monetization",
+            "is_new": false,
+            "_sort": "2026-11-04"
+          },
+          {
+            "title": "Intellectual Property in Digital India",
+            "url": "https://doi.org/10.5281/zenodo.24022965",
+            "date": "2026-11-04",
+            "meta": "OpenAlex · Kamakshi Singh · Zenodo (CERN European Organization for Nuclear Research)",
+            "summary": "The rapid digitalisation of contemporary society has transformed the creation, ownership, distribution, and commercialisation of intellectual property. In India, the growing use of digital platforms, artificial intellige",
+            "is_new": false,
+            "_sort": "2026-11-04"
+          },
+          {
+            "title": "Digital Ownership and NFT Transactions: A Maqāṣid al-Mu‘āmalāt Bin Bayyah Method in Islamic Economic Law",
+            "url": "https://doi.org/10.15575/am.v13i2.55072",
+            "date": "2026-11-01",
+            "meta": "OpenAlex · Yasid Yasid, Husein Aziz, Muhammad Munir · Al-Muamalat Jurnal Ekonomi Syariah",
+            "summary": "The development of blockchain technology is associated with the use of Non-Fungible Tokens (NFTs) as digital transaction instruments, raising legal questions concerning ownership, contractual validity, and compliance wit",
+            "is_new": false,
+            "_sort": "2026-11-01"
+          },
+          {
+            "title": "Legal Validity of NFT Transactions Involving Cinematographic Films: Copyright Assignment, Licensing and Infringement under the Indian Copyright Act, 1957",
+            "url": "https://doi.org/10.63108/ijlmh.13119",
+            "date": "2026-10-29",
+            "meta": "OpenAlex · Ardra Ann Mathew, V Anesha · International Journal of Law Management & Humanities",
+            "summary": "Ownership of non-fungible tokens (NFTs) associated with cinematograph films is advertised, whereas Indian copyright law makes any transfer of a right in a film by way of assignment or licence possible only if it complies",
+            "is_new": false,
+            "_sort": "2026-10-29"
+          }
+        ]
+      },
+      {
+        "label": "⚖️ 美國判決",
+        "items": []
+      }
+    ],
+    "charts": {
+      "index_table": [
+        {
+          "ticker": "RSVR",
+          "name": "Reservoir Media",
+          "last": 10.77,
+          "chg_1y": 44.0
+        },
+        {
+          "ticker": "WMG",
+          "name": "Warner Music",
+          "last": 33.93,
+          "chg_1y": 21.8
+        },
+        {
+          "ticker": "UMG.AS",
+          "name": "Universal Music",
+          "last": 17.94,
+          "chg_1y": -17.4
+        },
+        {
+          "ticker": "SPOT",
+          "name": "Spotify",
+          "last": 630.42,
+          "chg_1y": 9.2
+        },
+        {
+          "ticker": "INDEX",
+          "name": "音樂 IP 金融指數",
+          "last": null,
+          "chg_1y": 14.4
+        }
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "i0",
+          "label": "David Bowie rais",
+          "title": "David Bowie raised $55 million by turning future music royalties into bonds in 1997; how the rock star ma - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPVHA2ZER0cnhUYTFZLVpUNFVCU0hTaEVOTE52VHBHQkZXN2E2aXBkRW02WFZQeWRIWWRJb3o3Ukl3NHNnRmxkUDBhMUZQU1JOLVlJVVpWRTRPS3ViY0RrdUpwVGtWalBxYjhrTXhocEp5WkJlZTFSbDZVR2JHVjh4Yk1uOWNUci1pQTV2NXZnZjR6cGpxZFNQVXdKTElTdWp4ZjZpcFNmWjNXNzNPY0lRcVNRWmNxdnd0TXpzeWhiT0ZzZ1FvRzdiak5iTHBvQWl3azNVb3dQdnBxUTBpQkR3bmhBVmlNZ2FQRGNsbEl1WnpESjNrd2NmRmw0MzByXzFnLTl4bzV4QTZERG10S1hEY0NTa3JhRWtkeWpfcXdUOEoxYnJaMzNLbGRCeTdiT2pfVXBGanNCVjBpV2VXbkVYX1M1TEp5QdIBywJBVV95cUxQZkU3RldERmVlMUVEaTd0MW92ZWpUNnB3bWI1N0xpVmdweEdwcnljZG40ZTgzVWx5X1MxLTJ3c1Rwa1ZxNnBTNWswb2hJOEZHNGg1Q3NoVlhSYi1GVnI1OFVuVnNiajUzc2k5b3JLUWJmNVMyUHo5ajBRQTFRb3ZpMW9ZemZqU2RoUGNMbEpsQTlrZGVBeTM0OURqczA4cWJfRHg0bWhQVFhsZXliaUVQZ0NrNlRNdk9Qekp4Ml9sNmlrYlkyaUJrSDQwTzRKRlppLXRUOTRGU1hzYWJxRFkzNEpvYmlKa2pINDhsOVdCYWtrZ0NWQW9fa3hxTmlVeF9GWmNzMnlWalQ1RUNxU2Zxcnp1UnNjcHRFLW5SVTY3N19ycjluS05Tc0hqZzAyWjQxSnNmNUF1M3ZFelV2UUl6NlJ4QmxzWHBWalBz?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "c_版稅",
+          "label": "版稅",
+          "group": "concept"
+        },
+        {
+          "id": "i1",
+          "label": "環球音樂聯手淡馬錫投資大中華區及",
+          "title": "環球音樂聯手淡馬錫投資大中華區及海外華人版權庫豪擲8億美元拓華語音樂版圖- 東張+ - myTV SUPER",
+          "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPNi02R3dDOTZPeF90a2M2bEIxZ1RGeFRsRjFCR1ozRFl3OVdGajhrWl9ZRlVkVG14WTRmRGw5ZEVzN0tySVIzTG9EdzNHbGo2WGNVT1E0SWp2Mktld1lkbFhwWGE2Z3NQc3lTZlhoWmFYTUZvWUhjQmtyTFFMckE0bkRpUjRwN3Z2Y2t0VEI5UUEyYU1PWkNLUGVXQlRSa2xXM3FxVmkyc19RQk9kTUtEb1l6eDZ6Yktlc3JuTzJINDlwVVFyOHREb3BKMDd0N0p3TlFWMTdScktJNG5zNnRHN1M3UUJFQUdJeDgzNkwzTV9KU0lTVGJLM1pvcVR1YWNLYTIzZXpJNHNNVUQ4U1NaV2ItREdHSG1WZWNLT01kdkFDSGR3cEVUUnFmbTNFSVN2R1hfVWVqYnpnOUxNeU8teHROYXVra1lwMGVxeDNWeDJ6c0RXZDVsQk5aaWV2MTJoaTNNZWIyN1Vpc2djbHNBMmV2anBUNWVRZzlIMVhkOTZlb29YU0RhaHpxNjJER05BVy1iR1VHUjJ0a0FjSWxPQkgzaEIwVy1KQ0tBXzI5TmRtaXhNVXB0V0lRTkdtcjA2aU00ZE95TDNVTkMyM2l4M25PMjZqc3A2eUowNWstVGhVbHhrZWRqVC12bEROWnRTNmdraVdBYkdYeF9uXy00a2dUTXFrWTFkS01rMkFDTTlkNGtyTDl1NFI4MTZDLWpZcURnYmlldy1JX0xjUkFZT1pqdmJrUGlzbVljWUtMWGw2Zw?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "c_投資/基金",
+          "label": "投資/基金",
+          "group": "concept"
+        },
+        {
+          "id": "i2",
+          "label": "【即時新聞】環球音樂集團(UMG",
+          "title": "【即時新聞】環球音樂集團(UMGNF)攜手淡馬錫斥資8億美元，鎖定大中華音樂版權 - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOGp2N2pMNm1mS0U1d09YWEZPM2UzY2E3dkliVXc1TXFjUkFzTnFQRUV1UnczX3hVcGhQRUFrTld2Y1NEZ1FRX1VZWXZObmZ3MXFSb0U2YkhhQWpoazJuSnBhSlNCc3JFekMzZ3prR28wUUV3NXNTQzVxTHh2RXpadHNndEM1c3FKeG9HS0xhLWk?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i4",
+          "label": "蘇永康回歸台灣歌壇！3首神曲版稅",
+          "title": "蘇永康回歸台灣歌壇！3首神曲版稅＋簽約金夠買房 - 東森電視",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52VUs3WTNTbEw5OWNTNFhXa2p2cXhZZllwTUtFTXFRNjhPR2dnc0N2ZWpFdndJZ0xnNzZNSXRlOFFZLUlJSTBXclpiQQ?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i5",
+          "label": "Global value of ",
+          "title": "Global value of music copyright reaches $51.1 billion in 2025 - RouteNote",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4Q1JUaWF6R3k0enF6bFJWWUxmUGVscDhOdUhhNmRHeWU1bkk2b3NMcmxjZ0R5S2ptcnZ1UENfRzNyNzBmazFVV20yN3MwaDZWdndKRXJ3Vk5fQkJ0SUNud05tUGo2dExMTkhha2t6V3NYenhkME4zTTZhTUU?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "c_著作權",
+          "label": "著作權",
+          "group": "concept"
+        },
+        {
+          "id": "i6",
+          "label": "Global value of ",
+          "title": "Global value of music copyright grew 7.6% to $51.1bn in 2025 - Music Ally",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZEJzMGRxYlRGUEJ4eVVPdTI0d185V2xOTmdRVFI1R3Jrb1BqT1NNYWQydl9fQ1pfNjlNNU1tZ18yNVRTTUtuWGp5RHZncUVfQWZpWGZtcDF2RlZZUmt4ZmFPYURoVVBtVGU0VklvQlJnVHhOWnpJS2xOZV9TSmZZS3R4SQ?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i7",
+          "label": "Lil Durk Wants t",
+          "title": "Lil Durk Wants to Put His Music Royalties Up for a Bail Bond. How Would That Work? - Billboard",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVU1xLXFSaGVsUGFNU19mYmM4azhNNjV0ZkNCSTJvTWk3VUFId2NlSy0ybThfSVNPcVZRUFJTVnp2OTl0UlBZZmRreHl2MU9IMDUyYXpWbnFIN1VtUlN6VUE5cUd0Vk9FME1VZ21ZTElnRzYwNzY3clVDYURoVkEtUg?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i8",
+          "label": "Application of S",
+          "title": "Application of Smart Contract in Transaction of NonFungible Token: Legality, Risk and Critical Evaluation Against Existing Legal Framework in Indonesia",
+          "url": "https://doi.org/10.5281/zenodo.25088897",
+          "group": "item"
+        },
+        {
+          "id": "c_NFT",
+          "label": "NFT",
+          "group": "concept"
+        },
+        {
+          "id": "c_區塊鏈",
+          "label": "區塊鏈",
+          "group": "concept"
+        },
+        {
+          "id": "c_智能合約",
+          "label": "智能合約",
+          "group": "concept"
+        },
+        {
+          "id": "i9",
+          "label": "Governance model",
+          "title": "Governance models for blockchain in creative industries: state of the art and future directions",
+          "url": "https://doi.org/10.3389/ejcmp.2026.17368",
+          "group": "item"
+        },
+        {
+          "id": "i11",
+          "label": "Blockchain-Based",
+          "title": "Blockchain-Based Ecosystems for Digital Art: A Survey of NFT Technologies, Adoption Barriers, and Implementation Challenges",
+          "url": "https://doi.org/10.1145/3861038",
+          "group": "item"
+        },
+        {
+          "id": "i13",
+          "label": "Digital Ownershi",
+          "title": "Digital Ownership and NFT Transactions: A Maqāṣid al-Mu‘āmalāt Bin Bayyah Method in Islamic Economic Law",
+          "url": "https://doi.org/10.15575/am.v13i2.55072",
+          "group": "item"
+        },
+        {
+          "id": "i14",
+          "label": "Legal Validity o",
+          "title": "Legal Validity of NFT Transactions Involving Cinematographic Films: Copyright Assignment, Licensing and Infringement under the Indian Copyright Act, 1957",
+          "url": "https://doi.org/10.63108/ijlmh.13119",
+          "group": "item"
+        },
+        {
+          "id": "c_授權",
+          "label": "授權",
+          "group": "concept"
+        }
+      ],
+      "edges": [
+        {
+          "from": "i0",
+          "to": "c_版稅"
+        },
+        {
+          "from": "i1",
+          "to": "c_投資/基金"
+        },
+        {
+          "from": "i2",
+          "to": "c_投資/基金"
+        },
+        {
+          "from": "i4",
+          "to": "c_版稅"
+        },
+        {
+          "from": "i5",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i6",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i7",
+          "to": "c_版稅"
+        },
+        {
+          "from": "i8",
+          "to": "c_NFT"
+        },
+        {
+          "from": "i8",
+          "to": "c_區塊鏈"
+        },
+        {
+          "from": "i8",
+          "to": "c_智能合約"
+        },
+        {
+          "from": "i9",
+          "to": "c_區塊鏈"
+        },
+        {
+          "from": "i11",
+          "to": "c_NFT"
+        },
+        {
+          "from": "i11",
+          "to": "c_區塊鏈"
+        },
+        {
+          "from": "i13",
+          "to": "c_NFT"
+        },
+        {
+          "from": "i13",
+          "to": "c_區塊鏈"
+        },
+        {
+          "from": "i14",
+          "to": "c_NFT"
+        },
+        {
+          "from": "i14",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i14",
+          "to": "c_授權"
+        }
+      ]
+    }
+  },
+  {
+    "id": "blockchain-gov",
+    "name": "區塊鏈演算法治理",
+    "desc": "DAO・on-chain governance・智能合約治理（論文範圍）",
+    "area": "國際",
+    "group": null,
+    "columns": [
+      {
+        "label": "📰 新聞（中・英）",
+        "items": [
+          {
+            "title": "艾達幣ADA治理組織Intersect會員區遭駭 約4,400枚ADA被盜、會員證件外洩 - 品傳媒",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95cVlzRi1pREY2bEtpYkVwQVc1c1R0MHhyLTlrdnl3aG1tb1dDNmJhRGd4bUZ2V2lXYjU2OVQ4OVd5RVFfUTcyRGxQX0R3Y2s?oc=5",
+            "date": "2026-12-14",
+            "meta": "品傳媒",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-14"
+          },
+          {
+            "title": "區塊鏈借貸升級驚傳重複收費漏洞驗證節點緊急撤簽喊卡- 科技新聞 - PChome Online 新聞",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQlJENGx6djQ1eE5xaGlwYzBBTVBPV2ZlTGtzWkhfZWNJZ0o4NWkyTERvOVZ4a0NfVlVBWENEVVo2a01wNHNZU2xiZWptam9tSmE4VG9mVS1DVXFIUmJ5NWJ6R3dfelZlTHNrR1dpc19odVJWdDlodVlEamRmV1FFVy1QN0txYW9PSlhVRA?oc=5",
+            "date": "2026-12-13",
+            "meta": "PChome Online 新聞",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-13"
+          },
+          {
+            "title": "量子計算還沒攻破：區塊鏈可能先被自己的治理難住 - 鉅亨網",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05c1ZyNHJqc29WVmtRT1dCdWd6SnhNUXVsSERwa19WMGdNRThwZ25WN05pOUJjaWFTTWhCOUZQUnp2VjJIOWI4RllGX21DYmM?oc=5",
+            "date": "2026-12-09",
+            "meta": "鉅亨網",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-09"
+          },
+          {
+            "title": "Yuga Labs副总裁：ApeChain已重启，治理操作已将攻击者持有的1.3亿枚APE余额清零 - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54N2pfQ0Y2bzNqRE1xWEdCTmlxeW1pZmN6UXZyYUxRSU5FVXZRX3lpc2hmQVdXX0hjVllsY0tQMlZCa2ctdllWdmttN1VGaDdxZ181ODliRE5zTHZ4cEhSRWxfRlNFZw?oc=5",
+            "date": "2026-12-09",
+            "meta": "TradingView",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-09"
+          },
+          {
+            "title": "AI、區塊鏈加速金融創新 董事會應以治理與三道防線兼顧效率與穩健 - 資誠聯合會計師事務所PwC Taiwan",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jcWxUYlVLQ21rLVRGdUlYWWZJdUtKcmJPRzN4MmxudG5JZUY4ZFY3SXVjZ05ZRWZoZjlucGdYS3R6djM0WUFkd085Y0tUMGlhUW9vX0g3QkxJdmR4dDFwcUE0RVVmUXJTbG9wUU8tZw?oc=5",
+            "date": "2026-11-06",
+            "meta": "資誠聯合會計師事務所PwC Taiwan",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-11-06"
+          },
+          {
+            "title": "當區塊鏈風險離開鏈上——跨鏈世代的資安盲點與治理挑戰 - CIO Taiwan",
+            "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9VZzFkUEw5QjJQaEFsNE9ud2lPSGlJaG9ib3pCUW1WVHptM2JsQTVTX19VVXhRd3haZDA3dHZlR2VnNWp4?oc=5",
+            "date": "2026-06-10",
+            "meta": "CIO Taiwan",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-06-10"
+          }
+        ]
+      },
+      {
+        "label": "📚 學術論文",
+        "items": [
+          {
+            "title": "Kite: How to Delegate Voting Power Privately",
+            "url": "https://doi.org/10.1007/978-3-032-36697-9_17",
+            "date": "2027-02-02",
+            "meta": "OpenAlex · Kamilla Nazirkhanova, Vrushank Gunjur, X. Pilli Cruz-De Jesus · Lecture notes in computer science",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2027-02-02"
+          },
+          {
+            "title": "Perspectives: Why is Blockchain not Successful (Yet?)",
+            "url": "https://doi.org/10.2139/ssrn.7397798",
+            "date": "2026-12-29",
+            "meta": "OpenAlex · Nikhil Varma · SSRN Electronic Journal",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-29"
+          },
+          {
+            "title": "Cost, Power, and Participation in Decentralized Governance",
+            "url": "https://aisel.aisnet.org/icis2026/fintech/fintech/9",
+            "date": "2026-12-14",
+            "meta": "OpenAlex · Wei Wang, Dominik Gutt, Ting Li · AIS Electronic Library (AISeL)",
+            "summary": "How does reducing the cost of governance participation shape activity in decentralized platforms? We examine this question in decentralized autonomous organizations (DAOs), whose decentralized governance intends to encou",
+            "is_new": true,
+            "_sort": "2026-12-14"
+          },
+          {
+            "title": "Is Decentralizing Democratizing? Self-Organization and Unintended Centralization in Decentralized Social Media",
+            "url": "https://aisel.aisnet.org/icis2026/social/social/12",
+            "date": "2026-12-14",
+            "meta": "OpenAlex · Xiaoxiao Wang, Xue Bai, Subodha Kumar · AIS Electronic Library (AISeL)",
+            "summary": "Decentralized social media platforms promise to redistribute control over content curation from centralized algorithms to ordinary users, but whether this redistribution is genuinely democratizing user influence and broa",
+            "is_new": true,
+            "_sort": "2026-12-14"
+          },
+          {
+            "title": "Application of Smart Contract in Transaction of NonFungible Token: Legality, Risk and Critical Evaluation Against Existing Legal Framework in Indonesia",
+            "url": "https://doi.org/10.5281/zenodo.25088897",
+            "date": "2026-12-11",
+            "meta": "OpenAlex · Prananda Rahandy Rizki, Umaira Hayuning Anggayasti, Syukur Muhammad Febrian · Zenodo (CERN European Organization for Nuclear Research)",
+            "summary": "The emergence of Non-Fungible Tokens (NFTs) has transformed the digital economy by facilitatingthe ownership and transfer of distinct digital assets through blockchain technology. Smart contracts are integral toNFT trans",
+            "is_new": true,
+            "_sort": "2026-12-11"
+          },
+          {
+            "title": "Challenges in blockchain based democratic organizing: the case of Proof of Humanity",
+            "url": "https://doi.org/10.3389/fbloc.2026.1947578",
+            "date": "2026-12-11",
+            "meta": "OpenAlex · Tara Merk, Jamilya Kamalova, Sofia Cossar · Frontiers in Blockchain",
+            "summary": "Decentralized Autonomous Organizations (DAOs) have emerged as a promising governance innovation for online communities. While previous research has highlighted various challenges facing DAOs, knowledge about DAOs employi",
+            "is_new": true,
+            "_sort": "2026-12-11"
+          },
+          {
+            "title": "EU Investment Fund Law as Risk Mitigation Mechanism for Crypto Investments",
+            "url": "https://doi.org/10.1093/9780198913214.003.0010",
+            "date": "2026-12-10",
+            "meta": "OpenAlex · Dirk Andreas Zetzsche, Julia Sinnig · Oxford University Press eBooks",
+            "summary": "EU investment fund law subjects investment fund managers, depositaries, and the funds’ service providers to a comprehensive institutional risk-mitigation framework focusing on asset management, administration, safekeepin",
+            "is_new": true,
+            "_sort": "2026-12-10"
+          },
+          {
+            "title": "Systematizing DAO Governance: Design, Effective Decentralization, Resilience, and Economic Outcomes",
+            "url": "https://arxiv.org/abs/2611.40997v1",
+            "date": "2026-11-30",
+            "meta": "arXiv · Yash Madhwal, Vladimir Lebedev, Alexey Karanyuk et al.",
+            "summary": "Decentralized Autonomous Organizations (DAOs) combine formal governance rules with delegation, voting thresholds, execution constraints, emergency authority, and external dependencies. This paper systematizes DAO governa",
+            "is_new": false,
+            "_sort": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "label": "⚖️ 美國判決",
+        "items": []
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "i0",
+          "label": "艾達幣ADA治理組織Inters",
+          "title": "艾達幣ADA治理組織Intersect會員區遭駭 約4,400枚ADA被盜、會員證件外洩 - 品傳媒",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95cVlzRi1pREY2bEtpYkVwQVc1c1R0MHhyLTlrdnl3aG1tb1dDNmJhRGd4bUZ2V2lXYjU2OVQ4OVd5RVFfUTcyRGxQX0R3Y2s?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "c_治理",
+          "label": "治理",
+          "group": "concept"
+        },
+        {
+          "id": "i2",
+          "label": "量子計算還沒攻破：區塊鏈可能先被",
+          "title": "量子計算還沒攻破：區塊鏈可能先被自己的治理難住 - 鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05c1ZyNHJqc29WVmtRT1dCdWd6SnhNUXVsSERwa19WMGdNRThwZ25WN05pOUJjaWFTTWhCOUZQUnp2VjJIOWI4RllGX21DYmM?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i3",
+          "label": "Yuga Labs副总裁：Ape",
+          "title": "Yuga Labs副总裁：ApeChain已重启，治理操作已将攻击者持有的1.3亿枚APE余额清零 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54N2pfQ0Y2bzNqRE1xWEdCTmlxeW1pZmN6UXZyYUxRSU5FVXZRX3lpc2hmQVdXX0hjVllsY0tQMlZCa2ctdllWdmttN1VGaDdxZ181ODliRE5zTHZ4cEhSRWxfRlNFZw?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i4",
+          "label": "AI、區塊鏈加速金融創新 董事會",
+          "title": "AI、區塊鏈加速金融創新 董事會應以治理與三道防線兼顧效率與穩健 - 資誠聯合會計師事務所PwC Taiwan",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jcWxUYlVLQ21rLVRGdUlYWWZJdUtKcmJPRzN4MmxudG5JZUY4ZFY3SXVjZ05ZRWZoZjlucGdYS3R6djM0WUFkd085Y0tUMGlhUW9vX0g3QkxJdmR4dDFwcUE0RVVmUXJTbG9wUU8tZw?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i5",
+          "label": "當區塊鏈風險離開鏈上——跨鏈世代",
+          "title": "當區塊鏈風險離開鏈上——跨鏈世代的資安盲點與治理挑戰 - CIO Taiwan",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9VZzFkUEw5QjJQaEFsNE9ud2lPSGlJaG9ib3pCUW1WVHptM2JsQTVTX19VVXhRd3haZDA3dHZlR2VnNWp4?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "c_鏈上",
+          "label": "鏈上",
+          "group": "concept"
+        },
+        {
+          "id": "i8",
+          "label": "Cost, Power, and",
+          "title": "Cost, Power, and Participation in Decentralized Governance",
+          "url": "https://aisel.aisnet.org/icis2026/fintech/fintech/9",
+          "group": "item"
+        },
+        {
+          "id": "c_DAO",
+          "label": "DAO",
+          "group": "concept"
+        },
+        {
+          "id": "i10",
+          "label": "Application of S",
+          "title": "Application of Smart Contract in Transaction of NonFungible Token: Legality, Risk and Critical Evaluation Against Existing Legal Framework in Indonesia",
+          "url": "https://doi.org/10.5281/zenodo.25088897",
+          "group": "item"
+        },
+        {
+          "id": "c_智能合約",
+          "label": "智能合約",
+          "group": "concept"
+        },
+        {
+          "id": "c_代幣",
+          "label": "代幣",
+          "group": "concept"
+        },
+        {
+          "id": "i11",
+          "label": "Challenges in bl",
+          "title": "Challenges in blockchain based democratic organizing: the case of Proof of Humanity",
+          "url": "https://doi.org/10.3389/fbloc.2026.1947578",
+          "group": "item"
+        },
+        {
+          "id": "i13",
+          "label": "Systematizing DA",
+          "title": "Systematizing DAO Governance: Design, Effective Decentralization, Resilience, and Economic Outcomes",
+          "url": "https://arxiv.org/abs/2611.40997v1",
+          "group": "item"
+        }
+      ],
+      "edges": [
+        {
+          "from": "i0",
+          "to": "c_治理"
+        },
+        {
+          "from": "i2",
+          "to": "c_治理"
+        },
+        {
+          "from": "i3",
+          "to": "c_治理"
+        },
+        {
+          "from": "i4",
+          "to": "c_治理"
+        },
+        {
+          "from": "i5",
+          "to": "c_治理"
+        },
+        {
+          "from": "i5",
+          "to": "c_鏈上"
+        },
+        {
+          "from": "i8",
+          "to": "c_DAO"
+        },
+        {
+          "from": "i8",
+          "to": "c_治理"
+        },
+        {
+          "from": "i10",
+          "to": "c_智能合約"
+        },
+        {
+          "from": "i10",
+          "to": "c_代幣"
+        },
+        {
+          "from": "i11",
+          "to": "c_DAO"
+        },
+        {
+          "from": "i11",
+          "to": "c_治理"
+        },
+        {
+          "from": "i13",
+          "to": "c_DAO"
+        },
+        {
+          "from": "i13",
+          "to": "c_治理"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ip-authority",
+    "name": "國際智財・專利 權威來源",
+    "desc": "專利實務、訴訟救濟、中國IP（你指定的權威 feeds）",
+    "area": "國際",
+    "group": "ip",
+    "columns": [
+      {
+        "label": "📄 專利實務",
+        "items": [
+          {
+            "title": "How Many Patent Attorneys and Patent Agents Are Active at the USPTO? About 18,900 in 2024",
+            "url": "https://patentlyo.com/patent/2026/12/how-many-patent-attorneys-and-patent-agents-are-active-at-the-uspto-about-18700-in-2024.html",
+            "date": "2026-12-12",
+            "meta": "Patently-O",
+            "summary": "About 18,900 patent attorneys and agents worked on patent matters at the USPTO under their own names in 2024, a bit more than a third of the register. Continue reading this post on Patently-O.",
+            "is_new": true,
+            "_sort": "2026-12-12"
+          },
+          {
+            "title": "IP Virtual Interview Program for Patent-Bar-Eligible 1L Law Students",
+            "url": "https://patentlyo.com/patent/2026/12/ip-virtual-interview-program-for-patent-bar-eligible-1l-law-students.html",
+            "date": "2026-12-11",
+            "meta": "Patently-O",
+            "summary": "Summer Associate Hub holds virtual screening interviews for patent-bar-eligible 1Ls on January 19, 2027, and firms must register by December 21, 2026. Continue reading this post on Patently-O.",
+            "is_new": true,
+            "_sort": "2026-12-11"
+          },
+          {
+            "title": "Supervision and Allowance: How Promotion to Primary Examiner Changes Patent Grant Rates",
+            "url": "https://patentlyo.com/patent/2026/12/supervision-and-allowance-how-promotion-to-primary-examiner-changes-patent-grant-rates.html",
+            "date": "2026-12-10",
+            "meta": "Patently-O",
+            "summary": "Examiner grant rates run from 45% at the 10th percentile to 88% at the 90th, and the same examiner's allowance rate jumps more than 5 points at promotion to primary. Continue reading this post on Patently-O.",
+            "is_new": true,
+            "_sort": "2026-12-10"
+          },
+          {
+            "title": "Is the ITC Constitutional After Jarkesy? NJOY’s Challenge to Section 337 Patent Cases",
+            "url": "https://patentlyo.com/patent/2026/12/is-the-itc-constitutional-after-jarkesy-njoys-challenge-to-section-337-patent-cases.html",
+            "date": "2026-12-10",
+            "meta": "Patently-O",
+            "summary": "NJOY asks the Federal Circuit to vacate an ITC exclusion order on appointment, removal and Jarkesy grounds, and the ITC answers that Jarkesy itself names Bakelite as a public-rights case. Continue reading this post on Pa",
+            "is_new": true,
+            "_sort": "2026-12-10"
+          },
+          {
+            "title": "關於法律網站Lawsnote的著作權爭議 - 臺灣新北地方法院111年度智訴字第8號刑事判決",
+            "url": "http://enpan.blogspot.com/2026/12/lawsnote-1118.html",
+            "date": "2026-12-10",
+            "meta": "enpan Patent",
+            "summary": "前言：之前沒有對Lawsnote著作權爭議提出理解與分析，小後悔，現在聽到\"二審無罪\"，在此補功課，補上地方法院判決侵權成立的意見摘要。七法Lawsnote法學搜尋系統的一點點介紹：https://enpan.blogspot.com/2018/07/lawsnote.html。\"二審無罪\"司法院新聞稿：https://www.judicial.gov.tw/tw/cp-1888-1660662-ecd75-1.html判決：檢察官所提",
+            "is_new": true,
+            "_sort": "2026-12-10"
+          },
+          {
+            "title": "Lutnick, Cantor’s Patents, and the PTAB’s IPR Pullback",
+            "url": "https://patentlyo.com/patent/2026/12/lutnick-cantors-patents-and-the-ptabs-ipr-pullback.html",
+            "date": "2026-12-09",
+            "meta": "Patently-O",
+            "summary": "Bloomberg's PTAB numbers hold up -- 746 Director discretionary denials and institution down from 63% to 31% -- and I expect Lutnick to step down within about six months. Continue reading this post on Patently-O.",
+            "is_new": true,
+            "_sort": "2026-12-09"
+          },
+          {
+            "title": "訓練AI的內容具有原創性 - 構成著作權侵害 - Thomson Reuters v. Ross Intelligence Inc. (3d Cir. 2026)",
+            "url": "http://enpan.blogspot.com/2026/12/ai-thomson-reuters-v-ross-intelligence.html",
+            "date": "2026-12-09",
+            "meta": "enpan Patent",
+            "summary": "去年2025年6月地方法院判決Ross非合理使用，著作權侵權成立，可參考：用於訓練AI的資料的著作權侵權與合理使用議題 - Thomson Reuters v. ROSS (District Court of Delaware [2023])（https://enpan.blogspot.com/2025/06/ai-thomson-reuters-v-ross-district.html）今年2026/9/30於判決：法院：UNITE",
+            "is_new": true,
+            "_sort": "2026-12-09"
+          },
+          {
+            "title": "McLaren F1 v. Gordon Murray S1",
+            "url": "http://enpan.blogspot.com/2026/12/mclaren-f1-v-gordon-murray-s1.html",
+            "date": "2026-12-09",
+            "meta": "enpan Patent",
+            "summary": "（本篇純粹是好奇）「McLaren F1 v. Gordon Murray S1」簡單的訴訟資訊：IL-2026-000184 — McLaren Automotive Limited v Gordon Murray Automotive Limited and others · Folio，沒有訴狀內容，因此新聞所講應該都是推測以及雙方發出的新聞稿。本案例主角：Gordon Murray S1 https://www.autonext",
+            "is_new": true,
+            "_sort": "2026-12-09"
+          }
+        ]
+      },
+      {
+        "label": "⚖️ 訴訟・救濟",
+        "items": [
+          {
+            "title": "Malikie’s amended complaint reflects that GM is covered by Avanci Wi-fi license with respect to Wi-Fi 6 and 7",
+            "url": "https://ipfray.com/malikies-amended-complaint-reflects-that-gm-is-covered-by-avanci-wi-fi-license-with-respect-to-wi-fi-6-and-7/",
+            "date": "2026-12-14",
+            "meta": "ip fray",
+            "summary": "General Motors benefits from its Avanci Wi-fi license with respect to Malikie patents essential to WiFi 6 and 7. Non-SEPs and WiFi 4 and 5 were never in the scope of the pool.",
+            "is_new": true,
+            "_sort": "2026-12-14"
+          },
+          {
+            "title": "ECJ essentially adopts AG position on excipients under EU SPC Regulation: Halozyme v. Czech Intellectual Property Office",
+            "url": "https://ipfray.com/ecj-essentially-adopts-ag-position-on-excipients-under-eu-spc-regulation-haloyzme-v-czech-intellectual-property-office/",
+            "date": "2026-12-14",
+            "meta": "ip fray",
+            "summary": "The ECJ has adopted the same stance in the Halyzome case: a substance expressly described as an excipient in the MA cannot be considered an active ingredient under the provisions of the SPC Regulation.",
+            "is_new": true,
+            "_sort": "2026-12-14"
+          },
+          {
+            "title": "UPC Roundup (1 week): SEP injunction follows failure to negotiate; CoA on cross-appeals and hearing party experts; and more",
+            "url": "https://ipfray.com/upc-roundup-1-week-sep-injunction-follows-failure-to-negotiate-coa-on-cross-appeals-and-hearing-party-experts-and-more/",
+            "date": "2026-12-14",
+            "meta": "ip fray",
+            "summary": "This is a summary of developments in and around the UPC in the calendar week of December 7, 2026.",
+            "is_new": true,
+            "_sort": "2026-12-14"
+          },
+          {
+            "title": "USPTO rejects Oura patent claims underpinning ITC smart ring import ban, but exclusion order remains in force",
+            "url": "https://ipfray.com/uspto-rejects-oura-patent-claims-underpinning-itc-smart-ring-import-ban-but-exclusion-order-remains-in-force/",
+            "date": "2026-12-11",
+            "meta": "ip fray",
+            "summary": "A USPTO examiner has rejected all five Oura patent claims underlying the ITC’s smart ring import ban, but the exclusion order remains enforceable as proceedings continue.",
+            "is_new": true,
+            "_sort": "2026-12-11"
+          },
+          {
+            "title": "Huawei wins German HEVC patent injunction against Disney, which has already lost various such cases in Brazil, Germany, UPC",
+            "url": "https://ipfray.com/huawei-wins-german-hevc-patent-injunction-against-disney-which-has-already-lost-various-such-cases-in-brazil-germany-upc/",
+            "date": "2026-12-11",
+            "meta": "ip fray",
+            "summary": "On the receiving end, Disney keeps collecting video patent injunctions.",
+            "is_new": true,
+            "_sort": "2026-12-11"
+          },
+          {
+            "title": "The SPC’s New \"Interpretation of the Application of Punitive Damages in the Trial of Civil Disputes over Intellectual Property Rights\"",
+            "url": "http://comparativepatentremedies.blogspot.com/2026/12/the-spcs-new-interpretation-of.html",
+            "date": "2026-12-10",
+            "meta": "Comparative Patent Remedies",
+            "summary": "In April 2026, China’s Supreme People’s Court approved a new Interpretation of the Application of Punitive Damages in the Trial of Civil Disputes over Intellectual Property Rights, which went into effect on May 1 and rep",
+            "is_new": true,
+            "_sort": "2026-12-10"
+          },
+          {
+            "title": "The U.K. Supreme Court’s Decision in Optis v. Apple",
+            "url": "http://comparativepatentremedies.blogspot.com/2026/12/the-uk-supreme-courts-decision-in-optis.html",
+            "date": "2026-12-04",
+            "meta": "Comparative Patent Remedies",
+            "summary": "On Wednesday, the Supreme Court of the United Kingdom issued its decision in Optis Cellular Technology LLC v. Apple Retail UK Ltd., [2026] UKSC 40, on appeal from [2025] EWCA Civ 553. (For my previous write-ups on the tr",
+            "is_new": false,
+            "_sort": "2026-12-04"
+          },
+          {
+            "title": "Antisuit Injunctions Have Not Gone Away",
+            "url": "http://comparativepatentremedies.blogspot.com/2026/11/antisuit-injunctions-have-not-gone-away.html",
+            "date": "2026-11-30",
+            "meta": "Comparative Patent Remedies",
+            "summary": "Later this week, Professor Yanbai Andrea Wang of the University of Pennsylvania Law School will be presenting a paper titled A New Jurisdictional Paradigm, as part of my colleague Jill Hasday’s Public Law Workshop. I jus",
+            "is_new": false,
+            "_sort": "2026-11-30"
+          }
+        ]
+      },
+      {
+        "label": "🌏 中國IP・綜合",
+        "items": [
+          {
+            "title": "Passing of Bill Hennessey",
+            "url": "https://chinaipr.com/2026/11/30/passing-of-bill-hennessey/",
+            "date": "2026-11-30",
+            "meta": "China IPR",
+            "summary": "Professor Emeritus William (\"Bill\") Hennessey of Franklin Pierce Law School, passed away on November 26, 2026, according to a notice posted by the University of New Hampshire Law School.",
+            "is_new": false,
+            "_sort": "2026-11-30"
+          },
+          {
+            "title": "Amicus Brief in Takeda Patent Term Extension Case",
+            "url": "https://chinaipr.com/2026/11/13/amicus-brief-in-takeda-patent-term-extension-case/",
+            "date": "2026-11-13",
+            "meta": "China IPR",
+            "summary": "David Kappos, Judge Randall Rader, Professor Eric Priest, and I submitted an amicus brief to the Beijing Intellectual Property Court in a patent term extension (PTE) case involving Takeda. The submission addresses confli",
+            "is_new": false,
+            "_sort": "2026-11-13"
+          },
+          {
+            "title": "New Article on China’s Pharmaceutical IP Reforms",
+            "url": "https://chinaipr.com/2026/09/17/new-article-on-chinas-pharmaceutical-ip-reforms/",
+            "date": "2026-09-17",
+            "meta": "China IPR",
+            "summary": "My new article “Process Tracing China’s Pharmaceutical IP Reforms: Foreign Pressure, Domestic Innovation, and Institutional Change” is now available on SSRN at https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7472640.",
+            "is_new": false,
+            "_sort": "2026-09-17"
+          },
+          {
+            "title": "Chen Fuli Appointed Party Secretary of CNIPA",
+            "url": "https://chinaipr.com/2026/09/11/chen-fuli-appointed-party-secretary-of-cnipa/",
+            "date": "2026-09-11",
+            "meta": "China IPR",
+            "summary": "Chen Fuli’s appointment as Party Secretary of CNIPA brings an experienced trade lawyer, diplomat and legislator into the agency’s top leadership as Shen Changyu prepares to move to WIPO. Chen previously served as China’s",
+            "is_new": false,
+            "_sort": "2026-09-11"
+          },
+          {
+            "title": "Critical Minerals, Technology, and the Future of U.S.-China Competition",
+            "url": "https://chinaipr.com/2026/09/06/critical-minerals-technology-and-the-future-of-u-s-china-competition/",
+            "date": "2026-09-07",
+            "meta": "China IPR",
+            "summary": "Join us on September 10 for a free, virtual Asia Society Northern California program, “Critical Minerals, Technology, and the Future of U.S.-China Competition,” featuring Walter Copan, Gloria Xiong, and Cory Combs. We wi",
+            "is_new": false,
+            "_sort": "2026-09-07"
+          },
+          {
+            "title": "Notice concerning Further Strengthening Management over Cultural and Artistic Programmes and Their Personnel",
+            "url": "https://chinacopyrightandmedia.wordpress.com/2021/09/02/notice-concerning-further-strengthening-management-over-cultural-and-artistic-programmes-and-their-personnel/",
+            "date": "2021-09-02",
+            "meta": "China Copyright & Media",
+            "summary": "National Radio and Television Administration General Office Guang Dian Ban Fa (2021) 267 All provincial, autonomous region and municipal radio and television bureaus, the Xinjiang Production-Construction Corps Culture, S",
+            "is_new": false,
+            "_sort": "2021-09-02"
+          },
+          {
+            "title": "Notice concerning Further Strengthening Control over the “Fan Circle” Mess",
+            "url": "https://chinacopyrightandmedia.wordpress.com/2021/08/25/notice-concerning-further-strengthening-control-over-the-fan-circle-mess/",
+            "date": "2021-08-25",
+            "meta": "China Copyright & Media",
+            "summary": "All provincial, autonomous region and municipal Party Committee cybersecurity and informatization offices, the Xinjiang Production-Construction Corps Party Committee Cybersecurity and Informatization Office” Since the “C",
+            "is_new": false,
+            "_sort": "2021-08-25"
+          },
+          {
+            "title": "Chinese Banking and Insurance Supervisory Commission Notice concerning Further Standardizing Commercial Banks’Internet Lending Operations",
+            "url": "https://chinacopyrightandmedia.wordpress.com/2021/02/19/chinese-banking-and-insurance-supervisory-commission-notice-concerning-further-standardizing-commercial-banksinternet-lending-operations/",
+            "date": "2021-02-19",
+            "meta": "China Copyright & Media",
+            "summary": "YBJBF No. (2021)24 All banking supervisory bureaus, all large-scale banks, shareholding-type banks and foreign invested banks: In order to promote commercial banks to effectively implement the “Provisional Rules for the",
+            "is_new": false,
+            "_sort": "2021-02-19"
+          }
+        ]
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "i0",
+          "label": "How Many Patent ",
+          "title": "How Many Patent Attorneys and Patent Agents Are Active at the USPTO? About 18,900 in 2024",
+          "url": "https://patentlyo.com/patent/2026/12/how-many-patent-attorneys-and-patent-agents-are-active-at-the-uspto-about-18700-in-2024.html",
+          "group": "item"
+        },
+        {
+          "id": "c_專利",
+          "label": "專利",
+          "group": "concept"
+        },
+        {
+          "id": "c_USPTO",
+          "label": "USPTO",
+          "group": "concept"
+        },
+        {
+          "id": "i1",
+          "label": "IP Virtual Inter",
+          "title": "IP Virtual Interview Program for Patent-Bar-Eligible 1L Law Students",
+          "url": "https://patentlyo.com/patent/2026/12/ip-virtual-interview-program-for-patent-bar-eligible-1l-law-students.html",
+          "group": "item"
+        },
+        {
+          "id": "i2",
+          "label": "Supervision and ",
+          "title": "Supervision and Allowance: How Promotion to Primary Examiner Changes Patent Grant Rates",
+          "url": "https://patentlyo.com/patent/2026/12/supervision-and-allowance-how-promotion-to-primary-examiner-changes-patent-grant-rates.html",
+          "group": "item"
+        },
+        {
+          "id": "i3",
+          "label": "Is the ITC Const",
+          "title": "Is the ITC Constitutional After Jarkesy? NJOY’s Challenge to Section 337 Patent Cases",
+          "url": "https://patentlyo.com/patent/2026/12/is-the-itc-constitutional-after-jarkesy-njoys-challenge-to-section-337-patent-cases.html",
+          "group": "item"
+        },
+        {
+          "id": "i4",
+          "label": "關於法律網站Lawsnote的著",
+          "title": "關於法律網站Lawsnote的著作權爭議 - 臺灣新北地方法院111年度智訴字第8號刑事判決",
+          "url": "http://enpan.blogspot.com/2026/12/lawsnote-1118.html",
+          "group": "item"
+        },
+        {
+          "id": "c_著作權",
+          "label": "著作權",
+          "group": "concept"
+        },
+        {
+          "id": "i5",
+          "label": "Lutnick, Cantor’",
+          "title": "Lutnick, Cantor’s Patents, and the PTAB’s IPR Pullback",
+          "url": "https://patentlyo.com/patent/2026/12/lutnick-cantors-patents-and-the-ptabs-ipr-pullback.html",
+          "group": "item"
+        },
+        {
+          "id": "i6",
+          "label": "訓練AI的內容具有原創性 - 構",
+          "title": "訓練AI的內容具有原創性 - 構成著作權侵害 - Thomson Reuters v. Ross Intelligence Inc. (3d Cir. 2026)",
+          "url": "http://enpan.blogspot.com/2026/12/ai-thomson-reuters-v-ross-intelligence.html",
+          "group": "item"
+        },
+        {
+          "id": "c_訴訟",
+          "label": "訴訟",
+          "group": "concept"
+        },
+        {
+          "id": "i7",
+          "label": "McLaren F1 v. Go",
+          "title": "McLaren F1 v. Gordon Murray S1",
+          "url": "http://enpan.blogspot.com/2026/12/mclaren-f1-v-gordon-murray-s1.html",
+          "group": "item"
+        },
+        {
+          "id": "i8",
+          "label": "Malikie’s amende",
+          "title": "Malikie’s amended complaint reflects that GM is covered by Avanci Wi-fi license with respect to Wi-Fi 6 and 7",
+          "url": "https://ipfray.com/malikies-amended-complaint-reflects-that-gm-is-covered-by-avanci-wi-fi-license-with-respect-to-wi-fi-6-and-7/",
+          "group": "item"
+        },
+        {
+          "id": "i10",
+          "label": "UPC Roundup (1 w",
+          "title": "UPC Roundup (1 week): SEP injunction follows failure to negotiate; CoA on cross-appeals and hearing party experts; and more",
+          "url": "https://ipfray.com/upc-roundup-1-week-sep-injunction-follows-failure-to-negotiate-coa-on-cross-appeals-and-hearing-party-experts-and-more/",
+          "group": "item"
+        },
+        {
+          "id": "i11",
+          "label": "USPTO rejects Ou",
+          "title": "USPTO rejects Oura patent claims underpinning ITC smart ring import ban, but exclusion order remains in force",
+          "url": "https://ipfray.com/uspto-rejects-oura-patent-claims-underpinning-itc-smart-ring-import-ban-but-exclusion-order-remains-in-force/",
+          "group": "item"
+        },
+        {
+          "id": "i12",
+          "label": "Huawei wins Germ",
+          "title": "Huawei wins German HEVC patent injunction against Disney, which has already lost various such cases in Brazil, Germany, UPC",
+          "url": "https://ipfray.com/huawei-wins-german-hevc-patent-injunction-against-disney-which-has-already-lost-various-such-cases-in-brazil-germany-upc/",
+          "group": "item"
+        },
+        {
+          "id": "i13",
+          "label": "The SPC’s New \"I",
+          "title": "The SPC’s New \"Interpretation of the Application of Punitive Damages in the Trial of Civil Disputes over Intellectual Property Rights\"",
+          "url": "http://comparativepatentremedies.blogspot.com/2026/12/the-spcs-new-interpretation-of.html",
+          "group": "item"
+        },
+        {
+          "id": "c_中國",
+          "label": "中國",
+          "group": "concept"
+        },
+        {
+          "id": "i14",
+          "label": "The U.K. Supreme",
+          "title": "The U.K. Supreme Court’s Decision in Optis v. Apple",
+          "url": "http://comparativepatentremedies.blogspot.com/2026/12/the-uk-supreme-courts-decision-in-optis.html",
+          "group": "item"
+        },
+        {
+          "id": "i17",
+          "label": "Amicus Brief in ",
+          "title": "Amicus Brief in Takeda Patent Term Extension Case",
+          "url": "https://chinaipr.com/2026/11/13/amicus-brief-in-takeda-patent-term-extension-case/",
+          "group": "item"
+        },
+        {
+          "id": "i18",
+          "label": "New Article on C",
+          "title": "New Article on China’s Pharmaceutical IP Reforms",
+          "url": "https://chinaipr.com/2026/09/17/new-article-on-chinas-pharmaceutical-ip-reforms/",
+          "group": "item"
+        },
+        {
+          "id": "i19",
+          "label": "Chen Fuli Appoin",
+          "title": "Chen Fuli Appointed Party Secretary of CNIPA",
+          "url": "https://chinaipr.com/2026/09/11/chen-fuli-appointed-party-secretary-of-cnipa/",
+          "group": "item"
+        },
+        {
+          "id": "i20",
+          "label": "Critical Mineral",
+          "title": "Critical Minerals, Technology, and the Future of U.S.-China Competition",
+          "url": "https://chinaipr.com/2026/09/06/critical-minerals-technology-and-the-future-of-u-s-china-competition/",
+          "group": "item"
+        },
+        {
+          "id": "i23",
+          "label": "Chinese Banking ",
+          "title": "Chinese Banking and Insurance Supervisory Commission Notice concerning Further Standardizing Commercial Banks’Internet Lending Operations",
+          "url": "https://chinacopyrightandmedia.wordpress.com/2021/02/19/chinese-banking-and-insurance-supervisory-commission-notice-concerning-further-standardizing-commercial-banksinternet-lending-operations/",
+          "group": "item"
+        }
+      ],
+      "edges": [
+        {
+          "from": "i0",
+          "to": "c_專利"
+        },
+        {
+          "from": "i0",
+          "to": "c_USPTO"
+        },
+        {
+          "from": "i1",
+          "to": "c_專利"
+        },
+        {
+          "from": "i2",
+          "to": "c_專利"
+        },
+        {
+          "from": "i3",
+          "to": "c_專利"
+        },
+        {
+          "from": "i4",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i5",
+          "to": "c_專利"
+        },
+        {
+          "from": "i6",
+          "to": "c_訴訟"
+        },
+        {
+          "from": "i6",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i7",
+          "to": "c_訴訟"
+        },
+        {
+          "from": "i8",
+          "to": "c_專利"
+        },
+        {
+          "from": "i10",
+          "to": "c_訴訟"
+        },
+        {
+          "from": "i11",
+          "to": "c_專利"
+        },
+        {
+          "from": "i11",
+          "to": "c_USPTO"
+        },
+        {
+          "from": "i12",
+          "to": "c_專利"
+        },
+        {
+          "from": "i13",
+          "to": "c_訴訟"
+        },
+        {
+          "from": "i13",
+          "to": "c_中國"
+        },
+        {
+          "from": "i14",
+          "to": "c_訴訟"
+        },
+        {
+          "from": "i17",
+          "to": "c_專利"
+        },
+        {
+          "from": "i17",
+          "to": "c_訴訟"
+        },
+        {
+          "from": "i18",
+          "to": "c_中國"
+        },
+        {
+          "from": "i19",
+          "to": "c_中國"
+        },
+        {
+          "from": "i20",
+          "to": "c_中國"
+        },
+        {
+          "from": "i23",
+          "to": "c_中國"
+        }
+      ]
+    }
+  }
+]
