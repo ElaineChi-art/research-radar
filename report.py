@@ -74,6 +74,13 @@ def _judgments_panel(t):
         note = t.get("judgments_note") or "近期無命中關鍵字的新判決。"
         if "非本 API 服務時間" in note or "尚未" in note:
             note = "⏳ 判決全文將於每日台灣 00:00–06:00 由排程自動抓取並更新。"
+        elif "驗證失敗" in note or "JUDICIAL_USER" in note:
+            note = ("司法院判決全文暫停更新：登入司法院裁判書開放 API 的帳號沒有通過驗證，"
+                    "要到司法院資料開放平臺確認帳號、更新密碼，再改 GitHub 的 JUDICIAL_USER／JUDICIAL_PASS 才會恢復。"
+                    "同一主題的其他分頁照常每天更新。")
+        elif note.startswith("執行失敗"):
+            note = ("司法院判決全文這次沒有抓到：司法院伺服器沒有回應（連線逾時或中斷）。"
+                    "排程明天台灣凌晨會自動重試，同一主題的其他分頁照常每天更新。")
         return f'<p class="empty">{html.escape(note)}</p>', 0
     rows = []
     for it in items:
@@ -166,8 +173,10 @@ def build_html(date_str, topics, generated_at):
             tid = t.get("id", "")
             if "judgments" in t:   # 台灣經濟刑法：判決全文做成分頁的一欄
                 jpanel, jcount = _judgments_panel(t)
-                tabs = [(f"📜 司法院判決全文（{jcount}）", jpanel)]
-                tabs += [(c["label"], _feed(c["items"])) for c in t.get("columns", [])]
+                jtab = (f"📜 司法院判決全文（{jcount}）", jpanel)
+                tabs = [(c["label"], _feed(c["items"])) for c in t.get("columns", [])]
+                # 判決全文有資料才放第一個；沒有就排最後，避免一打開就看到空白分頁
+                tabs = [jtab] + tabs if jcount else tabs + [jtab]
                 inner = _tabs_block(tid, tabs) + _graph_html(t, graphs)
             else:
                 inner = _topic_inner(t, graphs)
@@ -209,7 +218,7 @@ def build_html(date_str, topics, generated_at):
   body::before {{ content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
     background:radial-gradient(1100px 560px at 75% -8%, rgba(70,100,180,.13), transparent 60%),
                radial-gradient(900px 520px at -5% 105%, rgba(130,70,160,.11), transparent 60%); }}
-  .topnav {{ display:flex; gap:6px; background:#0b0d12; padding:8px 16px;
+  .topnav {{ display:flex; gap:6px; background:#0b0d12; padding:8px 16px; overflow-x:auto; white-space:nowrap;
             border-bottom:1px solid #262b36; position:sticky; top:0; z-index:10; }}
   .topnav a {{ color:#9aa4b2; text-decoration:none; font-size:14px; font-weight:600;
               padding:7px 16px; border-radius:8px; }}
@@ -221,6 +230,8 @@ def build_html(date_str, topics, generated_at):
              background:linear-gradient(90deg,#cfe0ff,#e9d4ff); -webkit-background-clip:text;
              background-clip:text; color:transparent; }}
   header p {{ margin:6px 0 0; color:#9aa4b2; font-size:13px; }}
+  header p.pitch {{ color:#d5dbe5; font-size:15px; line-height:1.6; margin-top:10px; }}
+  .topnav a {{ flex:none; }}
   .wrap {{ max-width:1320px; margin:0 auto; padding:18px 22px; }}
   /* 滑鼠移到左緣 → 目錄抽屜滑出 */
   .toc-trigger {{ position:fixed; left:0; top:50%; transform:translateY(-50%); z-index:40;
@@ -259,7 +270,7 @@ def build_html(date_str, topics, generated_at):
   @keyframes fade {{ from {{ opacity:0; transform:translateY(4px); }} to {{ opacity:1; transform:none; }} }}
   .topic h2 {{ margin:0 0 14px; font-size:18px; }}
   .desc {{ color:#7c8696; font-size:13px; font-weight:normal; }}
-  .tag {{ font-size:11px; font-weight:600; padding:2px 7px; border-radius:6px; margin-right:8px; }}
+  .tag {{ font-size:12px; font-weight:600; padding:2px 7px; border-radius:6px; margin-right:8px; }}
   .tag.tw {{ background:#3a2233; color:#ff9ecb; }}
   .tag.intl {{ background:#1f2e3a; color:#7fb5ff; }}
   .cols {{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }}
@@ -276,13 +287,13 @@ def build_html(date_str, topics, generated_at):
   .feed li {{ transition:transform .15s; }}
   .feed li:hover {{ transform:translateX(2px); }}
   .m {{ margin-top:3px; }}
-  .new {{ background:#1f3a2a; color:#5ee0aa; font-size:10px; font-weight:700;
+  .new {{ background:#1f3a2a; color:#5ee0aa; font-size:12px; font-weight:700;
          padding:1px 6px; border-radius:5px; margin-right:6px; }}
-  .date {{ color:#8a93a3; font-size:11px; margin-right:8px; }}
-  .src {{ color:#7c8696; font-size:11px; }}
+  .date {{ color:#8a93a3; font-size:12px; margin-right:8px; }}
+  .src {{ color:#8a93a3; font-size:12px; }}
   .sum {{ color:#aeb6c2; font-size:12.5px; margin:5px 0 0; }}
   .kws {{ margin:5px 0 0; }}
-  .kw {{ display:inline-block; background:#2a2233; color:#d6a9ff; font-size:11px;
+  .kw {{ display:inline-block; background:#2a2233; color:#d6a9ff; font-size:12px;
         padding:1px 7px; border-radius:6px; margin:0 4px 4px 0; }}
   /* 六大犯罪類別配色：金融秩序/銀行/證券/公司/虛擬資產/詐欺 */
   .kw.c0 {{ background:#10263a; color:#7fc4ff; }}
@@ -299,7 +310,7 @@ def build_html(date_str, topics, generated_at):
            display:grid; grid-template-columns:repeat(2,1fr); gap:12px; align-content:start; }}
   .jfeed li {{ background:#161922; border:1px solid #262b36; border-radius:8px; padding:10px; }}
   .jhead b {{ font-size:14px; }}
-  .jhead .src {{ display:block; color:#8a93a3; font-size:11px; margin-top:2px; }}
+  .jhead .src {{ display:block; color:#8a93a3; font-size:12px; margin-top:2px; }}
   .charts {{ background:#10171a; border:1px solid #1f3a3a; border-radius:10px;
             padding:14px; margin-bottom:14px; }}
   .charts h3 {{ margin:0 0 10px; font-size:15px; color:#9ee6d0; }}
@@ -333,6 +344,7 @@ def build_html(date_str, topics, generated_at):
 </nav>
 <header>
   <h1>📡 研究雷達 · 台灣法律 / 智財 / 區塊鏈 / AI</h1>
+  <p class="pitch">給研究台灣經濟刑法、智財與區塊鏈、AI 法律的人：每天自動彙整新聞、論文、判決與修法動態，不用自己逐站搜尋。</p>
   <p>資料日期：{date_str}　·　產生時間：{generated_at}　·　每日自動更新　·　🆕 = 近 7 天新資料</p>
 </header>
 <div class="toc-trigger" aria-hidden="true"><span class="th">☰</span><span class="tl">目錄</span></div>
