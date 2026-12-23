@@ -10,6 +10,33 @@
         "label": "⚖️ 判決・起訴",
         "items": [
           {
+            "title": "台大律師安真慧在日本遭起訴，涉用律所業務消息，共謀由男友買進9700股 | 溫芳瑜 | 新聞 - 風傳媒",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wQlkyeGxxLUIzZXFVaXo3YWp6UEJDcEl2akx2LXZYWVBwakhoTGI2T2YyN1V3eDMwa19rVlhmZENpWjFqOEQxblZ3MElHdw?oc=5",
+            "date": "2026-12-23",
+            "meta": "風傳媒",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-23",
+            "tags": []
+          },
+          {
+            "title": "影／台籍女律師洩密給男友！砸551萬日圓買股涉內線交易 撈數百萬日圓遭東京地檢起訴 - 記者爆料網",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrbDd3RTlHVjQ0WkVaeERyaTlvU252dTdpR1d4cjZ3cFJqUmkxcnlQNVpNT1phYWZfVzEzRV9VOXU1NnAxVHVMZ2NmUk1KZw?oc=5",
+            "date": "2026-12-23",
+            "meta": "記者爆料網",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-23",
+            "tags": [
+              {
+                "cat": "證券犯罪",
+                "sub": "內線交易",
+                "label": "證券·內線交易",
+                "ci": 2
+              }
+            ]
+          },
+          {
             "title": "台灣女律師安真慧在日本涉內線交易！偕前男友遭起訴 疑賺數百萬日圓 - 三立新聞",
             "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3bThIa3hOY1VVX0xYVmtzSmdXbE9ha1ZISFBzcmV3cXJJbV8yLVdqRmd3TWlka214V1ktVDR0azNRTThaWlUtNtIBTEFVX3lxTE1VZDdiUTNoNXRYLVFwM3drUFQ4QlNRZ2xmbm5scG44M1JISFo4endUMjV2MnZpTnA0MngtbDdEODItUEhTUzBpcGx3eC0?oc=5",
             "date": "2026-12-22",
@@ -23,23 +50,6 @@
                 "sub": "內線交易",
                 "label": "證券·內線交易",
                 "ci": 2
-              }
-            ]
-          },
-          {
-            "title": "立德前總經理涉嫌為爭董座掏空公司遭起訴 損失1.7億、涉案2億差在哪 - 蕃新聞",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zeWNhMzNkdHJCd1Z6Z1hZZGFqZzB4MndOVndrZG1PUjJGMkNiZkZSSVI4X0tCZENMdzJ3TldROUtST2o5TzJPVnJ1dUtyOGFmR0E?oc=5",
-            "date": "2026-12-22",
-            "meta": "蕃新聞",
-            "summary": "",
-            "is_new": true,
-            "_sort": "2026-12-22",
-            "tags": [
-              {
-                "cat": "公司犯罪",
-                "sub": "掏空公司",
-                "label": "公司·掏空公司",
-                "ci": 3
               }
             ]
           },
@@ -91,23 +101,6 @@
                 "sub": "內線交易",
                 "label": "證券·內線交易",
                 "ci": 2
-              }
-            ]
-          },
-          {
-            "title": "廢五金假交易洗錢109億 中檢起訴58人查扣現金逾6億 - 台視新聞網",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yQ2Vlc2J4NnJkNGFCeFAta2EzT25VMm9wZ1UwcGRrVHlLVVNSdmVKbnNHX1lEQ1psS01hdi1hU01EUW1sd0tlRTd4Z3VGR1VZYjZWTGprRQ?oc=5",
-            "date": "2026-12-14",
-            "meta": "台視新聞網",
-            "summary": "",
-            "is_new": false,
-            "_sort": "2026-12-14",
-            "tags": [
-              {
-                "cat": "金融秩序犯罪",
-                "sub": "洗錢",
-                "label": "金融秩序·洗錢",
-                "ci": 0
               }
             ]
           }
@@ -242,6 +235,16 @@
         "label": "🇺🇸 美國執法 DOJ／SEC／CFTC",
         "items": [
           {
+            "title": "Test please ignore",
+            "url": "https://www.cftc.gov/PressRoom/PressReleases/9999-test",
+            "date": "2026-12-23",
+            "meta": "CFTC 商品期貨",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-23",
+            "tags": []
+          },
+          {
             "title": "Minnesota Man Pleads Guilty to $3.4M Conspiracy to Defraud Medicaid Housing Services Program",
             "url": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-34m-conspiracy-defraud-medicaid-housing-services-program",
             "date": "2026-12-22",
@@ -324,16 +327,6 @@
             "is_new": true,
             "_sort": "2026-12-22",
             "tags": []
-          },
-          {
-            "title": "CFTC Sues California After State Seeks to Ban Event-Contract Trading on CFTC-Regulated Exchange",
-            "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26",
-            "date": "2026-12-22",
-            "meta": "CFTC 商品期貨",
-            "summary": "",
-            "is_new": true,
-            "_sort": "2026-12-22",
-            "tags": []
           }
         ]
       }
@@ -344,10 +337,10 @@
     "graph": {
       "nodes": [
         {
-          "id": "i0",
-          "label": "台灣女律師安真慧在日本涉內線交易",
-          "title": "台灣女律師安真慧在日本涉內線交易！偕前男友遭起訴 疑賺數百萬日圓 - 三立新聞",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3bThIa3hOY1VVX0xYVmtzSmdXbE9ha1ZISFBzcmV3cXJJbV8yLVdqRmd3TWlka214V1ktVDR0azNRTThaWlUtNtIBTEFVX3lxTE1VZDdiUTNoNXRYLVFwM3drUFQ4QlNRZ2xmbm5scG44M1JISFo4endUMjV2MnZpTnA0MngtbDdEODItUEhTUzBpcGx3eC0?oc=5",
+          "id": "i1",
+          "label": "影／台籍女律師洩密給男友！砸55",
+          "title": "影／台籍女律師洩密給男友！砸551萬日圓買股涉內線交易 撈數百萬日圓遭東京地檢起訴 - 記者爆料網",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrbDd3RTlHVjQ0WkVaeERyaTlvU252dTdpR1d4cjZ3cFJqUmkxcnlQNVpNT1phYWZfVzEzRV9VOXU1NnAxVHVMZ2NmUk1KZw?oc=5",
           "group": "item"
         },
         {
@@ -356,19 +349,14 @@
           "group": "concept"
         },
         {
-          "id": "i1",
-          "label": "立德前總經理涉嫌為爭董座掏空公司",
-          "title": "立德前總經理涉嫌為爭董座掏空公司遭起訴 損失1.7億、涉案2億差在哪 - 蕃新聞",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zeWNhMzNkdHJCd1Z6Z1hZZGFqZzB4MndOVndrZG1PUjJGMkNiZkZSSVI4X0tCZENMdzJ3TldROUtST2o5TzJPVnJ1dUtyOGFmR0E?oc=5",
+          "id": "i2",
+          "label": "台灣女律師安真慧在日本涉內線交易",
+          "title": "台灣女律師安真慧在日本涉內線交易！偕前男友遭起訴 疑賺數百萬日圓 - 三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3bThIa3hOY1VVX0xYVmtzSmdXbE9ha1ZISFBzcmV3cXJJbV8yLVdqRmd3TWlka214V1ktVDR0azNRTThaWlUtNtIBTEFVX3lxTE1VZDdiUTNoNXRYLVFwM3drUFQ4QlNRZ2xmbm5scG44M1JISFo4endUMjV2MnZpTnA0MngtbDdEODItUEhTUzBpcGx3eC0?oc=5",
           "group": "item"
         },
         {
-          "id": "c_掏空公司",
-          "label": "掏空公司",
-          "group": "concept"
-        },
-        {
-          "id": "i2",
+          "id": "i3",
           "label": "洗錢案拿到不起訴，告誡還沒解除？",
           "title": "洗錢案拿到不起訴，告誡還沒解除？謙聖解析職權撤銷的關鍵切入點 | 產業動態 | 商情 - 經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nd3kzR3FBdE9nYzhNQmktMmEwbndmQmlhTFZVU3IwNG94YXFyLVRweGY4LVpGRUh0ZEJZcVprQ3Q5SWVXd1g4UUFicFBhSG1MdE1pMkxqWUxyZmM?oc=5",
@@ -380,24 +368,22 @@
           "group": "concept"
         },
         {
-          "id": "i3",
+          "id": "i4",
           "label": "為爭董座涉掏空逾1.7億立德前總",
           "title": "為爭董座涉掏空逾1.7億立德前總經理遭起訴| 社會 - 中央社 CNA",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tTEtIQTFQQWF2NXVQRkxTM1l3bFlYWmdXdW9fRkdtR0tWRGJDOFM2OUJDdkxiRDYxVlNuRlFIbTA0eW5sanFsMDNCYW14UHY0dm9hczVUdzJRNmN3Um1j?oc=5",
           "group": "item"
         },
         {
-          "id": "i4",
-          "label": "澳洲客戶清算前搞內線交易！康全電",
-          "title": "澳洲客戶清算前搞內線交易！康全電訊前正副董座一審判決兩樣情| 司法 - 太報 TaiSounds",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40RWdLWTVFaVAwNnJBOW1aTFFCZ1NCTFk2VmVCNVM3cEFiTENlQzNLVUNWeGhuNlNWZGx0Wl9rdmRNTGJsTENYSmFVR3BUa3o1VWZlU1ZsVWNBYTFf?oc=5",
-          "group": "item"
+          "id": "c_掏空公司",
+          "label": "掏空公司",
+          "group": "concept"
         },
         {
           "id": "i5",
-          "label": "廢五金假交易洗錢109億 中檢起",
-          "title": "廢五金假交易洗錢109億 中檢起訴58人查扣現金逾6億 - 台視新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yQ2Vlc2J4NnJkNGFCeFAta2EzT25VMm9wZ1UwcGRrVHlLVVNSdmVKbnNHX1lEQ1psS01hdi1hU01EUW1sd0tlRTd4Z3VGR1VZYjZWTGprRQ?oc=5",
+          "label": "澳洲客戶清算前搞內線交易！康全電",
+          "title": "澳洲客戶清算前搞內線交易！康全電訊前正副董座一審判決兩樣情| 司法 - 太報 TaiSounds",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40RWdLWTVFaVAwNnJBOW1aTFFCZ1NCTFk2VmVCNVM3cEFiTENlQzNLVUNWeGhuNlNWZGx0Wl9rdmRNTGJsTENYSmFVR3BUa3o1VWZlU1ZsVWNBYTFf?oc=5",
           "group": "item"
         },
         {
@@ -448,7 +434,7 @@
           "group": "item"
         },
         {
-          "id": "i16",
+          "id": "i17",
           "label": "Lowell Man Sente",
           "title": "Lowell Man Sentenced to More Than Four Years in Prison for Role in Multi-Million-Dollar Bank Fraud Ring",
           "url": "https://www.justice.gov/usao-ma/pr/lowell-man-sentenced-more-four-years-prison-role-multi-million-dollar-bank-fraud-ring",
@@ -460,7 +446,7 @@
           "group": "concept"
         },
         {
-          "id": "i17",
+          "id": "i18",
           "label": "Operators of Tra",
           "title": "Operators of Transnational Elder Fraud Scheme Sentenced",
           "url": "https://www.justice.gov/usao-ma/pr/operators-transnational-elder-fraud-scheme-sentenced",
@@ -469,28 +455,24 @@
       ],
       "edges": [
         {
-          "from": "i0",
-          "to": "c_內線交易"
-        },
-        {
           "from": "i1",
-          "to": "c_掏空公司"
+          "to": "c_內線交易"
         },
         {
           "from": "i2",
-          "to": "c_洗錢"
-        },
-        {
-          "from": "i3",
-          "to": "c_掏空公司"
-        },
-        {
-          "from": "i4",
           "to": "c_內線交易"
         },
         {
-          "from": "i5",
+          "from": "i3",
           "to": "c_洗錢"
+        },
+        {
+          "from": "i4",
+          "to": "c_掏空公司"
+        },
+        {
+          "from": "i5",
+          "to": "c_內線交易"
         },
         {
           "from": "i6",
@@ -529,11 +511,11 @@
           "to": "c_虛擬貨幣洗錢"
         },
         {
-          "from": "i16",
+          "from": "i17",
           "to": "c_STO"
         },
         {
-          "from": "i17",
+          "from": "i18",
           "to": "c_STO"
         }
       ]
@@ -595,13 +577,13 @@
             "_sort": "2026-12-20"
           },
           {
-            "title": "【北美智權報408期】以多案例介紹原住民文創著作權侵權事件 | 2026 年 7 月 16 日 - 北美智權",
-            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1UZVJ3a3o0SEpZcW8zVEpvSWNrOUg2YlFaXy13R3pkay1VdXdaWnFscHpKTHhMQ2pWeWc0LXJTWE9naVcxd2FlZg?oc=5",
-            "date": "2026-07-16",
-            "meta": "北美智權",
+            "title": "紐約時報擴大與Google的AI授權協議，同時對SpaceXSI提起著作權訴訟 - BigGo 財經",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PZndfTlR3NXRWakNBdVY1YThLeVNhSF9HaUMyQnFfVi1HdnBGUjBMakNPbjZjZWlzUnZVVFpVR2VSVDQ2ZnJXajN0dXFJenpSazVrZzdRd3NDNzJDN2M1SVdlWnNOZXA0T2NnbFNvNXRORmx0elZwWkFn?oc=5",
+            "date": "2026-12-15",
+            "meta": "BigGo 財經",
             "summary": "",
             "is_new": false,
-            "_sort": "2026-07-16"
+            "_sort": "2026-12-15"
           }
         ]
       },
@@ -625,15 +607,6 @@
             "summary": "",
             "is_new": true,
             "_sort": "2026-12-21"
-          },
-          {
-            "title": "版權爭議｜二次創作「奶蛙」遭搶註近200商標 原創「奶龍」版權方指侵犯著作權 - Now 新聞",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjR3hhZkhnMnY0REpZX2JRTjRFcHlXY1RWME1FdHhMd013N1RmZXdQTFFEU3YzR0VvXzlkZElHeC1rNFA0aE1BSzNSVDllZk03TXZnRkpheUxDS3lNaVBhbVdSY3VnR0tjZVZHVw?oc=5",
-            "date": "2026-12-17",
-            "meta": "Now 新聞",
-            "summary": "",
-            "is_new": true,
-            "_sort": "2026-12-17"
           },
           {
             "title": "NIKE阻擋《勝利女神：妮姬》註冊美國商標長達2年 Shift Up：對遊戲影響有限 - 4Gamers",
@@ -661,12 +634,30 @@
             "summary": "",
             "is_new": false,
             "_sort": "2026-11-10"
+          },
+          {
+            "title": "一朵花判賠千萬人民幣？從「LV告贏茉莉奶白」，拆解商標侵權的3大關鍵迷思 - 數位時代",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMkJXSjJpU1BQZVZ6ZTc2bDFvSjRGaXU2Y1FTVEp6Z0c0VF8tOHFLOXZLdEhZLWFPWWVkLXhhNGU2eWFUZnEzQVFtTGhaTnRWeHdxcnZNR29ldkVHTHhpVFdrTHhVcjk4LTJaeWFnOXo1dlFWVmhRa1hEYkM0S1RMMGhSUnRQOTA?oc=5",
+            "date": "2026-09-09",
+            "meta": "數位時代",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-09-09"
           }
         ]
       },
       {
         "label": "⚙ 專利",
         "items": [
+          {
+            "title": "Wolfspeed專利訴訟暫停 5項專利面臨再審查 - 台視全球資訊網",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmJKbXhycVpHcWlveE1aNWM5RVVqRElQTXBMYUhfdXM4VzNCdFREaVVCSG5lYUlZU2dxdzAxblNBbXN2VlZXOVpJWk5jbUZ6ODQ5azFCUkVxdGtxeVhhaTU4a05XV3ROalM3Ujgtekh2azBYUTVwSExMbHE3ckYyTVR4UVJvVm9raHIycmtTYk02QQ?oc=5",
+            "date": "2026-12-23",
+            "meta": "台視全球資訊網",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-23"
+          },
           {
             "title": "節卡機器人對泰瑞達、優傲在華主體提起專利侵權訴訟 - TradingView",
             "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xbFc0c2l3My1jekxwV1JuZ2owNUM0N2F3MUw5LVFDY3pPeUNsRy02NEljX1Y0Qk5CYmwwU0tfMjQweWVIRWhCTm1iay0zOTNEX01jZWFyQXhuVDFhMjlDb0ZsREZJOXBodmc?oc=5",
@@ -711,15 +702,6 @@
             "summary": "",
             "is_new": true,
             "_sort": "2026-12-19"
-          },
-          {
-            "title": "BYD不甘Ti7敗訴，上訴Defender設計專利無效 - Yahoo - 汽機車",
-            "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZzBQbkVQUzdmNFBEdmVIU1lSdVI4WlF6M3J6bmptMGcyUW1VZFJVZi1aUmVONC1NVFhBU2RTNG54bWRNdXA4SlAzcmUyNTRuUjk2cmRzRTJDaVNwNmdxQW0wbmZvRHdYUnJZUUZyYndEbkZkOUY4TGJ1MjVmdE92ZjdaQTZNbkJSRk1ESzFKaTB4alJXTFRHR2ZFNU80VXRPa3ZWOFlLdVR2TUFYa1VCWmNtMnFkSWd3X01pRUROMmlKa2RIdy10MDdOcUtQMDItN0luVnZlX2Z3V3VYZnFyVjR1b0RjRnZteE9WNkpQYUgwOUFyOWR0LUJYbGlDV1k?oc=5",
-            "date": "2026-12-17",
-            "meta": "Yahoo - 汽機車",
-            "summary": "",
-            "is_new": true,
-            "_sort": "2026-12-17"
           }
         ]
       }
@@ -773,10 +755,15 @@
         },
         {
           "id": "i5",
-          "label": "【北美智權報408期】以多案例介",
-          "title": "【北美智權報408期】以多案例介紹原住民文創著作權侵權事件 | 2026 年 7 月 16 日 - 北美智權",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1UZVJ3a3o0SEpZcW8zVEpvSWNrOUg2YlFaXy13R3pkay1VdXdaWnFscHpKTHhMQ2pWeWc0LXJTWE9naVcxd2FlZg?oc=5",
+          "label": "紐約時報擴大與Google的AI",
+          "title": "紐約時報擴大與Google的AI授權協議，同時對SpaceXSI提起著作權訴訟 - BigGo 財經",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PZndfTlR3NXRWakNBdVY1YThLeVNhSF9HaUMyQnFfVi1HdnBGUjBMakNPbjZjZWlzUnZVVFpVR2VSVDQ2ZnJXajN0dXFJenpSazVrZzdRd3NDNzJDN2M1SVdlWnNOZXA0T2NnbFNvNXRORmx0elZwWkFn?oc=5",
           "group": "item"
+        },
+        {
+          "id": "c_訴訟",
+          "label": "訴訟",
+          "group": "concept"
         },
         {
           "id": "i6",
@@ -798,43 +785,38 @@
           "group": "concept"
         },
         {
-          "id": "c_訴訟",
-          "label": "訴訟",
-          "group": "concept"
-        },
-        {
           "id": "i8",
-          "label": "版權爭議｜二次創作「奶蛙」遭搶註",
-          "title": "版權爭議｜二次創作「奶蛙」遭搶註近200商標 原創「奶龍」版權方指侵犯著作權 - Now 新聞",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjR3hhZkhnMnY0REpZX2JRTjRFcHlXY1RWME1FdHhMd013N1RmZXdQTFFEU3YzR0VvXzlkZElHeC1rNFA0aE1BSzNSVDllZk03TXZnRkpheUxDS3lNaVBhbVdSY3VnR0tjZVZHVw?oc=5",
-          "group": "item"
-        },
-        {
-          "id": "i9",
           "label": "NIKE阻擋《勝利女神：妮姬》註",
           "title": "NIKE阻擋《勝利女神：妮姬》註冊美國商標長達2年 Shift Up：對遊戲影響有限 - 4Gamers",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdDc4NzJScXp5eWlfQlV5WkloYk5IX1liV2xYdkpVME1CUS1La1BVNDNlYU1fUDZYMmJPa25Oa2lpYjViSEVTVGdjTDBvbnVfcDVtR0t1TW1WYW92MEE1ek5RTDZDa09oVG53VS1yWnl5VHEzTTB0S2NEaVVQbERTcHhlWkQybWFIVmJvLUF6OWJUVXdUTGNGSHRmeWJNU2tkT2lodFZiaFN5dWtFYXRIMlNmc015YXQ0SlhDaFRMLWIzR2cwbGljRDlfaGR4UQ?oc=5",
           "group": "item"
         },
         {
-          "id": "i10",
+          "id": "i9",
           "label": "《勝利女神：妮姬》美國商標遭 N",
           "title": "《勝利女神：妮姬》美國商標遭 NIKE 提出異議 爭點是拼法與發音近似 - Ludens Media",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVbzJGZ2RnUE1FVjVWYWdLTlFGaUxTeVdhNi1FWHNBcnRZQjlBOVBCM203RmdSZUk0ZG9JcThWVjloSzNDVHFxVlB2Ui1qUHRzY0ZUZ0xlQ3BoRGNxRks4eVFIU19rMHAzWWdvYkx3?oc=5",
           "group": "item"
         },
         {
-          "id": "i11",
+          "id": "i10",
           "label": "【北美智權報】破解數位時代商標侵",
           "title": "【北美智權報】破解數位時代商標侵權陷阱，台灣商標協會大師講堂11/20解析平台法律責任| 2026 年 11 月 10 日 - 北美智權",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIMHd0c3dFYTF6T2syX2cwOFZmckFnUmlvM0c0dlJFTHNOckJDY3lhVHJUZkVGZUlodmVISE10b094QlBFcHZlcw?oc=5",
           "group": "item"
         },
         {
+          "id": "i11",
+          "label": "一朵花判賠千萬人民幣？從「LV告",
+          "title": "一朵花判賠千萬人民幣？從「LV告贏茉莉奶白」，拆解商標侵權的3大關鍵迷思 - 數位時代",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMkJXSjJpU1BQZVZ6ZTc2bDFvSjRGaXU2Y1FTVEp6Z0c0VF8tOHFLOXZLdEhZLWFPWWVkLXhhNGU2eWFUZnEzQVFtTGhaTnRWeHdxcnZNR29ldkVHTHhpVFdrTHhVcjk4LTJaeWFnOXo1dlFWVmhRa1hEYkM0S1RMMGhSUnRQOTA?oc=5",
+          "group": "item"
+        },
+        {
           "id": "i12",
-          "label": "節卡機器人對泰瑞達、優傲在華主體",
-          "title": "節卡機器人對泰瑞達、優傲在華主體提起專利侵權訴訟 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xbFc0c2l3My1jekxwV1JuZ2owNUM0N2F3MUw5LVFDY3pPeUNsRy02NEljX1Y0Qk5CYmwwU0tfMjQweWVIRWhCTm1iay0zOTNEX01jZWFyQXhuVDFhMjlDb0ZsREZJOXBodmc?oc=5",
+          "label": "Wolfspeed專利訴訟暫停 ",
+          "title": "Wolfspeed專利訴訟暫停 5項專利面臨再審查 - 台視全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmJKbXhycVpHcWlveE1aNWM5RVVqRElQTXBMYUhfdXM4VzNCdFREaVVCSG5lYUlZU2dxdzAxblNBbXN2VlZXOVpJWk5jbUZ6ODQ5azFCUkVxdGtxeVhhaTU4a05XV3ROalM3Ujgtekh2azBYUTVwSExMbHE3ckYyTVR4UVJvVm9raHIycmtTYk02QQ?oc=5",
           "group": "item"
         },
         {
@@ -845,29 +827,29 @@
         {
           "id": "i13",
           "label": "節卡機器人對泰瑞達、優傲在華主體",
+          "title": "節卡機器人對泰瑞達、優傲在華主體提起專利侵權訴訟 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xbFc0c2l3My1jekxwV1JuZ2owNUM0N2F3MUw5LVFDY3pPeUNsRy02NEljX1Y0Qk5CYmwwU0tfMjQweWVIRWhCTm1iay0zOTNEX01jZWFyQXhuVDFhMjlDb0ZsREZJOXBodmc?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i14",
+          "label": "節卡機器人對泰瑞達、優傲在華主體",
           "title": "節卡機器人對泰瑞達、優傲在華主體提起專利侵權訴訟美股US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVJHalpLbXg4N0J6c3ZtVVY5cFhUWVlhdDlzOGZtRVUzcjcwVkdfVGRUYUVtSlhqTG5adm1Zd3ZzdkFpMDRJZFdKTUdCMXhXT1FISmE0OENVOEFXbG9jRGdaMTFCWFk0RUR1bUFZZHhqT0V0VGNwbHFUemRZWExrRmRnMzQwbnpYTWc?oc=5",
           "group": "item"
         },
         {
-          "id": "i14",
+          "id": "i15",
           "label": "鴻海進軍印度滑鐵盧？塔塔控告Fo",
           "title": "鴻海進軍印度滑鐵盧？塔塔控告Foxconn Model A+侵權、被下令禁止製造！ - 地球黃金線",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXTjVlNXpiR2x0T2RSdzd3TzZFeUZsblprSHl0bm9GMjc0VXRKanNDc1BzMEhjUEEzUlZreE5VbTh6RkxWUkVzdlMwempER2FaZ3c?oc=5",
           "group": "item"
         },
         {
-          "id": "i16",
+          "id": "i17",
           "label": "英飛凌氮化鎵專利戰 英諾賽科侵權",
           "title": "英飛凌氮化鎵專利戰 英諾賽科侵權產品維持在德禁售 - ETtoday財經雲",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DNWJPMml4NHAwamdLdUZDd3RCN2JXSF84WXctWnFfM2lzR1E2RDdkMjhyS1VtYWRMQVZWeWRMYzdoMDlGMm5JbWVHNWo5Q0p6WFHSAVBBVV95cUxQLXFaLW9MXzVwdUF6LUR5WHUweWdrSmdGZGhubC1sUmFxSlVfelhEbTZXY2VtWDdiRmo2bnZfZ081M1ZTcldnbk5ocjQ1OGRJWQ?oc=5",
-          "group": "item"
-        },
-        {
-          "id": "i17",
-          "label": "BYD不甘Ti7敗訴，上訴Def",
-          "title": "BYD不甘Ti7敗訴，上訴Defender設計專利無效 - Yahoo - 汽機車",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZzBQbkVQUzdmNFBEdmVIU1lSdVI4WlF6M3J6bmptMGcyUW1VZFJVZi1aUmVONC1NVFhBU2RTNG54bWRNdXA4SlAzcmUyNTRuUjk2cmRzRTJDaVNwNmdxQW0wbmZvRHdYUnJZUUZyYndEbkZkOUY4TGJ1MjVmdE92ZjdaQTZNbkJSRk1ESzFKaTB4alJXTFRHR2ZFNU80VXRPa3ZWOFlLdVR2TUFYa1VCWmNtMnFkSWd3X01pRUROMmlKa2RIdy10MDdOcUtQMDItN0luVnZlX2Z3V3VYZnFyVjR1b0RjRnZteE9WNkpQYUgwOUFyOWR0LUJYbGlDV1k?oc=5",
           "group": "item"
         }
       ],
@@ -914,7 +896,7 @@
         },
         {
           "from": "i5",
-          "to": "c_侵權"
+          "to": "c_訴訟"
         },
         {
           "from": "i6",
@@ -934,10 +916,6 @@
         },
         {
           "from": "i8",
-          "to": "c_著作權"
-        },
-        {
-          "from": "i8",
           "to": "c_商標"
         },
         {
@@ -947,6 +925,10 @@
         {
           "from": "i10",
           "to": "c_商標"
+        },
+        {
+          "from": "i10",
+          "to": "c_侵權"
         },
         {
           "from": "i11",
@@ -959,10 +941,6 @@
         {
           "from": "i12",
           "to": "c_專利"
-        },
-        {
-          "from": "i12",
-          "to": "c_侵權"
         },
         {
           "from": "i12",
@@ -982,19 +960,27 @@
         },
         {
           "from": "i14",
-          "to": "c_侵權"
-        },
-        {
-          "from": "i16",
           "to": "c_專利"
         },
         {
-          "from": "i16",
+          "from": "i14",
+          "to": "c_侵權"
+        },
+        {
+          "from": "i14",
+          "to": "c_訴訟"
+        },
+        {
+          "from": "i15",
           "to": "c_侵權"
         },
         {
           "from": "i17",
           "to": "c_專利"
+        },
+        {
+          "from": "i17",
+          "to": "c_侵權"
         }
       ]
     }
@@ -1009,6 +995,15 @@
       {
         "label": "© AI 著作權",
         "items": [
+          {
+            "title": "AI免費吃數萬新聞踢鐵板！OpenAI遭美媒《新聞週刊》帶頭提集體訴訟 單篇最高求償近500萬元 - FTNN 新聞網",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44dXUzTHZOekNZejJJU0xoekhscmJxOHg1ejdMQ29hSF8ta2x5WFZPVkFtRlBEYjF1blh0WC1RYVMtN1hQUU9sMW9GYw?oc=5",
+            "date": "2026-12-23",
+            "meta": "FTNN 新聞網",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-23"
+          },
           {
             "title": "Choi Hyuck-jin Proposes AI Copyright Bill - 조선일보",
             "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWl9EaU55QnJKbmJrUTZ2b2hydm9VXzBaVm9keFpCbC1RTVdHRkcxb253VXVES0JtNnM2S2w5V3JRa096djhBTWRISTg5UkhLaW1fMlFmRjZlNVpTU0llNlpkZ3Ywelk3RzFoY1ZkdHl5MzZhRF95WWhVQnNVdHVPVkUySkllMUlT?oc=5",
@@ -1071,15 +1066,6 @@
             "summary": "",
             "is_new": false,
             "_sort": "2026-12-11"
-          },
-          {
-            "title": "《紐約時報》告馬斯克旗下AI公司侵權 求償數十億美元 - 享新聞",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NOV9ZUDNkUDJwMFBNellwOW4zVXUzN0JLQ2NkMzNBdUtxVVIzZFRMMl9zeWVuaXk4MWRiMFVadFkyZUVITnRUeE8tVEg0Zw?oc=5",
-            "date": "2026-12-10",
-            "meta": "享新聞",
-            "summary": "",
-            "is_new": false,
-            "_sort": "2026-12-10"
           }
         ]
       },
@@ -1094,15 +1080,6 @@
             "summary": "",
             "is_new": true,
             "_sort": "2026-12-19"
-          },
-          {
-            "title": "奶龍告奶蛙｜AI二創遭搶註近200商標 奶蛙方否認侵權 - singtao.ca",
-            "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQUUUwajcxQ3M3ZlkwRURIM3hBdk05emlSLVViX3MxY2dkbGp6VUpWY3kxYmxzUHhFMzVQeHRvOG1TOUNLaXNwSHJOTkhKalJsZHZxSzhvSTVleGlWNE9ucU9NaUk3Z1dyeHFreDNjV0FTQnBmSGlYdTl1TGR2Q0dKODN2bmw1NjZZLVJkSWY2SnAxWkhVWWZYSXd0TDI3Vi1CclN3LTVhZW9oQkFlZFgydU0tUDgwZ0dSdnhQYy1qTlpmLU5xWTkxZldRZV9JRmFxQnpfYW5JMnZTZWZEbWVVVHk0UDZNLW0wUUtBYmV6UGYtZEw4WXY3WlI4UzZaWE1OeFF3TlBLcTdUWTh2Rmw4VkdINnM1ZWZvZ3p2M2IxX0dSTThxWFZBMHAxVFhlR3dOYjRTMm9ZaW1HbWxuQXhHaWpfZmY3TGRqTzZhelYyakd5ZjFVUnJoMi1kSXhxV01DUEHSAYoBQVVfeXFMTTBTVlpoeEtGZkNja0xJa1d1SlQ4bUYtOW9lMGdsbWlQWDQwUzFHMkRIbmt1aDloMW1OLVJvMnZCWE9kbnJOa1lobjlUU3BCMnUxXzlZSlJCTXJrTkl5aTF1c2ZKQmh0MjRZYmxnSzlYeUJqa21NZ1hpYWRCYUR4MzJDVmJEWVVmTzNR?oc=5",
-            "date": "2026-12-18",
-            "meta": "singtao.ca",
-            "summary": "",
-            "is_new": true,
-            "_sort": "2026-12-18"
           },
           {
             "title": "AI二創「奶蛙」不到1年狂申請近200件商標 惹怒奶龍出手提告 - 中時新聞網",
@@ -1121,6 +1098,15 @@
             "summary": "",
             "is_new": false,
             "_sort": "2026-11-30"
+          },
+          {
+            "title": "NBA／詹皇告運動博彩App盜用綽號和AI分身控侵害商標權| NBA | 運動 - UDN",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mOThveF9WVEJoUHRMc2FPRjUzRjMzWEdEd0l2dGFhQkVrZjRJb0FxY3F4QlBXbjhJQU9pdklnSWZJWXZfNEF3TlNuU0czV2tJ?oc=5",
+            "date": "2026-11-18",
+            "meta": "UDN",
+            "summary": "",
+            "is_new": false,
+            "_sort": "2026-11-18"
           },
           {
             "title": "LeBron James sues sports betting app over AI likeness, trademark infringement - Courthouse News",
@@ -1173,6 +1159,15 @@
             "_sort": "2026-12-22"
           },
           {
+            "title": "任天堂申請 AI 無損壓縮技術專利 目標兼顧遊戲容量縮減與讀取速度 - GNN 新聞網",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02YlQ5M3FpdXZZLVF1N0JpWEpPbF8zMDhHUGEzZC00SERuS3VKZ3lTTHQ4TjdGdXJtNUZXdXdrSmk4cGFiSU9qRXBGTnF1dHJJajRwazdSeHY?oc=5",
+            "date": "2026-12-22",
+            "meta": "GNN 新聞網",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-22"
+          },
+          {
             "title": "任天堂 AI 無失真壓縮專利曝光！瞄準遊戲容量與讀取速度，模型優先控制在20KB內！ - JUKSY 街星",
             "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBheTYwUWM0UVdhdTBEcElLVUJjMEV4U1g4V2NHdFBqOXVUVmUwdEpidTRxeWhtZU0wUHJackRCTEwwbzF5el9HbEU3dHU?oc=5",
             "date": "2026-12-22",
@@ -1186,15 +1181,6 @@
             "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ3FBX3c0VElUZ2s4WVhoUEE0a1Z6M0xoLV9ZaUhJMnBRVm9FTHd1bklwN2RzZy1KcTZQMUhCZU5xWHVuSzR1OFVTNzFmRXQ4N0N5UWI3SE9DX0VSRUVhM3I4NTViNUpOVlR5QnV3OG4zcmtnQ2JyV3VQTzZuN29rZThB?oc=5",
             "date": "2026-12-22",
             "meta": "壹蘋新聞網",
-            "summary": "",
-            "is_new": true,
-            "_sort": "2026-12-22"
-          },
-          {
-            "title": "任天堂申請 AI 無損壓縮技術專利 目標兼顧遊戲容量縮減與讀取速度 - PChome Online 新聞",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObGVqTXc4ZFZtRWdHbW5ObFRRek9jX2R0YU1TY0pLTWNQa0ZSRnJqZHI4V2h1QzJkQk5uUEt6c2FUc0J0RktseDAxOEo2NmhDLThheFRKcmVxOGM2dHpOSDBzR3VqVW56eHVCcG9lT1dJeGNsejV3cGdibkNzbTZfek80bko?oc=5",
-            "date": "2026-12-22",
-            "meta": "PChome Online 新聞",
             "summary": "",
             "is_new": true,
             "_sort": "2026-12-22"
@@ -1242,6 +1228,18 @@
       "nodes": [
         {
           "id": "i0",
+          "label": "AI免費吃數萬新聞踢鐵板！Ope",
+          "title": "AI免費吃數萬新聞踢鐵板！OpenAI遭美媒《新聞週刊》帶頭提集體訴訟 單篇最高求償近500萬元 - FTNN 新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44dXUzTHZOekNZejJJU0xoekhscmJxOHg1ejdMQ29hSF8ta2x5WFZPVkFtRlBEYjF1blh0WC1RYVMtN1hQUU9sMW9GYw?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "c_訴訟",
+          "label": "訴訟",
+          "group": "concept"
+        },
+        {
+          "id": "i1",
           "label": "Choi Hyuck-jin P",
           "title": "Choi Hyuck-jin Proposes AI Copyright Bill - 조선일보",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWl9EaU55QnJKbmJrUTZ2b2hydm9VXzBaVm9keFpCbC1RTVdHRkcxb253VXVES0JtNnM2S2w5V3JRa096djhBTWRISTg5UkhLaW1fMlFmRjZlNVpTU0llNlpkZ3Ywelk3RzFoY1ZkdHl5MzZhRF95WWhVQnNVdHVPVkUySkllMUlT?oc=5",
@@ -1253,14 +1251,14 @@
           "group": "concept"
         },
         {
-          "id": "i2",
+          "id": "i3",
           "label": "AI Copyright Law",
           "title": "AI Copyright Law Splits on Training, But Authorship Rule Stands - Legis1",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LUkJBVzFqQlJUeTVlUk9lYWhTT2FPMlU5LU95SzFST084TWQwNkNWZ2o1MDNsdlc4WVJaQ3Y4RGxBdWtCREFsa09TeVZOdVFDQjlzMWVDaVhKNUVJbk81NTJIRXdfbjIxMmR2Vk5FcUpFT0k?oc=5",
           "group": "item"
         },
         {
-          "id": "i3",
+          "id": "i4",
           "label": "Judge Questions ",
           "title": "Judge Questions Authors’ Claims in Anthropic AI Copyright Suit - Bloomberg Law News",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOG50b1BOMHpoRDR0NGdNcXVTNTVlTFZScnNkMUcxanJFbnBGcWlqa1Qtdy1UdklyYnZXblZEQ0NQVnlaSnhHT1Bnd3RKb1Jnbm5aVWJMcHFjeUJ6VlhZek9SN0FBZElXVFBPUjJ6OXNqNDVWaUFGUjc5eFlZSXVRZlI3eW5RRkFjNVVnV21sVjJpRElQWVNyNExnNFlnOFE?oc=5",
@@ -1280,23 +1278,23 @@
         },
         {
           "id": "i9",
-          "label": "奶龍告奶蛙｜AI二創遭搶註近20",
-          "title": "奶龍告奶蛙｜AI二創遭搶註近200商標 奶蛙方否認侵權 - singtao.ca",
-          "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQUUUwajcxQ3M3ZlkwRURIM3hBdk05emlSLVViX3MxY2dkbGp6VUpWY3kxYmxzUHhFMzVQeHRvOG1TOUNLaXNwSHJOTkhKalJsZHZxSzhvSTVleGlWNE9ucU9NaUk3Z1dyeHFreDNjV0FTQnBmSGlYdTl1TGR2Q0dKODN2bmw1NjZZLVJkSWY2SnAxWkhVWWZYSXd0TDI3Vi1CclN3LTVhZW9oQkFlZFgydU0tUDgwZ0dSdnhQYy1qTlpmLU5xWTkxZldRZV9JRmFxQnpfYW5JMnZTZWZEbWVVVHk0UDZNLW0wUUtBYmV6UGYtZEw4WXY3WlI4UzZaWE1OeFF3TlBLcTdUWTh2Rmw4VkdINnM1ZWZvZ3p2M2IxX0dSTThxWFZBMHAxVFhlR3dOYjRTMm9ZaW1HbWxuQXhHaWpfZmY3TGRqTzZhelYyakd5ZjFVUnJoMi1kSXhxV01DUEHSAYoBQVVfeXFMTTBTVlpoeEtGZkNja0xJa1d1SlQ4bUYtOW9lMGdsbWlQWDQwUzFHMkRIbmt1aDloMW1OLVJvMnZCWE9kbnJOa1lobjlUU3BCMnUxXzlZSlJCTXJrTkl5aTF1c2ZKQmh0MjRZYmxnSzlYeUJqa21NZ1hpYWRCYUR4MzJDVmJEWVVmTzNR?oc=5",
-          "group": "item"
-        },
-        {
-          "id": "i10",
           "label": "AI二創「奶蛙」不到1年狂申請近",
           "title": "AI二創「奶蛙」不到1年狂申請近200件商標 惹怒奶龍出手提告 - 中時新聞網",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BRzltbnF6TEZUeEk5MjdFVnJ1T3B0V0xYY2gxcVhkZmI5SjhGeXh2RjZDSjhvYzU1TXlEZ1BqREpqOTlMMXd6clI4UVFpR2ZCNGNwdC1NTkRFcmtMWnhabUxtbUFIeHpNb29lWkxn?oc=5",
           "group": "item"
         },
         {
-          "id": "i11",
+          "id": "i10",
           "label": "【北美智權報】數發部、智慧局與鴻",
           "title": "【北美智權報】數發部、智慧局與鴻海台達電齊聚！德勤攜手台灣商標協會12/15剖析AI智財管理新局| 2026 年 11 月 30 日 - 北美智權",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PZjk0LWZYTnRCbGRkN3M0YUsxY0V2S2JZMGQ5cHRQdGlDQTBKRlJDN3JyeHh0Uk5FTUJZX0c5WkxTTm85dUdibg?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i11",
+          "label": "NBA／詹皇告運動博彩App盜用",
+          "title": "NBA／詹皇告運動博彩App盜用綽號和AI分身控侵害商標權| NBA | 運動 - UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mOThveF9WVEJoUHRMc2FPRjUzRjMzWEdEd0l2dGFhQkVrZjRJb0FxY3F4QlBXbjhJQU9pdklnSWZJWXZfNEF3TlNuU0czV2tJ?oc=5",
           "group": "item"
         },
         {
@@ -1305,11 +1303,6 @@
           "title": "LeBron James sues sports betting app over AI likeness, trademark infringement - Courthouse News",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVmlFT2JRS2pwTGJ1bmV6Mnh6aDNaa3ZvY2Z6ZzZ5Y2VDU3FSRm5WTmJZdUFJNFlpZE5IaTNpNEZkbnhMRFdFUFBkT3U1eU9ncWU3dWlOWUpjVWhCamF1cmFmQW95SnkweE85YnR0eXZ2RzFXcWpWZS1pVG0yYlk0MUxlcUdicUdZSXh1NVZCdlFMSm05WWFVNm9zRFBJYUtDLUM4b1JZTm9yZEk?oc=5",
           "group": "item"
-        },
-        {
-          "id": "c_訴訟",
-          "label": "訴訟",
-          "group": "concept"
         },
         {
           "id": "i13",
@@ -1339,23 +1332,23 @@
         },
         {
           "id": "i17",
+          "label": "任天堂申請 AI 無損壓縮技術專",
+          "title": "任天堂申請 AI 無損壓縮技術專利 目標兼顧遊戲容量縮減與讀取速度 - GNN 新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02YlQ5M3FpdXZZLVF1N0JpWEpPbF8zMDhHUGEzZC00SERuS3VKZ3lTTHQ4TjdGdXJtNUZXdXdrSmk4cGFiSU9qRXBGTnF1dHJJajRwazdSeHY?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i18",
           "label": "任天堂 AI 無失真壓縮專利曝光",
           "title": "任天堂 AI 無失真壓縮專利曝光！瞄準遊戲容量與讀取速度，模型優先控制在20KB內！ - JUKSY 街星",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBheTYwUWM0UVdhdTBEcElLVUJjMEV4U1g4V2NHdFBqOXVUVmUwdEpidTRxeWhtZU0wUHJackRCTEwwbzF5el9HbEU3dHU?oc=5",
           "group": "item"
         },
         {
-          "id": "i18",
+          "id": "i19",
           "label": "早在AI浪潮前！台積電3D記憶體",
           "title": "早在AI浪潮前！台積電3D記憶體專利曝光 6年研發揭技術野心 - 壹蘋新聞網",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ3FBX3c0VElUZ2s4WVhoUEE0a1Z6M0xoLV9ZaUhJMnBRVm9FTHd1bklwN2RzZy1KcTZQMUhCZU5xWHVuSzR1OFVTNzFmRXQ4N0N5UWI3SE9DX0VSRUVhM3I4NTViNUpOVlR5QnV3OG4zcmtnQ2JyV3VQTzZuN29rZThB?oc=5",
-          "group": "item"
-        },
-        {
-          "id": "i19",
-          "label": "任天堂申請 AI 無損壓縮技術專",
-          "title": "任天堂申請 AI 無損壓縮技術專利 目標兼顧遊戲容量縮減與讀取速度 - PChome Online 新聞",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObGVqTXc4ZFZtRWdHbW5ObFRRek9jX2R0YU1TY0pLTWNQa0ZSRnJqZHI4V2h1QzJkQk5uUEt6c2FUc0J0RktseDAxOEo2NmhDLThheFRKcmVxOGM2dHpOSDBzR3VqVW56eHVCcG9lT1dJeGNsejV3cGdibkNzbTZfek80bko?oc=5",
           "group": "item"
         },
         {
@@ -1383,14 +1376,18 @@
       "edges": [
         {
           "from": "i0",
-          "to": "c_著作權"
+          "to": "c_訴訟"
         },
         {
-          "from": "i2",
+          "from": "i1",
           "to": "c_著作權"
         },
         {
           "from": "i3",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i4",
           "to": "c_著作權"
         },
         {
@@ -1475,6 +1472,15 @@
         "label": "📰 新聞（中・英）",
         "items": [
           {
+            "title": "\"AI Songs, Receive Royalties\"…Music Copyright Association to Allow Re-registration Starting January Next Year - DIPE.CO.KR",
+            "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9RdzZWUEV6SGtqcVZQVUlMd3ZWZktiMTkwQjlub0NsZTdLNURrb0JDeWE3TUZwanFiMks1bG9IZ2hDSTRs?oc=5",
+            "date": "2026-12-23",
+            "meta": "DIPE.CO.KR",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-23"
+          },
+          {
             "title": "AI music copyright — Korea Music Copyright Association to Allow Royalties - The Korea Daily",
             "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMNjBCbFgxaGc1UURvX1VaTXdBem9SLXRmUC1DY29RY0JZUlhmRmNoMk5Wd0hTNjRqaVpUd3BHLTFrU3dIN1o2ZHRiN3p5akNjenFVM000MmpTNjE3ZzUwUE1Ldjcyb0RDVU5N?oc=5",
             "date": "2026-12-22",
@@ -1536,15 +1542,6 @@
             "summary": "My full response to the UK IPO’s open call for evidence published on 20 October 2026 is provided here. I also participated in the IPO’s online roundtable on this topic on 25 November 2026. My principal conclusions and re",
             "is_new": true,
             "_sort": "2026-12-21"
-          },
-          {
-            "title": "Big Freedia Sues Lizzo for Music Copyright Infringement, “Run Me My Coins” - Gaye Magazine",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOHdyT3VWZXdUenFNenFVal9iMGFmMDE3dU16N0lzUGRpQ0ticHZiSldYel9lQXZ2emRYRTFnS1dSUEdmdThQb3c1cGNHMHN4dG1iWXNaZEtpVnJRdmx6bnZRUmJ1bVN5SjV5dDNRbXBtWm9RZm1KVmtZQjRROWc4bDVtWkhncWRnbEpFckd5bW9LWVdFRmFN?oc=5",
-            "date": "2026-12-20",
-            "meta": "Gaye Magazine",
-            "summary": "",
-            "is_new": true,
-            "_sort": "2026-12-20"
           }
         ]
       },
@@ -1659,9 +1656,9 @@
       "nodes": [
         {
           "id": "i0",
-          "label": "AI music copyrig",
-          "title": "AI music copyright — Korea Music Copyright Association to Allow Royalties - The Korea Daily",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMNjBCbFgxaGc1UURvX1VaTXdBem9SLXRmUC1DY29RY0JZUlhmRmNoMk5Wd0hTNjRqaVpUd3BHLTFrU3dIN1o2ZHRiN3p5akNjenFVM000MmpTNjE3ZzUwUE1Ldjcyb0RDVU5N?oc=5",
+          "label": "\"AI Songs, Recei",
+          "title": "\"AI Songs, Receive Royalties\"…Music Copyright Association to Allow Re-registration Starting January Next Year - DIPE.CO.KR",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9RdzZWUEV6SGtqcVZQVUlMd3ZWZktiMTkwQjlub0NsZTdLNURrb0JDeWE3TUZwanFiMks1bG9IZ2hDSTRs?oc=5",
           "group": "item"
         },
         {
@@ -1676,44 +1673,44 @@
         },
         {
           "id": "i1",
+          "label": "AI music copyrig",
+          "title": "AI music copyright — Korea Music Copyright Association to Allow Royalties - The Korea Daily",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMNjBCbFgxaGc1UURvX1VaTXdBem9SLXRmUC1DY29RY0JZUlhmRmNoMk5Wd0hTNjRqaVpUd3BHLTFrU3dIN1o2ZHRiN3p5akNjenFVM000MmpTNjE3ZzUwUE1Ldjcyb0RDVU5N?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "i2",
           "label": "PRS for Music: R",
           "title": "PRS for Music: Royalties from live shows grow 109% in a year - IQ Magazine",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTEUtNUpseG5takZmcHUzTVJDeUZaNTE5Z0ZrME1mMkN4VThnRzhHNVJkbWdoSkRQWFNfYlVQY1hjTVppbmVaZC1iVngydmZEcXNDRG44WUZqdHhJbEF3YlNYXzJ6QUNDQkZwbFgtUUJQbUpFV0lqWTN3WjY1UGFGZkM1Y1RSbnZmdFZlUDlXaHN1OUlkaG5vc1hB?oc=5",
           "group": "item"
         },
         {
-          "id": "i2",
+          "id": "i3",
           "label": "音樂著作權協會提醒 公共場所鋼琴",
           "title": "音樂著作權協會提醒 公共場所鋼琴演奏恐涉侵權疑慮 - 公視新聞",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UeGE2WlRZTWN2bkdvbGVrUEhlbEQ2MFFiTl93Nm85VDJPenBMb2NRMEhnTURXM1VwS29vSENnbW9lLUV6MHhUdlRoMGdtajQ?oc=5",
           "group": "item"
         },
         {
-          "id": "i3",
+          "id": "i4",
           "label": "音樂著作權協會回應台南車站鋼琴事",
           "title": "音樂著作權協會回應台南車站鋼琴事件 公益費率成焦點 - 自由時報",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GaHJUb2RLd1IzNk43SldNWXVtak1pQlhabDU1RjFmS2lBVUhVMVQycDBCdTlOWFJDT3lCRG43VUl4YnN1bnNiT01IWmJocEk4Zlo0Z1RxRkNDd0JaSjhOQWtYdEXSAWpBVV95cUxNLVNyZkdyeG53LS1NdzVHUmRSWDc5bFgzbWQ5LWFzLVdsTDF3eXJaU09sRGxKWVBVejd4NFpEWmtrRDBzZGpNZm94RFcycEJwbWswRU8wNWtLdUJVel9SOWwtVHZwNUViX053?oc=5",
           "group": "item"
         },
         {
-          "id": "i4",
+          "id": "i5",
           "label": "音樂著作權協會提醒 公共場所鋼琴",
           "title": "音樂著作權協會提醒 公共場所鋼琴演奏恐涉侵權疑慮 - Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPZTFyU0xXNzJscXM5Z1JRU2RaMzJpUk10cF80RXhVRVVMVVlwR3ROZk5kTGdWWlh5bXphNmk4eVhEdHpsa0VnTFJoY2I4b2ZycFpubE1xX3BSNVloVFpJdS1XdVpqaENOREFQTm42RXE5YW9JWHRzWmluRlVrdzJmMGR0NjNWWHRuOFNxYS03Q3ZFdGQ3Ukh1c3ppejBpVGVFZmFvcHZCYmxna2dhWHE5QTViWXdoYXcwdnNxZl9jdm01UHRHUm1fZWw2Sjh2YmxtMmtyY1BtQTh2d292N0Vkd0pOaE92bzgtd3lMQmV2RjlJQ21nWmpIeUZQaFRYOUY0ZDNLSkg5dWxiTjRvYXFDN1l0UTZGLWk4djZZRzFZeFB4WmpDQWpCd1hab3B1UHAybDlsQVNUWUNZeDEzdE95d09ISElwU1doblQ1ZWNkaHVKUnpMVGktSHlvTk92YUJwY0xYd2ZMYzk?oc=5",
           "group": "item"
         },
         {
-          "id": "i5",
+          "id": "i6",
           "label": "音樂著作權協會提醒公共場所鋼琴演",
           "title": "音樂著作權協會提醒公共場所鋼琴演奏恐涉侵權疑慮｜20261221 公視晚間新聞｜ 公視新聞PNN - 公視新聞",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1ZHc0RDJJRWVIRlNxdi10YXJSREs4SWJQbzZlVlZlSVFSWHdfeWttMjlVWmRHS3JEaFdBR3RaelNPZDNqaHhYejU3Yw?oc=5",
-          "group": "item"
-        },
-        {
-          "id": "i7",
-          "label": "Big Freedia Sues",
-          "title": "Big Freedia Sues Lizzo for Music Copyright Infringement, “Run Me My Coins” - Gaye Magazine",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOHdyT3VWZXdUenFNenFVal9iMGFmMDE3dU16N0lzUGRpQ0ticHZiSldYel9lQXZ2emRYRTFnS1dSUEdmdThQb3c1cGNHMHN4dG1iWXNaZEtpVnJRdmx6bnZRUmJ1bVN5SjV5dDNRbXBtWm9RZm1KVmtZQjRROWc4bDVtWkhncWRnbEpFckd5bW9LWVdFRmFN?oc=5",
           "group": "item"
         },
         {
@@ -1786,8 +1783,12 @@
           "to": "c_版稅"
         },
         {
-          "from": "i2",
+          "from": "i1",
           "to": "c_著作權"
+        },
+        {
+          "from": "i2",
+          "to": "c_版稅"
         },
         {
           "from": "i3",
@@ -1802,7 +1803,7 @@
           "to": "c_著作權"
         },
         {
-          "from": "i7",
+          "from": "i6",
           "to": "c_著作權"
         },
         {
