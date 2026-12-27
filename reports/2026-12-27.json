@@ -54,14 +54,21 @@
             ]
           },
           {
-            "title": "台大律師安真慧在日本遭起訴，涉用律所業務消息，共謀由男友買進9700股 | 溫芳瑜 | 新聞 - 風傳媒",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wQlkyeGxxLUIzZXFVaXo3YWp6UEJDcEl2akx2LXZYWVBwakhoTGI2T2YyN1V3eDMwa19rVlhmZENpWjFqOEQxblZ3MElHdw?oc=5",
-            "date": "2026-12-23",
-            "meta": "風傳媒",
+            "title": "台灣女律師安真慧在日本涉內線交易！偕前男友遭起訴 疑賺數百萬日圓 - Yahoo新聞",
+            "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQcERvMWVoMUVJdERTcllNMDg3OHdYWVAyNDAzT1JIQ2kxM3VLa0x1bUNaR01EVTdTOVNIZFE4Yk1sQ0E0RDFQMkpRazFqLThxY2t5M3pnYlFkYjNHcHJhMmJYeXVJZXNUMmk5Rk41cnlZRWw3YTU3YTlJRFlxZF9tNXdIUWZxcTYzdmNRT3Y4Rll6ek9pZG1OTFhqS3U3bWhjNlNVaEpCVWw4QVlfeUZWNXJLdXgyWUFKalFYMWhHR3FnTlV2ZTFNMUFvbzMxdldMd3lWNGxhLW1TallwWEpmbEVLWlRMdDRoR25rOXlhVXc2VWNDWVQwR3NWcVlRQzU5eExaTFdVRlZGSWpiV19EQ2hzdnh5MzJhVy1RRlVsQkpfQzdabnpTZVFsaXlsYlRUbV9yQWMxTlYxVDZFRjlNYzFaN191QTB4YzNkRzZzN1F4ZmdCVk5LUENGTkRtV09EMW5VczZOZ1NsZGVuOGlETThjZVlhdHQ4SVVveTRBZWxpY1lMNFByLWlvUU5EQW4xcjFxLWpmWVk1M3h0MUlxTjJ1RHVxaEJmUUZQWVlXUGJwbEdxTERqbmZGWVZaZw?oc=5",
+            "date": "2026-12-22",
+            "meta": "Yahoo新聞",
             "summary": "",
             "is_new": true,
-            "_sort": "2026-12-23",
-            "tags": []
+            "_sort": "2026-12-22",
+            "tags": [
+              {
+                "cat": "證券犯罪",
+                "sub": "內線交易",
+                "label": "證券·內線交易",
+                "ci": 2
+              }
+            ]
           },
           {
             "title": "洗錢案拿到不起訴，告誡還沒解除？謙聖解析職權撤銷的關鍵切入點 | 產業動態 | 商情 - 經濟日報",
@@ -103,14 +110,27 @@
         "label": "📋 法規・修法",
         "items": [
           {
-            "title": "防「權利車」亂象 政院通過道交條例修正草案 - 公視新聞",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iVXJYVGNlaXVNRUx1VkpzWTBsVHZhRnYzZ1pfT2szc2tJdmRKS1JvYUZJbDRHRVUwLXQ3eG5jQWgtQ0Uxbi1RZHR4VTJFVEE?oc=5",
-            "date": "2026-12-03",
+            "title": "政院通過洗錢防制法修正草案 增虛擬資產與第三方支付規範 - 公視新聞",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kZUEtTWZFYlBUMldOSVU1VFNwdXI4Tndtd0pQRVZiXzI3bW9tUkc0djRPQktDaHAxM1E2TUtwUnNIQ240N1JxdEwzR1huYXM?oc=5",
+            "date": "2026-08-13",
             "meta": "公視新聞",
             "summary": "",
             "is_new": false,
-            "_sort": "2026-12-03",
-            "tags": []
+            "_sort": "2026-08-13",
+            "tags": [
+              {
+                "cat": "金融秩序犯罪",
+                "sub": "洗錢",
+                "label": "金融秩序·洗錢",
+                "ci": 0
+              },
+              {
+                "cat": "虛擬資產犯罪",
+                "sub": "虛擬貨幣洗錢",
+                "label": "虛擬資產·虛擬貨幣洗錢",
+                "ci": 4
+              }
+            ]
           },
           {
             "title": "政院通過《洗錢防制法》部分條文修正草案 增虛擬資產、第三方支付規範 - 台灣好新聞",
@@ -316,6 +336,18 @@
           "group": "item"
         },
         {
+          "id": "i3",
+          "label": "台灣女律師安真慧在日本涉內線交易",
+          "title": "台灣女律師安真慧在日本涉內線交易！偕前男友遭起訴 疑賺數百萬日圓 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQcERvMWVoMUVJdERTcllNMDg3OHdYWVAyNDAzT1JIQ2kxM3VLa0x1bUNaR01EVTdTOVNIZFE4Yk1sQ0E0RDFQMkpRazFqLThxY2t5M3pnYlFkYjNHcHJhMmJYeXVJZXNUMmk5Rk41cnlZRWw3YTU3YTlJRFlxZF9tNXdIUWZxcTYzdmNRT3Y4Rll6ek9pZG1OTFhqS3U3bWhjNlNVaEpCVWw4QVlfeUZWNXJLdXgyWUFKalFYMWhHR3FnTlV2ZTFNMUFvbzMxdldMd3lWNGxhLW1TallwWEpmbEVLWlRMdDRoR25rOXlhVXc2VWNDWVQwR3NWcVlRQzU5eExaTFdVRlZGSWpiV19EQ2hzdnh5MzJhVy1RRlVsQkpfQzdabnpTZVFsaXlsYlRUbV9yQWMxTlYxVDZFRjlNYzFaN191QTB4YzNkRzZzN1F4ZmdCVk5LUENGTkRtV09EMW5VczZOZ1NsZGVuOGlETThjZVlhdHQ4SVVveTRBZWxpY1lMNFByLWlvUU5EQW4xcjFxLWpmWVk1M3h0MUlxTjJ1RHVxaEJmUUZQWVlXUGJwbEdxTERqbmZGWVZaZw?oc=5",
+          "group": "item"
+        },
+        {
+          "id": "c_內線交易",
+          "label": "內線交易",
+          "group": "concept"
+        },
+        {
           "id": "i4",
           "label": "洗錢案拿到不起訴，告誡還沒解除？",
           "title": "洗錢案拿到不起訴，告誡還沒解除？謙聖解析職權撤銷的關鍵切入點 | 產業動態 | 商情 - 經濟日報",
@@ -330,16 +362,23 @@
           "group": "item"
         },
         {
-          "id": "i7",
-          "label": "政院通過《洗錢防制法》部分條文修",
-          "title": "政院通過《洗錢防制法》部分條文修正草案 增虛擬資產、第三方支付規範 - 台灣好新聞",
-          "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOWjVhT2txX1RvODVhTDB0WXVDSzhWT0FiMnN3aGZGNDViMkVoMktiUXVPSWFDbXAyYTlVVm5GanRRU3ptZ2xuVS14N2hwdkpDVldVSG5XTDdDWnREaGlRSktpN2VwSDJud3JXVkM4QWMyU1pVUEpNdlVnWEJuNnpWQklnTmFNNU5odkYtN1p4LUZVeUlPdDBWWThBX1kzcE9FVjZIVXpUQUFJU1ZvMUg4THltaE9ySEZ3cnh0R1lDS05MTjZ4ZkRkdTdkM3ppQ3pLVElHNVpLaFllM2F6Ymo5Y3U5WlZ4VHJNOGpsWm42THk2RXFaaFczY25pMUc1cEhubHNOTlUyYk9tVERjdWFrMTdBOEZQRzdvWlVhb3dkRmpuYVlKR1VMSXlNZ2dvREh5TFVlUlh3aGtQdUxKX1hSYW1iaFoyTHBiZ3IzY0czT2hZbWRhdV9QaXZlV0tSS0lLNG03LTBYY2ktSmxsQzYxM1BvNEtCR0VTU1BPSjBaRTJOM0VZcnExVlZiV2xlcERFQ2N1eWE5dzB3YlV2R1JpNWVkb1BlQVV4UkZKRm1MaTJHNS1oOEVsSUp4WmNZSXJoaG1henU1VFF1Sk9yM1BjYW5R?oc=5",
+          "id": "i6",
+          "label": "政院通過洗錢防制法修正草案 增虛",
+          "title": "政院通過洗錢防制法修正草案 增虛擬資產與第三方支付規範 - 公視新聞",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kZUEtTWZFYlBUMldOSVU1VFNwdXI4Tndtd0pQRVZiXzI3bW9tUkc0djRPQktDaHAxM1E2TUtwUnNIQ240N1JxdEwzR1huYXM?oc=5",
           "group": "item"
         },
         {
           "id": "c_虛擬貨幣洗錢",
           "label": "虛擬貨幣洗錢",
           "group": "concept"
+        },
+        {
+          "id": "i7",
+          "label": "政院通過《洗錢防制法》部分條文修",
+          "title": "政院通過《洗錢防制法》部分條文修正草案 增虛擬資產、第三方支付規範 - 台灣好新聞",
+          "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOWjVhT2txX1RvODVhTDB0WXVDSzhWT0FiMnN3aGZGNDViMkVoMktiUXVPSWFDbXAyYTlVVm5GanRRU3ptZ2xuVS14N2hwdkpDVldVSG5XTDdDWnREaGlRSktpN2VwSDJud3JXVkM4QWMyU1pVUEpNdlVnWEJuNnpWQklnTmFNNU5odkYtN1p4LUZVeUlPdDBWWThBX1kzcE9FVjZIVXpUQUFJU1ZvMUg4THltaE9ySEZ3cnh0R1lDS05MTjZ4ZkRkdTdkM3ppQ3pLVElHNVpLaFllM2F6Ymo5Y3U5WlZ4VHJNOGpsWm42THk2RXFaaFczY25pMUc1cEhubHNOTlUyYk9tVERjdWFrMTdBOEZQRzdvWlVhb3dkRmpuYVlKR1VMSXlNZ2dvREh5TFVlUlh3aGtQdUxKX1hSYW1iaFoyTHBiZ3IzY0czT2hZbWRhdV9QaXZlV0tSS0lLNG03LTBYY2ktSmxsQzYxM1BvNEtCR0VTU1BPSjBaRTJOM0VZcnExVlZiV2xlcERFQ2N1eWE5dzB3YlV2R1JpNWVkb1BlQVV4UkZKRm1MaTJHNS1oOEVsSUp4WmNZSXJoaG1henU1VFF1Sk9yM1BjYW5R?oc=5",
+          "group": "item"
         },
         {
           "id": "i8",
@@ -380,12 +419,24 @@
           "to": "c_洗錢"
         },
         {
+          "from": "i3",
+          "to": "c_內線交易"
+        },
+        {
           "from": "i4",
           "to": "c_洗錢"
         },
         {
           "from": "i5",
           "to": "c_洗錢"
+        },
+        {
+          "from": "i6",
+          "to": "c_洗錢"
+        },
+        {
+          "from": "i6",
+          "to": "c_虛擬貨幣洗錢"
         },
         {
           "from": "i7",
@@ -425,6 +476,24 @@
         "label": "© 著作權",
         "items": [
           {
+            "title": "AI翻唱、賣生成卡通貼紙侵權？智慧局AI著作權指引一次解答 | 產業動態 | 財經 - NOWnews今日新聞",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMUU1ySi1JWmVua0RFMElQZ2M3WERLU2Q0eS0wcGJQWTlFZmxEdXpZQVhNN3NpdHJXdDRiNXRQcEJlVU9NUTFMdkJkcWI?oc=5",
+            "date": "2026-12-27",
+            "meta": "NOWnews今日新聞",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-27"
+          },
+          {
+            "title": "經濟部公告「生成式人工智慧著作權指引」 訓練AI小心這些行為侵權- 要聞 - 工商時報",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PYURiS3VKbUpRUWkyYXNFWktLalVhUU5VOTZFUXFhbW1PZ2xsOG9zNVF2X3pRSnNMQ0ZKZC1aaThLMGVrLW12dzBXODF2WHNTMVUwaVpxNjR0ZE5YbUdF?oc=5",
+            "date": "2026-12-24",
+            "meta": "工商時報",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-24"
+          },
+          {
             "title": "生成式AI創作恐踩侵權紅線 智慧局發布首份指引降侵權風險 - 自由財經",
             "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNUXZnU0FvbGlrQVN5LU1tWWVNSzdkUF9qZjhsNVdmakI0R21PaGV1Qkh0ZFhOSzdSYnhoWTJXeVR0TFdaSFVjT0RoNlNlVjNhZXF6TUd1TklpZGVwa3Fz0gFkQVVfeXFMTWNEN0pGbzZubmkyNnBlclNtZS1XdC1aa09lS2hKVHgxRkgyZ1FHV0lHVHE2SE9jRnYzWDhMeFB3bExzU0MxWXAwV08xX1k3M2ZlUkxNemVIQVlBbVY3NjROVDZ3LQ?oc=5",
             "date": "2026-12-24",
@@ -452,24 +521,6 @@
             "_sort": "2026-12-24"
           },
           {
-            "title": "生成式AI著作權指引經部籲建立過濾機制、保留生成紀錄| 科技產業| 產經 - UDN",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nSHpTVGJFclM0VUYtaTJ5Uk93cVowQVAyTUZlbEs1Rms1QnFXVUE0eGtuUmFJMjh4OWUxMDY4LVFaalR0UGkwVDZjc0dhcEVC?oc=5",
-            "date": "2026-12-24",
-            "meta": "UDN",
-            "summary": "",
-            "is_new": true,
-            "_sort": "2026-12-24"
-          },
-          {
-            "title": "荷蘭法院駁回JLR對比亞迪侵權指控，Ti7暫時仍受限歐盟禁售令 - 地球黃金線",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BeEh6bE90bldGaVpVR1BGbk5PZkFrM2ZPWUNIZGFGRl9ZakpFcHYwcHFpYXAtMVBidFhKZHBxbHFtbXNUaDJnUGNxSjVWYmlsakE?oc=5",
-            "date": "2026-12-24",
-            "meta": "地球黃金線",
-            "summary": "",
-            "is_new": true,
-            "_sort": "2026-12-24"
-          },
-          {
             "title": "音樂著作權協會提醒 公共場所鋼琴演奏恐涉侵權疑慮 - 公視新聞",
             "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UeGE2WlRZTWN2bkdvbGVrUEhlbEQ2MFFiTl93Nm85VDJPenBMb2NRMEhnTURXM1VwS29vSENnbW9lLUV6MHhUdlRoMGdtajQ?oc=5",
             "date": "2026-12-21",
@@ -484,22 +535,22 @@
         "label": "™ 商標",
         "items": [
           {
-            "title": "理髮店招牌標「東尼」遭告侵權 小學學歷店主自學法律 二審勝訴 - HK01",
+            "title": "獨家／侵權！高雄「鴻海」眼鏡行改宏海 還有127家店撞名 - 東森新聞",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02MzRjaGVaTXNlWkx4LWZseEFJa0pHV29kbmhfR3ZQS3U3dkNJRk9ac3gyZ2o0VEpkbkxCSVh4ZnFmbDZaM2lGY0RLSElnRXZLRkNGZA?oc=5",
+            "date": "2026-12-24",
+            "meta": "東森新聞",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-24"
+          },
+          {
+            "title": "理髮店招牌標「東尼」遭告侵權 小學學歷店主自學法律 二審勝訴 - 香港01",
             "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOSms1RThWaFo5a0R1bS1ONi04WDNITlhTNVhlcV9YQUxSUTZpV1AzTTNCbGU1azFEZVNRclJkVjVQNm5EYlo5V2RFamZTV1ZtOHVoUWYzc2tMR2s0LXJ4TDcwV0podHJDa2F2RF9oczc4V0Q1MWRQMF91VFRHM0MxZkkzUjFyQmE4V3M4X01QS1FTYWVUWk0zQTE2UmR5UUpTbTktWkk1OTVMbFJWOHlKV0dpOFgyaFBhNDFHaXVENVNuYzRXRUgxNzdrMFFyVmlZQll2QUNNUHNqWHduS0ZnZ2xtMmNSZnNhdTY4MTdiR1Y5QUQwTnU2LVRHX2NUUTlGSXBVRTlORUpIdHBqLUIyNV9nOWRSUGhwVnRsUWgwQ3ZZSGFSN1ZkM1hqdnpKUS1NbXM0NTJHM3ZvMF92TEdKSFViZnpDMl93SVE0Z29LQ2tGMXZjdDhiN3ZzSDZLSHZJRXhnTi1VbGpHMHRIZWpVNENwNE9XNGtCcHNLQ3ZVLUdZajdLOUVTQ0ZJc0dyQjdOR1V2dkVQNEI5dHNaZkxMV1lPTDhXWVRSTF83YmE5X1JpYTQ?oc=5",
             "date": "2026-12-21",
-            "meta": "HK01",
+            "meta": "香港01",
             "summary": "",
             "is_new": true,
             "_sort": "2026-12-21"
-          },
-          {
-            "title": "Anthropic因“Mythos”模型被控商標侵權 - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82ejFnTmdzN3VXY0dqM0VjRDB1alM5dUktVFNVNi1qWGZUUV9XTlVONVl6cTVFR2o5clAtS0JMclFVZ0FCZWtKdXRmVTVUU0UtcWhveHJLZUU1SFdYNzIwS0xta3BIazU4cXh6OE1jb3VDN2FiZ1JR?oc=5",
-            "date": "2026-11-13",
-            "meta": "TradingView",
-            "summary": "",
-            "is_new": false,
-            "_sort": "2026-11-13"
           },
           {
             "title": "【北美智權報】破解數位時代商標侵權陷阱，台灣商標協會大師講堂11/20解析平台法律責任| 2026 年 11 月 10 日 - 北美智權",
@@ -562,7 +613,7 @@
           },
           {
             "title": "Wolfspeed專利訴訟暫停 5項專利面臨再審查 - 台視全球資訊網",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTDdyb1F5bDB6ZlFpeEk5SkwtaDlvc01SQXk0eUVMempVTlppRzBybS1JY2FOaE95d254LTZvb2JzV2VIb3NOZ1IzdU9GT0x4cHFaMHpaZUs2Mk10blRDajRIWHU1U0ltYVEzakZQb0ZSMTZEb2t3NjlLY1hEOXNMajdEYk9SRlp2SXdXaTU0QVozYTFiMjR4UDZ2bC0?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmJKbXhycVpHcWlveE1aNWM5RVVqRElQTXBMYUhfdXM4VzNCdFREaVVCSG5lYUlZU2dxdzAxblNBbXN2VlZXOVpJWk5jbUZ6ODQ5azFCUkVxdGtxeVhhaTU4a05XV3ROalM3Ujgtekh2azBYUTVwSExMbHE3ckYyTVR4UVJvVm9raHIycmtTYk02QQ?oc=5",
             "date": "2026-12-23",
             "meta": "台視全球資訊網",
             "summary": "",
@@ -603,21 +654,9 @@
       "nodes": [
         {
           "id": "i0",
-          "label": "生成式AI創作恐踩侵權紅線 智慧",
-          "title": "生成式AI創作恐踩侵權紅線 智慧局發布首份指引降侵權風險 - 自由財經",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNUXZnU0FvbGlrQVN5LU1tWWVNSzdkUF9qZjhsNVdmakI0R21PaGV1Qkh0ZFhOSzdSYnhoWTJXeVR0TFdaSFVjT0RoNlNlVjNhZXF6TUd1TklpZGVwa3Fz0gFkQVVfeXFMTWNEN0pGbzZubmkyNnBlclNtZS1XdC1aa09lS2hKVHgxRkgyZ1FHV0lHVHE2SE9jRnYzWDhMeFB3bExzU0MxWXAwV08xX1k3M2ZlUkxNemVIQVlBbVY3NjROVDZ3LQ?oc=5",
-          "group": "item"
-        },
-        {
-          "id": "c_侵權",
-          "label": "侵權",
-          "group": "concept"
-        },
-        {
-          "id": "i1",
-          "label": "經濟部生成式AI著作權指引1.0",
-          "title": "經濟部生成式AI著作權指引1.0版出爐 首對業者、使用者提建議 | 中央廣播電臺 - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94YW10Y21PazQxd1Raekk5MF83c3VoWXlrWDJtYjhHdGpGaFl6QXpFSEVxbUUzYWJMUDN3a0ktNWJXX0VKeGxXSFJqNmdISV8wejc2YjZ3?oc=5",
+          "label": "AI翻唱、賣生成卡通貼紙侵權？智",
+          "title": "AI翻唱、賣生成卡通貼紙侵權？智慧局AI著作權指引一次解答 | 產業動態 | 財經 - NOWnews今日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMUU1ySi1JWmVua0RFMElQZ2M3WERLU2Q0eS0wcGJQWTlFZmxEdXpZQVhNN3NpdHJXdDRiNXRQcEJlVU9NUTFMdkJkcWI?oc=5",
           "group": "item"
         },
         {
@@ -626,30 +665,37 @@
           "group": "concept"
         },
         {
+          "id": "c_侵權",
+          "label": "侵權",
+          "group": "concept"
+        },
+        {
+          "id": "i1",
+          "label": "經濟部公告「生成式人工智慧著作權",
+          "title": "經濟部公告「生成式人工智慧著作權指引」 訓練AI小心這些行為侵權- 要聞 - 工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PYURiS3VKbUpRUWkyYXNFWktLalVhUU5VOTZFUXFhbW1PZ2xsOG9zNVF2X3pRSnNMQ0ZKZC1aaThLMGVrLW12dzBXODF2WHNTMVUwaVpxNjR0ZE5YbUdF?oc=5",
+          "group": "item"
+        },
+        {
           "id": "i2",
-          "label": "生成式AI著作權指引1.0版出爐",
-          "title": "生成式AI著作權指引1.0版出爐 3大重點一次看 - PChome Online 新聞",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQnpyelVnSUUxRGQ0SGdQeUtKSXAxNE1fTFRvZEZTT2lWd2tTdUUtTlVIaktBWlFqTkhKeXVmT01TNGZPNE1HWG9OME9ZcE1XbVprTzNHVmdhZ2M2aVhRZVdjajV2dm9GUlpxdXVkeVdnaVZXS1EyMmRISGRnSWJWV2g0NjgyLXJHSEFPWA?oc=5",
+          "label": "生成式AI創作恐踩侵權紅線 智慧",
+          "title": "生成式AI創作恐踩侵權紅線 智慧局發布首份指引降侵權風險 - 自由財經",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNUXZnU0FvbGlrQVN5LU1tWWVNSzdkUF9qZjhsNVdmakI0R21PaGV1Qkh0ZFhOSzdSYnhoWTJXeVR0TFdaSFVjT0RoNlNlVjNhZXF6TUd1TklpZGVwa3Fz0gFkQVVfeXFMTWNEN0pGbzZubmkyNnBlclNtZS1XdC1aa09lS2hKVHgxRkgyZ1FHV0lHVHE2SE9jRnYzWDhMeFB3bExzU0MxWXAwV08xX1k3M2ZlUkxNemVIQVlBbVY3NjROVDZ3LQ?oc=5",
           "group": "item"
         },
         {
           "id": "i3",
-          "label": "生成式AI著作權指引經部籲建立過",
-          "title": "生成式AI著作權指引經部籲建立過濾機制、保留生成紀錄| 科技產業| 產經 - UDN",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nSHpTVGJFclM0VUYtaTJ5Uk93cVowQVAyTUZlbEs1Rms1QnFXVUE0eGtuUmFJMjh4OWUxMDY4LVFaalR0UGkwVDZjc0dhcEVC?oc=5",
+          "label": "經濟部生成式AI著作權指引1.0",
+          "title": "經濟部生成式AI著作權指引1.0版出爐 首對業者、使用者提建議 | 中央廣播電臺 - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94YW10Y21PazQxd1Raekk5MF83c3VoWXlrWDJtYjhHdGpGaFl6QXpFSEVxbUUzYWJMUDN3a0ktNWJXX0VKeGxXSFJqNmdISV8wejc2YjZ3?oc=5",
           "group": "item"
         },
         {
           "id": "i4",
-          "label": "荷蘭法院駁回JLR對比亞迪侵權指",
-          "title": "荷蘭法院駁回JLR對比亞迪侵權指控，Ti7暫時仍受限歐盟禁售令 - 地球黃金線",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BeEh6bE90bldGaVpVR1BGbk5PZkFrM2ZPWUNIZGFGRl9ZakpFcHYwcHFpYXAtMVBidFhKZHBxbHFtbXNUaDJnUGNxSjVWYmlsakE?oc=5",
+          "label": "生成式AI著作權指引1.0版出爐",
+          "title": "生成式AI著作權指引1.0版出爐 3大重點一次看 - PChome Online 新聞",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQnpyelVnSUUxRGQ0SGdQeUtKSXAxNE1fTFRvZEZTT2lWd2tTdUUtTlVIaktBWlFqTkhKeXVmT01TNGZPNE1HWG9OME9ZcE1XbVprTzNHVmdhZ2M2aVhRZVdjajV2dm9GUlpxdXVkeVdnaVZXS1EyMmRISGRnSWJWV2g0NjgyLXJHSEFPWA?oc=5",
           "group": "item"
-        },
-        {
-          "id": "c_訴訟",
-          "label": "訴訟",
-          "group": "concept"
         },
         {
           "id": "i5",
@@ -660,22 +706,17 @@
         },
         {
           "id": "i6",
-          "label": "理髮店招牌標「東尼」遭告侵權 小",
-          "title": "理髮店招牌標「東尼」遭告侵權 小學學歷店主自學法律 二審勝訴 - HK01",
-          "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOSms1RThWaFo5a0R1bS1ONi04WDNITlhTNVhlcV9YQUxSUTZpV1AzTTNCbGU1azFEZVNRclJkVjVQNm5EYlo5V2RFamZTV1ZtOHVoUWYzc2tMR2s0LXJ4TDcwV0podHJDa2F2RF9oczc4V0Q1MWRQMF91VFRHM0MxZkkzUjFyQmE4V3M4X01QS1FTYWVUWk0zQTE2UmR5UUpTbTktWkk1OTVMbFJWOHlKV0dpOFgyaFBhNDFHaXVENVNuYzRXRUgxNzdrMFFyVmlZQll2QUNNUHNqWHduS0ZnZ2xtMmNSZnNhdTY4MTdiR1Y5QUQwTnU2LVRHX2NUUTlGSXBVRTlORUpIdHBqLUIyNV9nOWRSUGhwVnRsUWgwQ3ZZSGFSN1ZkM1hqdnpKUS1NbXM0NTJHM3ZvMF92TEdKSFViZnpDMl93SVE0Z29LQ2tGMXZjdDhiN3ZzSDZLSHZJRXhnTi1VbGpHMHRIZWpVNENwNE9XNGtCcHNLQ3ZVLUdZajdLOUVTQ0ZJc0dyQjdOR1V2dkVQNEI5dHNaZkxMV1lPTDhXWVRSTF83YmE5X1JpYTQ?oc=5",
+          "label": "獨家／侵權！高雄「鴻海」眼鏡行改",
+          "title": "獨家／侵權！高雄「鴻海」眼鏡行改宏海 還有127家店撞名 - 東森新聞",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02MzRjaGVaTXNlWkx4LWZseEFJa0pHV29kbmhfR3ZQS3U3dkNJRk9ac3gyZ2o0VEpkbkxCSVh4ZnFmbDZaM2lGY0RLSElnRXZLRkNGZA?oc=5",
           "group": "item"
         },
         {
           "id": "i7",
-          "label": "Anthropic因“Mytho",
-          "title": "Anthropic因“Mythos”模型被控商標侵權 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82ejFnTmdzN3VXY0dqM0VjRDB1alM5dUktVFNVNi1qWGZUUV9XTlVONVl6cTVFR2o5clAtS0JMclFVZ0FCZWtKdXRmVTVUU0UtcWhveHJLZUU1SFdYNzIwS0xta3BIazU4cXh6OE1jb3VDN2FiZ1JR?oc=5",
+          "label": "理髮店招牌標「東尼」遭告侵權 小",
+          "title": "理髮店招牌標「東尼」遭告侵權 小學學歷店主自學法律 二審勝訴 - 香港01",
+          "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOSms1RThWaFo5a0R1bS1ONi04WDNITlhTNVhlcV9YQUxSUTZpV1AzTTNCbGU1azFEZVNRclJkVjVQNm5EYlo5V2RFamZTV1ZtOHVoUWYzc2tMR2s0LXJ4TDcwV0podHJDa2F2RF9oczc4V0Q1MWRQMF91VFRHM0MxZkkzUjFyQmE4V3M4X01QS1FTYWVUWk0zQTE2UmR5UUpTbTktWkk1OTVMbFJWOHlKV0dpOFgyaFBhNDFHaXVENVNuYzRXRUgxNzdrMFFyVmlZQll2QUNNUHNqWHduS0ZnZ2xtMmNSZnNhdTY4MTdiR1Y5QUQwTnU2LVRHX2NUUTlGSXBVRTlORUpIdHBqLUIyNV9nOWRSUGhwVnRsUWgwQ3ZZSGFSN1ZkM1hqdnpKUS1NbXM0NTJHM3ZvMF92TEdKSFViZnpDMl93SVE0Z29LQ2tGMXZjdDhiN3ZzSDZLSHZJRXhnTi1VbGpHMHRIZWpVNENwNE9XNGtCcHNLQ3ZVLUdZajdLOUVTQ0ZJc0dyQjdOR1V2dkVQNEI5dHNaZkxMV1lPTDhXWVRSTF83YmE5X1JpYTQ?oc=5",
           "group": "item"
-        },
-        {
-          "id": "c_商標",
-          "label": "商標",
-          "group": "concept"
         },
         {
           "id": "i8",
@@ -685,11 +726,21 @@
           "group": "item"
         },
         {
+          "id": "c_商標",
+          "label": "商標",
+          "group": "concept"
+        },
+        {
           "id": "i9",
           "label": "7-Eleven 撤銷針對 Ni",
           "title": "7-Eleven 撤銷針對 Nike Air Max 95 之商標侵權訴訟 - Hypebeast",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSHpRWUt4TVQzZlRZRlQ5Q21fejdoSHBxVEpVb2l0b01GcFNxTXJMcUhCQW1ybTJzaHExTGkwejlCdGJEY2l6bVFKeHpDLU5ITGNRbXRCSHdWOXhYQXAxektLNEY5amttaUFtVjZIUUFnQVJScDl4eEZxcjRLbkJwLTRsd0hka2hmUV91OHJVT3Q3RTZJRUIxNzZn?oc=5",
           "group": "item"
+        },
+        {
+          "id": "c_訴訟",
+          "label": "訴訟",
+          "group": "concept"
         },
         {
           "id": "i10",
@@ -728,7 +779,7 @@
           "id": "i14",
           "label": "Wolfspeed專利訴訟暫停 ",
           "title": "Wolfspeed專利訴訟暫停 5項專利面臨再審查 - 台視全球資訊網",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTDdyb1F5bDB6ZlFpeEk5SkwtaDlvc01SQXk0eUVMempVTlppRzBybS1JY2FOaE95d254LTZvb2JzV2VIb3NOZ1IzdU9GT0x4cHFaMHpaZUs2Mk10blRDajRIWHU1U0ltYVEzakZQb0ZSMTZEb2t3NjlLY1hEOXNMajdEYk9SRlp2SXdXaTU0QVozYTFiMjR4UDZ2bC0?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmJKbXhycVpHcWlveE1aNWM5RVVqRElQTXBMYUhfdXM4VzNCdFREaVVCSG5lYUlZU2dxdzAxblNBbXN2VlZXOVpJWk5jbUZ6ODQ5azFCUkVxdGtxeVhhaTU4a05XV3ROalM3Ujgtekh2azBYUTVwSExMbHE3ckYyTVR4UVJvVm9raHIycmtTYk02QQ?oc=5",
           "group": "item"
         },
         {
@@ -749,6 +800,10 @@
       "edges": [
         {
           "from": "i0",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i0",
           "to": "c_侵權"
         },
         {
@@ -756,8 +811,12 @@
           "to": "c_著作權"
         },
         {
+          "from": "i1",
+          "to": "c_侵權"
+        },
+        {
           "from": "i2",
-          "to": "c_著作權"
+          "to": "c_侵權"
         },
         {
           "from": "i3",
@@ -765,11 +824,7 @@
         },
         {
           "from": "i4",
-          "to": "c_侵權"
-        },
-        {
-          "from": "i4",
-          "to": "c_訴訟"
+          "to": "c_著作權"
         },
         {
           "from": "i5",
@@ -782,10 +837,6 @@
         {
           "from": "i6",
           "to": "c_侵權"
-        },
-        {
-          "from": "i7",
-          "to": "c_商標"
         },
         {
           "from": "i7",
@@ -893,6 +944,15 @@
         "label": "© AI 著作權",
         "items": [
           {
+            "title": "AI翻唱、賣生成卡通貼紙侵權？智慧局AI著作權指引一次解答 | 產業動態 | 財經 - NOWnews今日新聞",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMUU1ySi1JWmVua0RFMElQZ2M3WERLU2Q0eS0wcGJQWTlFZmxEdXpZQVhNN3NpdHJXdDRiNXRQcEJlVU9NUTFMdkJkcWI?oc=5",
+            "date": "2026-12-27",
+            "meta": "NOWnews今日新聞",
+            "summary": "",
+            "is_new": true,
+            "_sort": "2026-12-27"
+          },
+          {
             "title": "買影像練AI恐踩侵權地雷 專家警告一般廣告授權不等於能餵模型 - 商傳媒 - SUN MEDIA",
             "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQQ0YxZ295S3NRaGh4MTFwNTRCN1FCdDBnbG1JRTdFek04WmpoLXhhdE5vamFjazhGS2FOajVCMzBhYTVxOWxDckhnYTYyRU0wNDNWUU1yd29NXy1ONFZRX09LMm5janp2QlFrVURwMWxENVRtbmhpZndoVFBVYmFweDhYR2t4T3NYYWhzc3ZpM1lxdVh3YWxOdEVpUENYZTU1dHdGVXB6N0E2Y0JpTGVSckxtNVNsQjNUZHJlVEVqOFZCR18yS3ljcm1Jb0s5U3hLYTFONnJvcENnT21GaXFZX0tpN09kSXhEbXpxb2NCV0lyUGtlLTM3N0hqb09KdDBVMHlHNGVKU3NrTG4yV0NsQTRjVWlzcE5CelFWeXc4UHRNNnc3RGhkcjJKZkc1U2tWTzV3czF0NjhDVDRuXzlqSDdGQzlkSUFHMXpvZFBhLU5UN3dxZ1l1SGJKa0hYbU5XSUw1VjV4T2ZDVHh2UlRORGNyUTd1enk0dFhDZThYR2pJVDNydXpTaVlQQTZZVC1mSnp3TXJWa1JPMWU1NllBX1dja2pfd0twbjMycmx3?oc=5",
             "date": "2026-12-26",
@@ -954,15 +1014,6 @@
             "summary": "",
             "is_new": true,
             "_sort": "2026-12-24"
-          },
-          {
-            "title": "生成式AI著作權指引 經部籲建立過濾機制、保留生成紀錄 - 經濟日報",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhRGdtcXlSRVdhaEZ1Vno1VGlIR0NwZ2h1NkxOSlhKdDVkOVl5X3czaTJ6U3lBbWllRlRhQ0ZkWURYaEJUYkZXdlh3QUxGVGRKelFUSmtTbDFxdWdVNDhJ0gFfQVVfeXFMUGFEZ21xeVJFV2FoRnVWejVUaUhHQ3BnaHU2TE5KWEp0NWQ5WXlfdzNpMnpTeUFtaWVGVGFDRmRZRFhoQlRiRld2WHdBTEZUZEp6UVRKa1NsMXF1Z1U0OEk?oc=5",
-            "date": "2026-12-24",
-            "meta": "經濟日報",
-            "summary": "",
-            "is_new": true,
-            "_sort": "2026-12-24"
           }
         ]
       },
@@ -1015,8 +1066,8 @@
             "_sort": "2026-12-23"
           },
           {
-            "title": "AI二創「奶蛙」不到1年搶200商標惹怒奶龍提告| 神州生活圈| 中國 | 世界新聞網 - 世界新聞網",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03ZlZDY1FNMHhYbVp5enI5WkNsTEpheUdBWl9DdlJtdkVKSmF0Wklod0tCakI1bEcxUHUtN0k3QkMtd0YyNEI4YS16WGRNUW5fTW9aMEthVFNpSGJuUk5Bek53?oc=5",
+            "title": "AI二創「奶蛙」不到1年搶200商標 惹怒奶龍提告 - 世界新聞網",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03ZlZDY1FNMHhYbVp5enI5WkNsTEpheUdBWl9DdlJtdkVKSmF0Wklod0tCakI1bEcxUHUtN0k3QkMtd0YyNEI4YS16WGRNUW5fTW9aMEthVFNpSGJuUk5Bek530gFnQVVfeXFMUE5tN2tEZzQxWEwxYUlsRlNYYkJRT2pTVDJjQjA4OVJ6RVBKXzZBc19rckZrXzVyVHNFTi1lZVg2bTVfWHNjLWtKeEJIQUg5UlhTSW82clhTTElZb1BkRmtsZDh2aWl5SQ?oc=5",
             "date": "2026-12-19",
             "meta": "世界新聞網",
             "summary": "",
@@ -1124,10 +1175,10 @@
     "graph": {
       "nodes": [
         {
-          "id": "i1",
-          "label": "智慧局公布生成式 AI 著作權指",
-          "title": "智慧局公布生成式 AI 著作權指引 1.0！業者訓練應優先取得授權、使用者宜保留生成紀錄 - 三嘻行動哇 Yipee!",
-          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOdXQwc1Foc0V6WHJzTm5FTzBoR3c1VDFWOE8zMzN3aFlER2l6amFFNXhYZ3JFazBuN1pLVWxCMERLY21RNWV5dG5xbk56dlJ3aXBfeTVQUl9mM3dGZ0NDQTJ4bVdGczc2R3RBdDlvY0tZTl9aU05SdkdjMFFxUWZNejZfaGtBRWk5b1dyVHllbXdpRWgzd05VMDZ0cGNuUmlhd0RzMFYxLVJIbWhQMGFsU3JCY2lmcUlPWlJjajR0b3J1UDh5bnJ3WXZzUW90U0tXRnVLYWNaLWY0bk4xbi1oMUdOdEU4VXd6SkJqM2RMM0Vva19YM1N1N2Q1dFBReFdpSnlIUTBUQWtVakNrcl9MSUhCNF8tMW00U21xOXJHSWF1d1FTZkRLRVhlLWlDa05oZEozSDlmSW4xc1ZzUThsWlE5R1ZPcnBm?oc=5",
+          "id": "i0",
+          "label": "AI翻唱、賣生成卡通貼紙侵權？智",
+          "title": "AI翻唱、賣生成卡通貼紙侵權？智慧局AI著作權指引一次解答 | 產業動態 | 財經 - NOWnews今日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMUU1ySi1JWmVua0RFMElQZ2M3WERLU2Q0eS0wcGJQWTlFZmxEdXpZQVhNN3NpdHJXdDRiNXRQcEJlVU9NUTFMdkJkcWI?oc=5",
           "group": "item"
         },
         {
@@ -1136,19 +1187,26 @@
           "group": "concept"
         },
         {
+          "id": "i2",
+          "label": "智慧局公布生成式 AI 著作權指",
+          "title": "智慧局公布生成式 AI 著作權指引 1.0！業者訓練應優先取得授權、使用者宜保留生成紀錄 - 三嘻行動哇 Yipee!",
+          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOdXQwc1Foc0V6WHJzTm5FTzBoR3c1VDFWOE8zMzN3aFlER2l6amFFNXhYZ3JFazBuN1pLVWxCMERLY21RNWV5dG5xbk56dlJ3aXBfeTVQUl9mM3dGZ0NDQTJ4bVdGczc2R3RBdDlvY0tZTl9aU05SdkdjMFFxUWZNejZfaGtBRWk5b1dyVHllbXdpRWgzd05VMDZ0cGNuUmlhd0RzMFYxLVJIbWhQMGFsU3JCY2lmcUlPWlJjajR0b3J1UDh5bnJ3WXZzUW90U0tXRnVLYWNaLWY0bk4xbi1oMUdOdEU4VXd6SkJqM2RMM0Vva19YM1N1N2Q1dFBReFdpSnlIUTBUQWtVakNrcl9MSUhCNF8tMW00U21xOXJHSWF1d1FTZkRLRVhlLWlDa05oZEozSDlmSW4xc1ZzUThsWlE5R1ZPcnBm?oc=5",
+          "group": "item"
+        },
+        {
           "id": "c_生成式AI",
           "label": "生成式AI",
           "group": "concept"
         },
         {
-          "id": "i2",
+          "id": "i3",
           "label": "Taiwan’s first A",
           "title": "Taiwan’s first AI copyright guidelines urge licences for training, deny protection to AI-only translations - CASRAI",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1S1hsUmZkQkxuaG5taWc0UzJ0cnJ5NVUtQ0liTzNJQUVLby1HejZkQkluQjF4YWczUWVFTmxGb2NHWHNUZUJWa2ZsS0sxUDhid3dxbFE3TWVUd3d5YXNNSVdnZjJTdXpzNDZjVkd3LTZVUG1LNVBscGxB?oc=5",
           "group": "item"
         },
         {
-          "id": "i3",
+          "id": "i4",
           "label": "Taiwan AI Copyri",
           "title": "Taiwan AI Copyright Guidance Urges Licensing First; Training Fair Use Unsettled - Tech Times",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQm9LSnQwQ19KWGRHWVhtbW9HcF9BZFFXMm5HR3Fpc2E3azBSMDQzOUFZZllZXzQ5T2NpclJvcXBGNVZOV1pVQzRpYmlvWlE4N0NDaHI5cWpuM0dOT2RpVHhBSWdaVmcxRWJMSF9adEpHQWhTWk50dHk2dS1DeXFVaU5BYzBOUEtBNTZKbWo5MlBST1FvRE5XcEhhT0F6R2xEUmZGd2twT1YxRTRfem95bVZNM3FMQmVTc3BMNzdvejN0eTgwM0pWeGlTN1lYUQ?oc=5",
@@ -1160,7 +1218,7 @@
           "group": "concept"
         },
         {
-          "id": "i4",
+          "id": "i5",
           "label": "AI copyright bat",
           "title": "AI copyright battles head into 2027 with critical court rulings looming - Editor and Publisher",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQUljQXhQeGlyYUV0bHQtb253OW1uSC1mZ1h3OXF5QVVXRjgwc0dIcTdYa3B5cmx5STViejhSbHdrd2tULV9sNWhWNGVfVmptdFkxeWJHV29ManRfdlFtZlJSU2d1cjNCVVdack9GaWNpUHVzM1ZOOUFta1YyX1h5VzljT1ZSRUJrS1BxMWhwY3lFM0cxR0pZbUZMbHFLZW9JYzFCYzc2V0xVVTRMWGw5cS04cGI3R3NPWnloNmJ3?oc=5",
@@ -1172,24 +1230,17 @@
           "group": "concept"
         },
         {
-          "id": "i5",
+          "id": "i6",
           "label": "生成式AI創作恐踩侵權紅線 智慧",
           "title": "生成式AI創作恐踩侵權紅線 智慧局發布首份指引降侵權風險 - 自由財經",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNUXZnU0FvbGlrQVN5LU1tWWVNSzdkUF9qZjhsNVdmakI0R21PaGV1Qkh0ZFhOSzdSYnhoWTJXeVR0TFdaSFVjT0RoNlNlVjNhZXF6TUd1TklpZGVwa3Fz0gFkQVVfeXFMTWNEN0pGbzZubmkyNnBlclNtZS1XdC1aa09lS2hKVHgxRkgyZ1FHV0lHVHE2SE9jRnYzWDhMeFB3bExzU0MxWXAwV08xX1k3M2ZlUkxNemVIQVlBbVY3NjROVDZ3LQ?oc=5",
           "group": "item"
         },
         {
-          "id": "i6",
+          "id": "i7",
           "label": "經濟部生成式AI著作權指引1.0",
           "title": "經濟部生成式AI著作權指引1.0版出爐 首對業者、使用者提建議 | 中央廣播電臺 - LINE TODAY",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94YW10Y21PazQxd1Raekk5MF83c3VoWXlrWDJtYjhHdGpGaFl6QXpFSEVxbUUzYWJMUDN3a0ktNWJXX0VKeGxXSFJqNmdISV8wejc2YjZ3?oc=5",
-          "group": "item"
-        },
-        {
-          "id": "i7",
-          "label": "生成式AI著作權指引 經部籲建立",
-          "title": "生成式AI著作權指引 經部籲建立過濾機制、保留生成紀錄 - 經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhRGdtcXlSRVdhaEZ1Vno1VGlIR0NwZ2h1NkxOSlhKdDVkOVl5X3czaTJ6U3lBbWllRlRhQ0ZkWURYaEJUYkZXdlh3QUxGVGRKelFUSmtTbDFxdWdVNDhJ0gFfQVVfeXFMUGFEZ21xeVJFV2FoRnVWejVUaUhHQ3BnaHU2TE5KWEp0NWQ5WXlfdzNpMnpTeUFtaWVGVGFDRmRZRFhoQlRiRld2WHdBTEZUZEp6UVRKa1NsMXF1Z1U0OEk?oc=5",
           "group": "item"
         },
         {
@@ -1240,8 +1291,8 @@
         {
           "id": "i13",
           "label": "AI二創「奶蛙」不到1年搶200",
-          "title": "AI二創「奶蛙」不到1年搶200商標惹怒奶龍提告| 神州生活圈| 中國 | 世界新聞網 - 世界新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03ZlZDY1FNMHhYbVp5enI5WkNsTEpheUdBWl9DdlJtdkVKSmF0Wklod0tCakI1bEcxUHUtN0k3QkMtd0YyNEI4YS16WGRNUW5fTW9aMEthVFNpSGJuUk5Bek53?oc=5",
+          "title": "AI二創「奶蛙」不到1年搶200商標 惹怒奶龍提告 - 世界新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03ZlZDY1FNMHhYbVp5enI5WkNsTEpheUdBWl9DdlJtdkVKSmF0Wklod0tCakI1bEcxUHUtN0k3QkMtd0YyNEI4YS16WGRNUW5fTW9aMEthVFNpSGJuUk5Bek530gFnQVVfeXFMUE5tN2tEZzQxWEwxYUlsRlNYYkJRT2pTVDJjQjA4OVJ6RVBKXzZBc19rckZrXzVyVHNFTi1lZVg2bTVfWHNjLWtKeEJIQUg5UlhTSW82clhTTElZb1BkRmtsZDh2aWl5SQ?oc=5",
           "group": "item"
         },
         {
@@ -1317,40 +1368,36 @@
       ],
       "edges": [
         {
-          "from": "i1",
+          "from": "i0",
           "to": "c_著作權"
-        },
-        {
-          "from": "i1",
-          "to": "c_生成式AI"
         },
         {
           "from": "i2",
           "to": "c_著作權"
         },
         {
-          "from": "i3",
-          "to": "c_著作權"
-        },
-        {
-          "from": "i3",
-          "to": "c_訓練資料"
-        },
-        {
-          "from": "i4",
-          "to": "c_著作權"
-        },
-        {
-          "from": "i4",
-          "to": "c_訴訟"
-        },
-        {
-          "from": "i5",
+          "from": "i2",
           "to": "c_生成式AI"
         },
         {
-          "from": "i6",
+          "from": "i3",
           "to": "c_著作權"
+        },
+        {
+          "from": "i4",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i4",
+          "to": "c_訓練資料"
+        },
+        {
+          "from": "i5",
+          "to": "c_著作權"
+        },
+        {
+          "from": "i5",
+          "to": "c_訴訟"
         },
         {
           "from": "i6",
